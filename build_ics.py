@@ -1,96 +1,92 @@
 #!/usr/bin/env python3
-"""Builds darts-wm-2027.ics (all matches) and darts-wm-2027-de-at.ics (German/Austrian players only)
-from matches.json. Times are CET (Europe/Berlin) and are ESTIMATES: the PDC publishes the order of
-play per session, not a start time per match; each match is slotted hourly after the session start.
+"""Builds darts-wm-2027.ics (all matches) and darts-wm-2027-de-at.ics (matches where a German or Austrian
+player is, or could be, playing) from schedule.json (written by update_from_darts1.py).
+Times are CET; start times are the ones listed by darts1.de (played matches without a listed time use the
+same hourly pattern). Events never run past midnight.
 """
-import json, re, sys, datetime as dt
+import json, sys, datetime as dt
 from zoneinfo import ZoneInfo
 
-BERLIN = ZoneInfo("Europe/Berlin")
-UTC = ZoneInfo("UTC")
+BERLIN, UTC = ZoneInfo("Europe/Berlin"), ZoneInfo("UTC")
 
 GERMAN = {"Max Hopp", "Gabriel Clemens", "Lukas Wenig", "Niko Springer", "Paul Krohne",
           "Leon Weber", "Martin Schindler", "Ricardo Pietreczko", "Daniel Klose"}
 AUSTRIAN = {"Mensur Suljovic", "Rusty-Jake Rodriguez"}
+SMITH = {"Ross Smith": "Ro.Smith", "Raymond Smith": "Ra.Smith", "Michael Smith": "M.Smith"}
 
 ROUND_NAME = {"R1": "Round 1", "R2": "Round 2", "R3": "Round 3", "R4": "Round 4 (last 16)",
               "QF": "Quarter-final", "SF": "Semi-final", "F": "Final"}
 ROUND_FORMAT = {"R1": "best of 5 sets", "R2": "best of 5 sets", "R3": "best of 7 sets",
-                "R4": "best of 7 sets", "QF": "best of 9 sets", "SF": "best of 11 sets",
-                "F": "best of 13 sets"}
-DURATION = {"R1": 60, "R2": 60, "R3": 75, "R4": 75, "QF": 100, "SF": 130, "F": 160}  # minutes (slot length)
-
-# first-match start and nominal session start, CET, by session type
-FIRST_MATCH = {"A": (13, 45), "E": (20, 15)}
-SESSION_START = {"A": (13, 30), "E": (20, 0)}
-
-# Official session plan (alexandrapalace.com, 11 Dec 2026): date, session, rounds per match slot
-def _s(date, sess, rounds): return {"date": date, "sess": sess, "slots": rounds}
-SESSIONS = []
-for d, s in [("2026-12-11","E"),("2026-12-12","A"),("2026-12-12","E"),("2026-12-13","A"),("2026-12-13","E"),
-             ("2026-12-14","E"),("2026-12-15","A"),("2026-12-15","E"),("2026-12-16","A"),("2026-12-16","E"),
-             ("2026-12-17","A"),("2026-12-17","E"),("2026-12-18","A"),("2026-12-18","E"),("2026-12-19","A"),
-             ("2026-12-19","E")]:
-    SESSIONS.append(_s(d, s, ["R1"] * 4))
-for d in ("2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"):
-    for s in "AE":
-        SESSIONS.append(_s(d, s, ["R2"] * 4))
-for d in ("2026-12-27", "2026-12-28"):
-    for s in "AE":
-        SESSIONS.append(_s(d, s, ["R3"] * 3))
-SESSIONS.append(_s("2026-12-29", "A", ["R3"] * 3))
-SESSIONS.append(_s("2026-12-29", "E", ["R3", "R4", "R4"]))
-for s in "AE":
-    SESSIONS.append(_s("2026-12-30", s, ["R4"] * 3))
-for s in "AE":
-    SESSIONS.append(_s("2027-01-01", s, ["QF"] * 2))
-SESSIONS.append(_s("2027-01-02", "E", ["SF"] * 2))
-SESSIONS.append(_s("2027-01-03", "E", ["F"]))
-
-# special first-match/session times (CET) for the closing rounds
-SPECIAL = {("2027-01-02", "E"): ((20, 30), (20, 30)), ("2027-01-03", "E"): ((21, 0), (21, 0))}
-
+                "R4": "best of 7 sets", "QF": "best of 9 sets", "SF": "best of 11 sets", "F": "best of 13 sets"}
+SPACING = {"R1": 60, "R2": 60, "R3": 90, "R4": 90, "QF": 120, "SF": 120, "F": 150}   # minutes per match slot
+FIRST = {"A": (13, 45), "E": (20, 15)}
+FIRST_SPECIAL = {"SF": (20, 45), "F": (21, 15)}
 SESSION_NAME = {"A": "afternoon", "E": "evening"}
+FLAG_DE, FLAG_AT = "\U0001F1E9\U0001F1EA", "\U0001F1E6\U0001F1F9"
 
 
-def slug(s):
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+def is_hi(n): return n in GERMAN or n in AUSTRIAN
 
 
-def flags(m):
-    f = ""
-    for p in (m["p1"], m["p2"]):
-        if p in GERMAN: f += "\U0001F1E9\U0001F1EA"
-        elif p in AUSTRIAN: f += "\U0001F1E6\U0001F1F9"
-    return f
+def short(n):
+    return SMITH.get(n) or " ".join(n.split()[1:]) or n
 
 
-def hl(p):  # highlighted name
-    return p.upper() if (p in GERMAN or p in AUSTRIAN) else p
+def disp(n, multi):
+    t = short(n) if multi else n
+    return t.upper() if is_hi(n) else t
 
 
-def title(m):
-    f = flags(m) or "\U0001F3AF"
-    a, b = hl(m["p1"]), hl(m["p2"])
-    mid = m["score"] if m.get("score") else "vs"
-    return f"{f} {a} {mid} {b}"
+def side_text(names):
+    return " / ".join(disp(n, len(names) > 1) for n in names) if names else "TBC"
 
 
-def local(date, hm, add_min=0):
+def flags(left, right):
+    """Flag emoji for the title; '?' when a German/Austrian is only a possible participant."""
+    names = left + right
+    if not names or len(names) > 8:
+        return ""
+    out = ""
+    for fl, grp in ((FLAG_DE, GERMAN), (FLAG_AT, AUSTRIAN)):
+        sides = [s for s in (left, right) if s]
+        sure = any(all(n in grp for n in s) for s in sides)
+        maybe = any(n in grp for n in names)
+        if sure:
+            both = fl == FLAG_DE and all(all(n in GERMAN for n in s) for s in sides) and len(sides) == 2
+            out += fl * (2 if both else 1)
+        elif maybe:
+            out += fl + "?"
+    return out
+
+
+def title(e):
+    L, R, rnd = e["left"], e["right"], e["round"]
+    fl = flags(L, R)
+    pre = fl + " " if fl else ""
+    if e.get("score"):
+        return f"{pre}{side_text(L)} {e['score']} {side_text(R)}"
+    if len(L) + len(R) > 4 or not L or not R:
+        return f"{pre}{ROUND_NAME[rnd]} \u2013 pairing TBC"
+    return f"{pre}{side_text(L)} vs {side_text(R)}"
+
+
+def local(date, hm):
     y, mo, d = map(int, date.split("-"))
-    t = dt.datetime(y, mo, d, hm[0], hm[1], tzinfo=BERLIN) + dt.timedelta(minutes=add_min)
-    return t.astimezone(UTC)
+    return dt.datetime(y, mo, d, hm[0], hm[1], tzinfo=BERLIN).astimezone(UTC)
 
 
-def slot_times(date, sess, rounds, order):
-    """start/end (UTC) of the match in position `order` of a session."""
-    first, _ = SPECIAL.get((date, sess), (FIRST_MATCH[sess], SESSION_START[sess]))
-    off = sum(DURATION[r] for r in rounds[:order])
-    return local(date, first, off), local(date, first, off + DURATION[rounds[order]])
+def times(e):
+    if e.get("time"):
+        h, m = map(int, e["time"].split(":"))
+    else:
+        h, m = FIRST_SPECIAL.get(e["round"], FIRST[e["sess"]])
+        h, m = divmod(h * 60 + m + SPACING[e["round"]] * e["order"], 60)
+    start = local(e["date"], (h, m))
+    end = min(start + dt.timedelta(minutes=SPACING[e["round"]]), local(e["date"], (23, 59)))
+    return start, end
 
 
-def esc(s):
-    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+def esc(s): return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
 
 def fold(line):
@@ -108,99 +104,74 @@ def fold(line):
 def fmt(t): return t.strftime("%Y%m%dT%H%M%SZ")
 
 
-def event(uid, start, end, summary, desc, stamp, cats=None, location="Alexandra Palace, London"):
+def vevent(uid, start, end, summary, desc, stamp, cats):
     lines = ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"DTSTART:{fmt(start)}", f"DTEND:{fmt(end)}",
-             f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}", f"LOCATION:{esc(location)}",
-             "STATUS:CONFIRMED", "TRANSP:TRANSPARENT"]
-    if cats: lines.append("CATEGORIES:" + ",".join(esc(c) for c in cats))
-    lines.append("END:VEVENT")
+             f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}", "LOCATION:Alexandra Palace\\, London",
+             "STATUS:CONFIRMED", "TRANSP:TRANSPARENT", "CATEGORIES:" + ",".join(esc(c) for c in cats), "END:VEVENT"]
     return "\r\n".join(fold(l) for l in lines)
 
 
-def seedtxt(name, seed): return f"{name} ({seed})" if seed else name
+def describe(e, seeds, stand):
+    L, R, rnd = e["left"], e["right"], e["round"]
+    dtobj = dt.date.fromisoformat(e["date"])
+    sess = f"{dtobj.strftime('%a %d %b')} {SESSION_NAME[e['sess']]} session"
+
+    def full(names):
+        return " / ".join(f"{n} ({seeds[n]})" if n in seeds and len(names) == 1 else n for n in names)
+
+    lines = [f"{ROUND_NAME[rnd]} \u2013 {ROUND_FORMAT[rnd]}"]
+    if L and R and len(L) + len(R) <= 8:
+        lines.append(f"{full(L)}  vs  {full(R)}")
+    if e.get("score"):
+        lines.append(f"RESULT: {e['score']} (sets) \u2013 {L[0]} advances")
+    elif len(L) > 1 or len(R) > 1:
+        lines.append("Slash = the winner of that earlier match is not decided yet; the title updates automatically.")
+    else:
+        lines.append("Result: not played yet")
+    lines += ["", f"Session: {sess}.",
+              "Start time as listed by darts1.de - an estimate, it moves with the length of earlier matches. "
+              "From round 2 on the order of play can still change.",
+              "TV: Sport1 (free TV, Joyn), DAZN / Pluto TV. UK: Sky Sports.",
+              f"Calendar refreshed: {stand} CET"]
+    return "\n".join(lines)
 
 
-def build(data, de_at_only=False):
-    now = dt.datetime.now(UTC)
-    stamp = fmt(now)
+def build(sched, seeds, de_at_only=False):
+    now = dt.datetime.now(UTC); stamp = fmt(now)
     stand = now.astimezone(BERLIN).strftime("%d.%m.%Y %H:%M")
-    by_slot = {}
-    for m in data["matches"]:
-        by_slot[(m["date"], m["sess"], m["order"])] = m
     events = []
-    for s in SESSIONS:
-        date, sess, rounds = s["date"], s["sess"], s["slots"]
-        dtobj = dt.date.fromisoformat(date)
-        sess_label = f"{dtobj.strftime('%a %d %b')} {SESSION_NAME[sess]} session"
-        known = [i for i in range(len(rounds)) if (date, sess, i) in by_slot]
-        # real matches
-        for i in known:
-            m = by_slot[(date, sess, i)]
-            is_de_at = bool(flags(m))
-            if de_at_only and not is_de_at:
-                continue
-            start, end = slot_times(date, sess, rounds, i)
-            rnd = m["round"]
-            lines = [f"{ROUND_NAME[rnd]} \u2013 {ROUND_FORMAT[rnd]}",
-                     f"{seedtxt(m['p1'], m.get('seed1'))} vs {seedtxt(m['p2'], m.get('seed2'))}"]
-            if m.get("score"):
-                a, b = m["score"].split(":")
-                w = m["p1"] if int(a) > int(b) else m["p2"]
-                lines.append(f"RESULT: {m['score']} (sets) \u2013 {w} advances")
-            else:
-                lines.append("Result: not played yet")
-            lines += ["",
-                      f"Session: {sess_label}. Start time is an ESTIMATE (order of play slotted hourly after the "
-                      f"session start; real start depends on how long earlier matches take).",
-                      "TV: Sport1 (free TV, Joyn stream), DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.",
-                      f"Calendar last refreshed: {stand} CET"]
-            cats = [ROUND_NAME[rnd]]
-            if any(p in GERMAN for p in (m["p1"], m["p2"])): cats.append("Germany")
-            if any(p in AUSTRIAN for p in (m["p1"], m["p2"])): cats.append("Austria")
-            uid = f"wdc27-{rnd}-{'-'.join(sorted([slug(m['p1']), slug(m['p2'])]))}@darts-wm-calendar"
-            events.append(event(uid, start, end, title(m), "\n".join(lines), stamp, cats))
-        if de_at_only:
+    for e in sched["entries"]:
+        fl = flags(e["left"], e["right"])
+        if de_at_only and not fl:
             continue
-        # placeholders for unknown slots
-        unknown = [i for i in range(len(rounds)) if i not in known]
-        if not unknown:
-            continue
-        rc = {}
-        for i in unknown: rc[rounds[i]] = rc.get(rounds[i], 0) + 1
-        what = " + ".join(f"{ROUND_NAME[r]} \u00d7{n}" for r, n in rc.items())
-        if len(unknown) == len(rounds):
-            start, _ = slot_times(date, sess, rounds, 0)
-            _, end = slot_times(date, sess, rounds, len(rounds) - 1)
-            uid = f"wdc27-session-{date}-{sess}@darts-wm-calendar"
-            summ = f"\U0001F3AF {what} \u2013 pairings TBC"
-        else:
-            first = unknown[0]
-            start, _ = slot_times(date, sess, rounds, first)
-            _, end = slot_times(date, sess, rounds, unknown[-1])
-            uid = f"wdc27-session-{date}-{sess}-rest@darts-wm-calendar"
-            summ = f"\U0001F3AF {len(unknown)} more match(es) TBC"
-        desc = (f"{what} in the {sess_label}. Pairings / order of play are added automatically "
-                f"once they are published (daily update).\nCalendar last refreshed: {stand} CET")
-        events.append(event(uid, start, end, summ, desc, stamp, [ROUND_NAME[rounds[unknown[0]]]]))
-    name = "Darts WM 2027 \u2013 \U0001F1E9\U0001F1EA\U0001F1E6\U0001F1F9 Germans & Austrians" if de_at_only \
-        else "Darts WM 2027 (PDC World Championship)"
+        start, end = times(e)
+        cats = [ROUND_NAME[e["round"]]]
+        if FLAG_DE in fl: cats.append("Germany")
+        if FLAG_AT in fl: cats.append("Austria")
+        uid = f"wdc27-{e['date']}-{e['sess']}-{e['order']}@darts-wm-calendar"
+        events.append(vevent(uid, start, end, title(e), describe(e, seeds, stand), stamp, cats))
+    name = ("Darts WM 2027 \u2013 \U0001F1E9\U0001F1EA\U0001F1E6\U0001F1F9 Germans & Austrians" if de_at_only
+            else "Darts WM 2027 (PDC World Championship)")
     head = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wm-calendar//PDC World Darts 2026-27//EN",
-            "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(name)}",
-            "X-WR-TIMEZONE:Europe/Berlin", "X-WR-CALDESC:" + esc(
-                "PDC World Darts Championship 2026/27, Alexandra Palace London. Times in your local zone; "
-                "match start times are estimates. Updated daily."),
+            "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(name)}", "X-WR-TIMEZONE:Europe/Berlin",
+            "X-WR-CALDESC:" + esc("PDC World Darts Championship 2026/27 at Alexandra Palace. Source: darts1.de. "
+                                  "Start times are estimates. Updated twice a day."),
             "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"]
     return "\r\n".join(fold(h) for h in head) + "\r\n" + "\r\n".join(events) + "\r\nEND:VCALENDAR\r\n", len(events)
 
 
-def main(path="matches.json", outdir="."):
-    data = json.load(open(path, encoding="utf-8"))
+def main(sched_path="schedule.json", roster_path="matches.json", outdir="."):
+    sched = json.load(open(sched_path, encoding="utf-8"))
+    seeds = {}
+    for m in json.load(open(roster_path, encoding="utf-8"))["matches"]:
+        if m.get("seed1"): seeds[m["p1"]] = m["seed1"]
+        if m.get("seed2"): seeds[m["p2"]] = m["seed2"]
     for fn, only in (("darts-wm-2027.ics", False), ("darts-wm-2027-de-at.ics", True)):
-        text, n = build(data, only)
+        text, n = build(sched, seeds, only)
         with open(f"{outdir}/{fn}", "w", encoding="utf-8", newline="") as f:
             f.write(text)
         print(f"{fn}: {n} events")
 
 
 if __name__ == "__main__":
-    main(*(sys.argv[1:3]))
+    main(*sys.argv[1:4])
