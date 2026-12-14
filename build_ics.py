@@ -86,9 +86,7 @@ def slot_times(date, sess, rounds, order):
     """start/end (UTC) of the match in position `order` of a session."""
     first, _ = SPECIAL.get((date, sess), (FIRST_MATCH[sess], SESSION_START[sess]))
     off = sum(DURATION[r] for r in rounds[:order])
-    end = local(date, first, off + DURATION[rounds[order]])
-    end = min(end, local(date, (23, 59)))   # never run past midnight in the calendar view
-    return local(date, first, off), end
+    return local(date, first, off), local(date, first, off + DURATION[rounds[order]])
 
 
 def esc(s):
