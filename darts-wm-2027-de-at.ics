@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//darts-wm-calendar//PDC World Darts 2026-27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Darts WM 2027 – 🇩🇪🇦🇹 Germans & Austrians
+X-WR-TIMEZONE:Europe/Berlin
+X-WR-CALDESC:PDC World Darts Championship 2026/27\, Alexandra Palace London
+ . Times in your local zone\; match start times are estimates. Updated dail
+ y.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:wdc27-R1-greg-ritchie-max-hopp@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261211T201500Z
+DTEND:20261211T211500Z
+SUMMARY:🇩🇪 MAX HOPP 3:2 Greg Ritchie
+DESCRIPTION:Round 1 – best of 5 sets\nMax Hopp vs Greg Ritchie\nRESULT: 3
+ :2 (sets) – Max Hopp advances\n\nSession: Fri 11 Dec evening session. St
+ art time is an ESTIMATE (order of play slotted hourly after the session st
+ art\; real start depends on how long earlier matches take).\nTV: Sport1 (f
+ ree TV\, Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Spor
+ ts.\nCalendar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-gabriel-clemens-mal-cuming@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261212T221500Z
+DTEND:20261212T231500Z
+SUMMARY:🇩🇪 GABRIEL CLEMENS 3:2 Mal Cuming
+DESCRIPTION:Round 1 – best of 5 sets\nGabriel Clemens vs Mal Cuming\nRESU
+ LT: 3:2 (sets) – Gabriel Clemens advances\n\nSession: Sat 12 Dec evening
+  session. Start time is an ESTIMATE (order of play slotted hourly after th
+ e session start\; real start depends on how long earlier matches take).\nT
+ V: Sport1 (free TV\, Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). 
+ UK: Sky Sports.\nCalendar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-lukas-wenig-vicky-pruim@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261213T201500Z
+DTEND:20261213T211500Z
+SUMMARY:🇩🇪 LUKAS WENIG 3:0 Vicky Pruim
+DESCRIPTION:Round 1 – best of 5 sets\nLukas Wenig vs Vicky Pruim\nRESULT:
+  3:0 (sets) – Lukas Wenig advances\n\nSession: Sun 13 Dec evening sessio
+ n. Start time is an ESTIMATE (order of play slotted hourly after the sessi
+ on start\; real start depends on how long earlier matches take).\nTV: Spor
+ t1 (free TV\, Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky
+  Sports.\nCalendar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-ross-smith-rusty-jake-rodriguez@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261214T211500Z
+DTEND:20261214T221500Z
+SUMMARY:🇦🇹 Ross Smith vs RUSTY-JAKE RODRIGUEZ
+DESCRIPTION:Round 1 – best of 5 sets\nRoss Smith (7) vs Rusty-Jake Rodrig
+ uez\nResult: not played yet\n\nSession: Mon 14 Dec evening session. Start 
+ time is an ESTIMATE (order of play slotted hourly after the session start\
+ ; real start depends on how long earlier matches take).\nTV: Sport1 (free 
+ TV\, Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.\
+ nCalendar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Austria
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-niko-springer-tom-bissell@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261216T221500Z
+DTEND:20261216T231500Z
+SUMMARY:🇩🇪 NIKO SPRINGER vs Tom Bissell
+DESCRIPTION:Round 1 – best of 5 sets\nNiko Springer (30) vs Tom Bissell\n
+ Result: not played yet\n\nSession: Wed 16 Dec evening session. Start time 
+ is an ESTIMATE (order of play slotted hourly after the session start\; rea
+ l start depends on how long earlier matches take).\nTV: Sport1 (free TV\, 
+ Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.\nCale
+ ndar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-mensur-suljovic-stef-kosters@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261217T124500Z
+DTEND:20261217T134500Z
+SUMMARY:🇦🇹 MENSUR SULJOVIC vs Stef Kosters
+DESCRIPTION:Round 1 – best of 5 sets\nMensur Suljovic vs Stef Kosters\nRe
+ sult: not played yet\n\nSession: Thu 17 Dec afternoon session. Start time 
+ is an ESTIMATE (order of play slotted hourly after the session start\; rea
+ l start depends on how long earlier matches take).\nTV: Sport1 (free TV\, 
+ Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.\nCale
+ ndar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Austria
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-bradley-brooks-paul-krohne@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261217T191500Z
+DTEND:20261217T201500Z
+SUMMARY:🇩🇪 Bradley Brooks vs PAUL KROHNE
+DESCRIPTION:Round 1 – best of 5 sets\nBradley Brooks vs Paul Krohne\nResu
+ lt: not played yet\n\nSession: Thu 17 Dec evening session. Start time is a
+ n ESTIMATE (order of play slotted hourly after the session start\; real st
+ art depends on how long earlier matches take).\nTV: Sport1 (free TV\, Joyn
+  stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.\nCalendar
+  last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-leon-weber-ryan-joyce@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261218T134500Z
+DTEND:20261218T144500Z
+SUMMARY:🇩🇪 Ryan Joyce vs LEON WEBER
+DESCRIPTION:Round 1 – best of 5 sets\nRyan Joyce (27) vs Leon Weber\nResu
+ lt: not played yet\n\nSession: Fri 18 Dec afternoon session. Start time is
+  an ESTIMATE (order of play slotted hourly after the session start\; real 
+ start depends on how long earlier matches take).\nTV: Sport1 (free TV\, Jo
+ yn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.\nCalend
+ ar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-mario-vandenbogaerde-martin-schindler@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261218T154500Z
+DTEND:20261218T164500Z
+SUMMARY:🇩🇪 MARTIN SCHINDLER vs Mario Vandenbogaerde
+DESCRIPTION:Round 1 – best of 5 sets\nMartin Schindler (12) vs Mario Vand
+ enbogaerde\nResult: not played yet\n\nSession: Fri 18 Dec afternoon sessio
+ n. Start time is an ESTIMATE (order of play slotted hourly after the sessi
+ on start\; real start depends on how long earlier matches take).\nTV: Spor
+ t1 (free TV\, Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky
+  Sports.\nCalendar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-R1-daniel-klose-ricardo-pietreczko@darts-wm-calendar
+DTSTAMP:20261213T225140Z
+DTSTART:20261219T201500Z
+DTEND:20261219T211500Z
+SUMMARY:🇩🇪🇩🇪 RICARDO PIETRECZKO vs DANIEL KLOSE
+DESCRIPTION:Round 1 – best of 5 sets\nRicardo Pietreczko vs Daniel Klose\
+ nResult: not played yet\n\nSession: Sat 19 Dec evening session. Start time
+  is an ESTIMATE (order of play slotted hourly after the session start\; re
+ al start depends on how long earlier matches take).\nTV: Sport1 (free TV\,
+  Joyn stream)\, DAZN / Pluto TV (DAZN Darts Channel). UK: Sky Sports.\nCal
+ endar last refreshed: 13.12.2026 23:51 CET
+LOCATION:Alexandra Palace\, London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 1,Germany
+END:VEVENT
+END:VCALENDAR
