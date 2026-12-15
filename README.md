@@ -9,7 +9,7 @@ Files
 - matches.json              player roster + seeds (static, from the official draw; do not delete)
 - update_from_darts1.py     reads the darts1.de page -> schedule.json (aborts if it doesn't parse to 127 matches)
 - build_ics.py              schedule.json -> the two .ics files
-- .github/workflows/update.yml   runs both twice a day (05:30 and 17:00 UTC) and commits the result
+- .github/workflows/update.yml   runs both hourly during match hours and commits the result
 - tests/                    sample page used to test the parser
 
 Setup (once): repo Settings -> Pages -> branch main / root; Actions -> "update-darts-calendar" -> Run workflow.

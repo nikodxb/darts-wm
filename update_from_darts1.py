@@ -129,8 +129,15 @@ def main():
         print("unresolved names (kept as written):", sorted(resolve.unresolved))
     if problems or len(entries) != EXPECTED_MATCHES:
         sys.exit(f"ERROR: expected {EXPECTED_MATCHES} matches without problems - page changed? calendar NOT updated")
-    json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "source": URL,
-               "entries": entries}, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    updated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    try:                                   # unchanged data -> unchanged file -> no commit, no noise
+        old = json.load(open(a.out, encoding="utf-8"))
+        if old.get("entries") == entries:
+            updated = old.get("updated", updated)
+    except (OSError, ValueError):
+        pass
+    json.dump({"updated": updated, "source": URL, "entries": entries},
+              open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print("wrote", a.out)
 
 

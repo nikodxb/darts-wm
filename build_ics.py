@@ -106,39 +106,28 @@ def fmt(t): return t.strftime("%Y%m%dT%H%M%SZ")
 
 def vevent(uid, start, end, summary, desc, stamp, cats):
     lines = ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"DTSTART:{fmt(start)}", f"DTEND:{fmt(end)}",
-             f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}", "LOCATION:Alexandra Palace\\, London",
+             f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}",
              "STATUS:CONFIRMED", "TRANSP:TRANSPARENT", "CATEGORIES:" + ",".join(esc(c) for c in cats), "END:VEVENT"]
     return "\r\n".join(fold(l) for l in lines)
 
 
-def describe(e, seeds, stand):
+def describe(e):
+    """Line 1: round. Line 2: matchup with the score so far. Then one short note."""
     L, R, rnd = e["left"], e["right"], e["round"]
-    dtobj = dt.date.fromisoformat(e["date"])
-    sess = f"{dtobj.strftime('%a %d %b')} {SESSION_NAME[e['sess']]} session"
-
-    def full(names):
-        return " / ".join(f"{n} ({seeds[n]})" if n in seeds and len(names) == 1 else n for n in names)
-
-    lines = [f"{ROUND_NAME[rnd]} \u2013 {ROUND_FORMAT[rnd]}"]
+    lines = [f"{ROUND_NAME[rnd]} ({ROUND_FORMAT[rnd]})"]
     if L and R and len(L) + len(R) <= 8:
-        lines.append(f"{full(L)}  vs  {full(R)}")
-    if e.get("score"):
-        lines.append(f"RESULT: {e['score']} (sets) \u2013 {L[0]} advances")
-    elif len(L) > 1 or len(R) > 1:
-        lines.append("Slash = the winner of that earlier match is not decided yet; the title updates automatically.")
+        mid = e["score"] if e.get("score") else "vs"
+        lines.append(f"{' / '.join(L)} {mid} {' / '.join(R)}")
     else:
-        lines.append("Result: not played yet")
-    lines += ["", f"Session: {sess}.",
-              "Start time as listed by darts1.de - an estimate, it moves with the length of earlier matches. "
-              "From round 2 on the order of play can still change.",
-              "TV: Sport1 (free TV, Joyn), DAZN / Pluto TV. UK: Sky Sports.",
-              f"Calendar refreshed: {stand} CET"]
+        lines.append("Pairing not decided yet")
+    if not e.get("score"):
+        lines.append("")
+        lines.append("Start time is an estimate.")
     return "\n".join(lines)
 
 
 def build(sched, seeds, de_at_only=False):
-    now = dt.datetime.now(UTC); stamp = fmt(now)
-    stand = now.astimezone(BERLIN).strftime("%d.%m.%Y %H:%M")
+    stamp = fmt(dt.datetime.fromisoformat(sched["updated"]).astimezone(UTC))   # stable between identical updates
     events = []
     for e in sched["entries"]:
         fl = flags(e["left"], e["right"])
@@ -149,7 +138,7 @@ def build(sched, seeds, de_at_only=False):
         if FLAG_DE in fl: cats.append("Germany")
         if FLAG_AT in fl: cats.append("Austria")
         uid = f"wdc27-{e['date']}-{e['sess']}-{e['order']}@darts-wm-calendar"
-        events.append(vevent(uid, start, end, title(e), describe(e, seeds, stand), stamp, cats))
+        events.append(vevent(uid, start, end, title(e), describe(e), stamp, cats))
     name = ("Darts WM 2027 \u2013 \U0001F1E9\U0001F1EA\U0001F1E6\U0001F1F9 Germans & Austrians" if de_at_only
             else "Darts WM 2027 (PDC World Championship)")
     head = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wm-calendar//PDC World Darts 2026-27//EN",

@@ -11,2196 +11,1513 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:wdc27-2026-12-11-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261211T191500Z
 DTEND:20261211T201500Z
 SUMMARY:Joe Cullen 3:1 Tommy Morris
-DESCRIPTION:Round 1 – best of 5 sets\nJoe Cullen (32)  vs  Tommy Morris\n
- RESULT: 3:1 (sets) – Joe Cullen advances\n\nSession: Fri 11 Dec evening 
- session.\nStart time as listed by darts1.de - an estimate\, it moves with 
- the length of earlier matches. From round 2 on the order of play can still
-  change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\n
- Calendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJoe Cullen 3:1 Tommy Morris
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-11-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261211T201500Z
 DTEND:20261211T211500Z
 SUMMARY:🇩🇪 MAX HOPP 3:2 Greg Ritchie
-DESCRIPTION:Round 1 – best of 5 sets\nMax Hopp  vs  Greg Ritchie\nRESULT:
-  3:2 (sets) – Max Hopp advances\n\nSession: Fri 11 Dec evening session.\
- nStart time as listed by darts1.de - an estimate\, it moves with the lengt
- h of earlier matches. From round 2 on the order of play can still change.\
- nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar 
- refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nMax Hopp 3:2 Greg Ritchie
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-11-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261211T211500Z
 DTEND:20261211T221500Z
 SUMMARY:Luke Littler 3:0 Christian Kist
-DESCRIPTION:Round 1 – best of 5 sets\nLuke Littler (1)  vs  Christian Kis
- t\nRESULT: 3:0 (sets) – Luke Littler advances\n\nSession: Fri 11 Dec eve
- ning session.\nStart time as listed by darts1.de - an estimate\, it moves 
- with the length of earlier matches. From round 2 on the order of play can 
- still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Spor
- ts.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nLuke Littler 3:0 Christian Kist
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-11-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261211T221500Z
 DTEND:20261211T225900Z
 SUMMARY:Jeffrey de Graaf 3:0 David Fidler
-DESCRIPTION:Round 1 – best of 5 sets\nJeffrey de Graaf  vs  David Fidler\
- nRESULT: 3:0 (sets) – Jeffrey de Graaf advances\n\nSession: Fri 11 Dec e
- vening session.\nStart time as listed by darts1.de - an estimate\, it move
- s with the length of earlier matches. From round 2 on the order of play ca
- n still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sp
- orts.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJeffrey de Graaf 3:0 David Fidler
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T124500Z
 DTEND:20261212T134500Z
 SUMMARY:Scott Williams 3:0 Jeffrey de Zwaan
-DESCRIPTION:Round 1 – best of 5 sets\nScott Williams  vs  Jeffrey de Zwaa
- n\nRESULT: 3:0 (sets) – Scott Williams advances\n\nSession: Sat 12 Dec a
- fternoon session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nScott Williams 3:0 Jeffrey de Zwaan
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T134500Z
 DTEND:20261212T144500Z
 SUMMARY:Jack Drayton 3:0 Cameron Menzies
-DESCRIPTION:Round 1 – best of 5 sets\nJack Drayton  vs  Cameron Menzies (
- 25)\nRESULT: 3:0 (sets) – Jack Drayton advances\n\nSession: Sat 12 Dec a
- fternoon session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJack Drayton 3:0 Cameron Menzies
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T144500Z
 DTEND:20261212T154500Z
 SUMMARY:Callan Rydz 3:0 Kaya Baysal
-DESCRIPTION:Round 1 – best of 5 sets\nCallan Rydz  vs  Kaya Baysal\nRESUL
- T: 3:0 (sets) – Callan Rydz advances\n\nSession: Sat 12 Dec afternoon se
- ssion.\nStart time as listed by darts1.de - an estimate\, it moves with th
- e length of earlier matches. From round 2 on the order of play can still c
- hange.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCa
- lendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nCallan Rydz 3:0 Kaya Baysal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T154500Z
 DTEND:20261212T164500Z
 SUMMARY:Wessel Nijman 3:2 Jamai van den Herik
-DESCRIPTION:Round 1 – best of 5 sets\nWessel Nijman (11)  vs  Jamai van d
- en Herik\nRESULT: 3:2 (sets) – Wessel Nijman advances\n\nSession: Sat 12
-  Dec afternoon session.\nStart time as listed by darts1.de - an estimate\,
-  it moves with the length of earlier matches. From round 2 on the order of
-  play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK
- : Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nWessel Nijman 3:2 Jamai van den Herik
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T191500Z
 DTEND:20261212T201500Z
 SUMMARY:Adam Sevada 3:2 Maik Kuivenhoven
-DESCRIPTION:Round 1 – best of 5 sets\nAdam Sevada  vs  Maik Kuivenhoven\n
- RESULT: 3:2 (sets) – Adam Sevada advances\n\nSession: Sat 12 Dec evening
-  session.\nStart time as listed by darts1.de - an estimate\, it moves with
-  the length of earlier matches. From round 2 on the order of play can stil
- l change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\
- nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nAdam Sevada 3:2 Maik Kuivenhoven
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T201500Z
 DTEND:20261212T211500Z
 SUMMARY:Niels Zonneveld 3:0 Gary Mawson
-DESCRIPTION:Round 1 – best of 5 sets\nNiels Zonneveld (26)  vs  Gary Maws
- on\nRESULT: 3:0 (sets) – Niels Zonneveld advances\n\nSession: Sat 12 Dec
-  evening session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nNiels Zonneveld 3:0 Gary Mawson
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T211500Z
 DTEND:20261212T221500Z
 SUMMARY:Beau Greaves 3:0 James Wade
-DESCRIPTION:Round 1 – best of 5 sets\nBeau Greaves  vs  James Wade (8)\nR
- ESULT: 3:0 (sets) – Beau Greaves advances\n\nSession: Sat 12 Dec evening
-  session.\nStart time as listed by darts1.de - an estimate\, it moves with
-  the length of earlier matches. From round 2 on the order of play can stil
- l change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\
- nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nBeau Greaves 3:0 James Wade
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-12-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261212T221500Z
 DTEND:20261212T225900Z
 SUMMARY:🇩🇪 GABRIEL CLEMENS 3:2 Mal Cuming
-DESCRIPTION:Round 1 – best of 5 sets\nGabriel Clemens  vs  Mal Cuming\nRE
- SULT: 3:2 (sets) – Gabriel Clemens advances\n\nSession: Sat 12 Dec eveni
- ng session.\nStart time as listed by darts1.de - an estimate\, it moves wi
- th the length of earlier matches. From round 2 on the order of play can st
- ill change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports
- .\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nGabriel Clemens 3:2 Mal Cuming
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T124500Z
 DTEND:20261213T134500Z
 SUMMARY:Ian White 3:0 Kam Cheng
-DESCRIPTION:Round 1 – best of 5 sets\nIan White  vs  Kam Cheng\nRESULT: 3
- :0 (sets) – Ian White advances\n\nSession: Sun 13 Dec afternoon session.
- \nStart time as listed by darts1.de - an estimate\, it moves with the leng
- th of earlier matches. From round 2 on the order of play can still change.
- \nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar
-  refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nIan White 3:0 Kam Cheng
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T134500Z
 DTEND:20261213T144500Z
 SUMMARY:Connor Scutt 3:1 Carl Wilson
-DESCRIPTION:Round 1 – best of 5 sets\nConnor Scutt  vs  Carl Wilson\nRESU
- LT: 3:1 (sets) – Connor Scutt advances\n\nSession: Sun 13 Dec afternoon 
- session.\nStart time as listed by darts1.de - an estimate\, it moves with 
- the length of earlier matches. From round 2 on the order of play can still
-  change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\n
- Calendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nConnor Scutt 3:1 Carl Wilson
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T144500Z
 DTEND:20261213T154500Z
 SUMMARY:Andrew Gilding 3:0 Lok Yin Lee
-DESCRIPTION:Round 1 – best of 5 sets\nAndrew Gilding (28)  vs  Lok Yin Le
- e\nRESULT: 3:0 (sets) – Andrew Gilding advances\n\nSession: Sun 13 Dec a
- fternoon session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nAndrew Gilding 3:0 Lok Yin Lee
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T154500Z
 DTEND:20261213T164500Z
 SUMMARY:Cor Dekker 3:2 Chris Dobey
-DESCRIPTION:Round 1 – best of 5 sets\nCor Dekker  vs  Chris Dobey (16)\nR
- ESULT: 3:2 (sets) – Cor Dekker advances\n\nSession: Sun 13 Dec afternoon
-  session.\nStart time as listed by darts1.de - an estimate\, it moves with
-  the length of earlier matches. From round 2 on the order of play can stil
- l change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\
- nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nCor Dekker 3:2 Chris Dobey
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T191500Z
 DTEND:20261213T201500Z
 SUMMARY:Paolo Nebrida 3:1 Madars Razma
-DESCRIPTION:Round 1 – best of 5 sets\nPaolo Nebrida  vs  Madars Razma\nRE
- SULT: 3:1 (sets) – Paolo Nebrida advances\n\nSession: Sun 13 Dec evening
-  session.\nStart time as listed by darts1.de - an estimate\, it moves with
-  the length of earlier matches. From round 2 on the order of play can stil
- l change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\
- nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nPaolo Nebrida 3:1 Madars Razma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T201500Z
 DTEND:20261213T211500Z
 SUMMARY:🇩🇪 LUKAS WENIG 3:0 Vicky Pruim
-DESCRIPTION:Round 1 – best of 5 sets\nLukas Wenig  vs  Vicky Pruim\nRESUL
- T: 3:0 (sets) – Lukas Wenig advances\n\nSession: Sun 13 Dec evening sess
- ion.\nStart time as listed by darts1.de - an estimate\, it moves with the 
- length of earlier matches. From round 2 on the order of play can still cha
- nge.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCale
- ndar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nLukas Wenig 3:0 Vicky Pruim
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T211500Z
 DTEND:20261213T221500Z
 SUMMARY:Gian van Veen 3:0 Fred Krueger
-DESCRIPTION:Round 1 – best of 5 sets\nGian van Veen (2)  vs  Fred Krueger
- \nRESULT: 3:0 (sets) – Gian van Veen advances\n\nSession: Sun 13 Dec eve
- ning session.\nStart time as listed by darts1.de - an estimate\, it moves 
- with the length of earlier matches. From round 2 on the order of play can 
- still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Spor
- ts.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nGian van Veen 3:0 Fred Krueger
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-13-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261213T221500Z
 DTEND:20261213T225900Z
 SUMMARY:Gary Anderson 3:0 Jurjen van der Velde
-DESCRIPTION:Round 1 – best of 5 sets\nGary Anderson (18)  vs  Jurjen van 
- der Velde\nRESULT: 3:0 (sets) – Gary Anderson advances\n\nSession: Sun 1
- 3 Dec evening session.\nStart time as listed by darts1.de - an estimate\, 
- it moves with the length of earlier matches. From round 2 on the order of 
- play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK:
-  Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nGary Anderson 3:0 Jurjen van der Veld
+ e
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-14-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261214T191500Z
 DTEND:20261214T201500Z
 SUMMARY:Haruki Muramatsu 3:0 Kim Huybrechts
-DESCRIPTION:Round 1 – best of 5 sets\nHaruki Muramatsu  vs  Kim Huybrecht
- s\nRESULT: 3:0 (sets) – Haruki Muramatsu advances\n\nSession: Mon 14 Dec
-  evening session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nHaruki Muramatsu 3:0 Kim Huybrechts
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-14-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261214T201500Z
 DTEND:20261214T211500Z
-SUMMARY:Rob Cross vs Derek Coulson
-DESCRIPTION:Round 1 – best of 5 sets\nRob Cross (24)  vs  Derek Coulson\n
- Result: not played yet\n\nSession: Mon 14 Dec evening session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:Rob Cross 3:0 Derek Coulson
+DESCRIPTION:Round 1 (best of 5 sets)\nRob Cross 3:0 Derek Coulson
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-14-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261214T211500Z
 DTEND:20261214T221500Z
-SUMMARY:🇦🇹 Ross Smith vs RUSTY-JAKE RODRIGUEZ
-DESCRIPTION:Round 1 – best of 5 sets\nRoss Smith (7)  vs  Rusty-Jake Rodr
- iguez\nResult: not played yet\n\nSession: Mon 14 Dec evening session.\nSta
- rt time as listed by darts1.de - an estimate\, it moves with the length of
-  earlier matches. From round 2 on the order of play can still change.\nTV:
-  Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refr
- eshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:🇦🇹 Ross Smith 3:1 RUSTY-JAKE RODRIGUEZ
+DESCRIPTION:Round 1 (best of 5 sets)\nRoss Smith 3:1 Rusty-Jake Rodriguez
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-14-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261214T221500Z
 DTEND:20261214T225900Z
-SUMMARY:Michael Smith vs Brody Klinge
-DESCRIPTION:Round 1 – best of 5 sets\nMichael Smith  vs  Brody Klinge\nRe
- sult: not played yet\n\nSession: Mon 14 Dec evening session.\nStart time a
- s listed by darts1.de - an estimate\, it moves with the length of earlier 
- matches. From round 2 on the order of play can still change.\nTV: Sport1 (
- free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14
- .12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:Michael Smith 3:0 Brody Klinge
+DESCRIPTION:Round 1 (best of 5 sets)\nMichael Smith 3:0 Brody Klinge
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T124500Z
 DTEND:20261215T134500Z
 SUMMARY:Justin Hood vs Daniel Larsson
-DESCRIPTION:Round 1 – best of 5 sets\nJustin Hood  vs  Daniel Larsson\nRe
- sult: not played yet\n\nSession: Tue 15 Dec afternoon session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJustin Hood vs Daniel Larsson\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T134500Z
 DTEND:20261215T144500Z
 SUMMARY:Daryl Gurney vs Andras Borbely
-DESCRIPTION:Round 1 – best of 5 sets\nDaryl Gurney (31)  vs  Andras Borbe
- ly\nResult: not played yet\n\nSession: Tue 15 Dec afternoon session.\nStar
- t time as listed by darts1.de - an estimate\, it moves with the length of 
- earlier matches. From round 2 on the order of play can still change.\nTV: 
- Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refre
- shed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nDaryl Gurney vs Andras Borbely\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T144500Z
 DTEND:20261215T154500Z
 SUMMARY:Alan Soutar vs Alexander Merkx
-DESCRIPTION:Round 1 – best of 5 sets\nAlan Soutar  vs  Alexander Merkx\nR
- esult: not played yet\n\nSession: Tue 15 Dec afternoon session.\nStart tim
- e as listed by darts1.de - an estimate\, it moves with the length of earli
- er matches. From round 2 on the order of play can still change.\nTV: Sport
- 1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed:
-  14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nAlan Soutar vs Alexander Merkx\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T154500Z
 DTEND:20261215T164500Z
 SUMMARY:Ryan Searle vs Tom Sykes
-DESCRIPTION:Round 1 – best of 5 sets\nRyan Searle (14)  vs  Tom Sykes\nRe
- sult: not played yet\n\nSession: Tue 15 Dec afternoon session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRyan Searle vs Tom Sykes\n\nStart tim
+ e is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T191500Z
 DTEND:20261215T201500Z
 SUMMARY:Cristo Reyes vs Archie Self
-DESCRIPTION:Round 1 – best of 5 sets\nCristo Reyes  vs  Archie Self\nResu
- lt: not played yet\n\nSession: Tue 15 Dec evening session.\nStart time as 
- listed by darts1.de - an estimate\, it moves with the length of earlier ma
- tches. From round 2 on the order of play can still change.\nTV: Sport1 (fr
- ee TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.1
- 2.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nCristo Reyes vs Archie Self\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T201500Z
 DTEND:20261215T211500Z
 SUMMARY:James Hurrell vs Charlie Manby
-DESCRIPTION:Round 1 – best of 5 sets\nJames Hurrell  vs  Charlie Manby\nR
- esult: not played yet\n\nSession: Tue 15 Dec evening session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJames Hurrell vs Charlie Manby\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T211500Z
 DTEND:20261215T221500Z
 SUMMARY:Jonny Clayton vs Joe Hunt
-DESCRIPTION:Round 1 – best of 5 sets\nJonny Clayton (5)  vs  Joe Hunt\nRe
- sult: not played yet\n\nSession: Tue 15 Dec evening session.\nStart time a
- s listed by darts1.de - an estimate\, it moves with the length of earlier 
- matches. From round 2 on the order of play can still change.\nTV: Sport1 (
- free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14
- .12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJonny Clayton vs Joe Hunt\n\nStart ti
+ me is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-15-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261215T221500Z
 DTEND:20261215T225900Z
 SUMMARY:Damon Heta vs Anton Ostlund
-DESCRIPTION:Round 1 – best of 5 sets\nDamon Heta (22)  vs  Anton Ostlund\
- nResult: not played yet\n\nSession: Tue 15 Dec evening session.\nStart tim
- e as listed by darts1.de - an estimate\, it moves with the length of earli
- er matches. From round 2 on the order of play can still change.\nTV: Sport
- 1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed:
-  14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nDamon Heta vs Anton Ostlund\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T124500Z
 DTEND:20261216T134500Z
 SUMMARY:Sebastian Bialecki vs Christian Perez
-DESCRIPTION:Round 1 – best of 5 sets\nSebastian Bialecki  vs  Christian P
- erez\nResult: not played yet\n\nSession: Wed 16 Dec afternoon session.\nSt
- art time as listed by darts1.de - an estimate\, it moves with the length o
- f earlier matches. From round 2 on the order of play can still change.\nTV
- : Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar ref
- reshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nSebastian Bialecki vs Christian Perez
+ \n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T134500Z
 DTEND:20261216T144500Z
 SUMMARY:Rob Owen vs David Cameron
-DESCRIPTION:Round 1 – best of 5 sets\nRob Owen  vs  David Cameron\nResult
- : not played yet\n\nSession: Wed 16 Dec afternoon session.\nStart time as 
- listed by darts1.de - an estimate\, it moves with the length of earlier ma
- tches. From round 2 on the order of play can still change.\nTV: Sport1 (fr
- ee TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.1
- 2.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRob Owen vs David Cameron\n\nStart ti
+ me is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T144500Z
 DTEND:20261216T154500Z
 SUMMARY:Kevin Doets vs Dawid Herberg
-DESCRIPTION:Round 1 – best of 5 sets\nKevin Doets (17)  vs  Dawid Herberg
- \nResult: not played yet\n\nSession: Wed 16 Dec afternoon session.\nStart 
- time as listed by darts1.de - an estimate\, it moves with the length of ea
- rlier matches. From round 2 on the order of play can still change.\nTV: Sp
- ort1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refresh
- ed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nKevin Doets vs Dawid Herberg\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T154500Z
 DTEND:20261216T164500Z
 SUMMARY:Josh Rock vs Adam Gawlas
-DESCRIPTION:Round 1 – best of 5 sets\nJosh Rock (13)  vs  Adam Gawlas\nRe
- sult: not played yet\n\nSession: Wed 16 Dec afternoon session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJosh Rock vs Adam Gawlas\n\nStart tim
+ e is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T191500Z
 DTEND:20261216T201500Z
 SUMMARY:Karel Sedlacek vs David Munyua
-DESCRIPTION:Round 1 – best of 5 sets\nKarel Sedlacek  vs  David Munyua\nR
- esult: not played yet\n\nSession: Wed 16 Dec evening session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nKarel Sedlacek vs David Munyua\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T201500Z
 DTEND:20261216T211500Z
 SUMMARY:Raymond van Barneveld vs Gemma Hayter
-DESCRIPTION:Round 1 – best of 5 sets\nRaymond van Barneveld  vs  Gemma Ha
- yter\nResult: not played yet\n\nSession: Wed 16 Dec evening session.\nStar
- t time as listed by darts1.de - an estimate\, it moves with the length of 
- earlier matches. From round 2 on the order of play can still change.\nTV: 
- Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refre
- shed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRaymond van Barneveld vs Gemma Hayter
+ \n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T211500Z
 DTEND:20261216T221500Z
 SUMMARY:Luke Humphries vs Owen Bates
-DESCRIPTION:Round 1 – best of 5 sets\nLuke Humphries (4)  vs  Owen Bates\
- nResult: not played yet\n\nSession: Wed 16 Dec evening session.\nStart tim
- e as listed by darts1.de - an estimate\, it moves with the length of earli
- er matches. From round 2 on the order of play can still change.\nTV: Sport
- 1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed:
-  14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nLuke Humphries vs Owen Bates\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261216T221500Z
 DTEND:20261216T225900Z
 SUMMARY:🇩🇪 NIKO SPRINGER vs Tom Bissell
-DESCRIPTION:Round 1 – best of 5 sets\nNiko Springer (30)  vs  Tom Bissell
- \nResult: not played yet\n\nSession: Wed 16 Dec evening session.\nStart ti
- me as listed by darts1.de - an estimate\, it moves with the length of earl
- ier matches. From round 2 on the order of play can still change.\nTV: Spor
- t1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed
- : 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nNiko Springer vs Tom Bissell\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T124500Z
 DTEND:20261217T134500Z
 SUMMARY:🇦🇹 MENSUR SULJOVIC vs Stef Kosters
-DESCRIPTION:Round 1 – best of 5 sets\nMensur Suljovic  vs  Stef Kosters\n
- Result: not played yet\n\nSession: Thu 17 Dec afternoon session.\nStart ti
- me as listed by darts1.de - an estimate\, it moves with the length of earl
- ier matches. From round 2 on the order of play can still change.\nTV: Spor
- t1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed
- : 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nMensur Suljovic vs Stef Kosters\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T134500Z
 DTEND:20261217T144500Z
 SUMMARY:Ritchie Edhouse vs Darius Labanauskas
-DESCRIPTION:Round 1 – best of 5 sets\nRitchie Edhouse  vs  Darius Labanau
- skas\nResult: not played yet\n\nSession: Thu 17 Dec afternoon session.\nSt
- art time as listed by darts1.de - an estimate\, it moves with the length o
- f earlier matches. From round 2 on the order of play can still change.\nTV
- : Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar ref
- reshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRitchie Edhouse vs Darius Labanauskas
+ \n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T144500Z
 DTEND:20261217T154500Z
 SUMMARY:Dirk van Duijvenbode vs Rudie van Staden
-DESCRIPTION:Round 1 – best of 5 sets\nDirk van Duijvenbode (23)  vs  Rudi
- e van Staden\nResult: not played yet\n\nSession: Thu 17 Dec afternoon sess
- ion.\nStart time as listed by darts1.de - an estimate\, it moves with the 
- length of earlier matches. From round 2 on the order of play can still cha
- nge.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCale
- ndar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nDirk van Duijvenbode vs Rudie van Sta
+ den\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T154500Z
 DTEND:20261217T164500Z
 SUMMARY:Stephen Bunting vs Motomu Sakai
-DESCRIPTION:Round 1 – best of 5 sets\nStephen Bunting (10)  vs  Motomu Sa
- kai\nResult: not played yet\n\nSession: Thu 17 Dec afternoon session.\nSta
- rt time as listed by darts1.de - an estimate\, it moves with the length of
-  earlier matches. From round 2 on the order of play can still change.\nTV:
-  Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refr
- eshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nStephen Bunting vs Motomu Sakai\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T191500Z
 DTEND:20261217T201500Z
 SUMMARY:🇩🇪 Bradley Brooks vs PAUL KROHNE
-DESCRIPTION:Round 1 – best of 5 sets\nBradley Brooks  vs  Paul Krohne\nRe
- sult: not played yet\n\nSession: Thu 17 Dec evening session.\nStart time a
- s listed by darts1.de - an estimate\, it moves with the length of earlier 
- matches. From round 2 on the order of play can still change.\nTV: Sport1 (
- free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14
- .12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nBradley Brooks vs Paul Krohne\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T201500Z
 DTEND:20261217T211500Z
 SUMMARY:Jermaine Wattimena vs Jesus Salate
-DESCRIPTION:Round 1 – best of 5 sets\nJermaine Wattimena (20)  vs  Jesus 
- Salate\nResult: not played yet\n\nSession: Thu 17 Dec evening session.\nSt
- art time as listed by darts1.de - an estimate\, it moves with the length o
- f earlier matches. From round 2 on the order of play can still change.\nTV
- : Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar ref
- reshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nJermaine Wattimena vs Jesus Salate\n\
+ nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T211500Z
 DTEND:20261217T221500Z
 SUMMARY:Gerwyn Price vs Raymond Smith
-DESCRIPTION:Round 1 – best of 5 sets\nGerwyn Price (3)  vs  Raymond Smith
- \nResult: not played yet\n\nSession: Thu 17 Dec evening session.\nStart ti
- me as listed by darts1.de - an estimate\, it moves with the length of earl
- ier matches. From round 2 on the order of play can still change.\nTV: Spor
- t1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed
- : 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nGerwyn Price vs Raymond Smith\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261217T221500Z
 DTEND:20261217T225900Z
 SUMMARY:Ricky Evans vs Darryl Pilgrim
-DESCRIPTION:Round 1 – best of 5 sets\nRicky Evans  vs  Darryl Pilgrim\nRe
- sult: not played yet\n\nSession: Thu 17 Dec evening session.\nStart time a
- s listed by darts1.de - an estimate\, it moves with the length of earlier 
- matches. From round 2 on the order of play can still change.\nTV: Sport1 (
- free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14
- .12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRicky Evans vs Darryl Pilgrim\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T124500Z
 DTEND:20261218T134500Z
 SUMMARY:Brendan Dolan vs Ryuta Arihara
-DESCRIPTION:Round 1 – best of 5 sets\nBrendan Dolan  vs  Ryuta Arihara\nR
- esult: not played yet\n\nSession: Fri 18 Dec afternoon session.\nStart tim
- e as listed by darts1.de - an estimate\, it moves with the length of earli
- er matches. From round 2 on the order of play can still change.\nTV: Sport
- 1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed:
-  14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nBrendan Dolan vs Ryuta Arihara\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T134500Z
 DTEND:20261218T144500Z
 SUMMARY:🇩🇪 Ryan Joyce vs LEON WEBER
-DESCRIPTION:Round 1 – best of 5 sets\nRyan Joyce (27)  vs  Leon Weber\nRe
- sult: not played yet\n\nSession: Fri 18 Dec afternoon session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRyan Joyce vs Leon Weber\n\nStart tim
+ e is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T144500Z
 DTEND:20261218T154500Z
 SUMMARY:Peter Wright vs Henry Coates
-DESCRIPTION:Round 1 – best of 5 sets\nPeter Wright  vs  Henry Coates\nRes
- ult: not played yet\n\nSession: Fri 18 Dec afternoon session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nPeter Wright vs Henry Coates\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T154500Z
 DTEND:20261218T164500Z
 SUMMARY:🇩🇪 MARTIN SCHINDLER vs Mario Vandenbogaerde
-DESCRIPTION:Round 1 – best of 5 sets\nMartin Schindler (12)  vs  Mario Va
- ndenbogaerde\nResult: not played yet\n\nSession: Fri 18 Dec afternoon sess
- ion.\nStart time as listed by darts1.de - an estimate\, it moves with the 
- length of earlier matches. From round 2 on the order of play can still cha
- nge.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCale
- ndar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nMartin Schindler vs Mario Vandenbogae
+ rde\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T191500Z
 DTEND:20261218T201500Z
 SUMMARY:Mickey Mansell vs Cam Crabtree
-DESCRIPTION:Round 1 – best of 5 sets\nMickey Mansell  vs  Cam Crabtree\nR
- esult: not played yet\n\nSession: Fri 18 Dec evening session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nMickey Mansell vs Cam Crabtree\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T201500Z
 DTEND:20261218T211500Z
 SUMMARY:Keane Barry vs Fallon Sherrock
-DESCRIPTION:Round 1 – best of 5 sets\nKeane Barry  vs  Fallon Sherrock\nR
- esult: not played yet\n\nSession: Fri 18 Dec evening session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nKeane Barry vs Fallon Sherrock\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T211500Z
 DTEND:20261218T221500Z
 SUMMARY:Michael van Gerwen vs Jose Marques
-DESCRIPTION:Round 1 – best of 5 sets\nMichael van Gerwen (6)  vs  Jose Ma
- rques\nResult: not played yet\n\nSession: Fri 18 Dec evening session.\nSta
- rt time as listed by darts1.de - an estimate\, it moves with the length of
-  earlier matches. From round 2 on the order of play can still change.\nTV:
-  Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refr
- eshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nMichael van Gerwen vs Jose Marques\n\
+ nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261218T221500Z
 DTEND:20261218T225900Z
 SUMMARY:William O'Connor vs Lihao Wen
-DESCRIPTION:Round 1 – best of 5 sets\nWilliam O'Connor (29)  vs  Lihao We
- n\nResult: not played yet\n\nSession: Fri 18 Dec evening session.\nStart t
- ime as listed by darts1.de - an estimate\, it moves with the length of ear
- lier matches. From round 2 on the order of play can still change.\nTV: Spo
- rt1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshe
- d: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nWilliam O'Connor vs Lihao Wen\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T124500Z
 DTEND:20261219T134500Z
 SUMMARY:Richard Veenstra vs Man Lok Leung
-DESCRIPTION:Round 1 – best of 5 sets\nRichard Veenstra  vs  Man Lok Leung
- \nResult: not played yet\n\nSession: Sat 19 Dec afternoon session.\nStart 
- time as listed by darts1.de - an estimate\, it moves with the length of ea
- rlier matches. From round 2 on the order of play can still change.\nTV: Sp
- ort1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refresh
- ed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRichard Veenstra vs Man Lok Leung\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T134500Z
 DTEND:20261219T144500Z
 SUMMARY:Dave Chisnall vs Lisa Ashton
-DESCRIPTION:Round 1 – best of 5 sets\nDave Chisnall  vs  Lisa Ashton\nRes
- ult: not played yet\n\nSession: Sat 19 Dec afternoon session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nDave Chisnall vs Lisa Ashton\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T144500Z
 DTEND:20261219T154500Z
 SUMMARY:Krzysztof Ratajski vs Jim Long
-DESCRIPTION:Round 1 – best of 5 sets\nKrzysztof Ratajski (21)  vs  Jim Lo
- ng\nResult: not played yet\n\nSession: Sat 19 Dec afternoon session.\nStar
- t time as listed by darts1.de - an estimate\, it moves with the length of 
- earlier matches. From round 2 on the order of play can still change.\nTV: 
- Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refre
- shed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nKrzysztof Ratajski vs Jim Long\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T154500Z
 DTEND:20261219T164500Z
 SUMMARY:Danny Noppert vs Brayden Hall
-DESCRIPTION:Round 1 – best of 5 sets\nDanny Noppert (15)  vs  Brayden Hal
- l\nResult: not played yet\n\nSession: Sat 19 Dec afternoon session.\nStart
-  time as listed by darts1.de - an estimate\, it moves with the length of e
- arlier matches. From round 2 on the order of play can still change.\nTV: S
- port1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refres
- hed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nDanny Noppert vs Brayden Hall\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T191500Z
 DTEND:20261219T201500Z
 SUMMARY:Mike De Decker vs Nitin Kumar
-DESCRIPTION:Round 1 – best of 5 sets\nMike De Decker  vs  Nitin Kumar\nRe
- sult: not played yet\n\nSession: Sat 19 Dec evening session.\nStart time a
- s listed by darts1.de - an estimate\, it moves with the length of earlier 
- matches. From round 2 on the order of play can still change.\nTV: Sport1 (
- free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14
- .12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nMike De Decker vs Nitin Kumar\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T201500Z
 DTEND:20261219T211500Z
 SUMMARY:🇩🇪🇩🇪 RICARDO PIETRECZKO vs DANIEL KLOSE
-DESCRIPTION:Round 1 – best of 5 sets\nRicardo Pietreczko  vs  Daniel Klos
- e\nResult: not played yet\n\nSession: Sat 19 Dec evening session.\nStart t
- ime as listed by darts1.de - an estimate\, it moves with the length of ear
- lier matches. From round 2 on the order of play can still change.\nTV: Spo
- rt1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshe
- d: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nRicardo Pietreczko vs Daniel Klose\n\
+ nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T211500Z
 DTEND:20261219T221500Z
 SUMMARY:Nathan Aspinall vs Jimmy van Schie
-DESCRIPTION:Round 1 – best of 5 sets\nNathan Aspinall (9)  vs  Jimmy van 
- Schie\nResult: not played yet\n\nSession: Sat 19 Dec evening session.\nSta
- rt time as listed by darts1.de - an estimate\, it moves with the length of
-  earlier matches. From round 2 on the order of play can still change.\nTV:
-  Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refr
- eshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nNathan Aspinall vs Jimmy van Schie\n\
+ nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261219T221500Z
 DTEND:20261219T225900Z
 SUMMARY:Luke Woodhouse vs Ben Robb
-DESCRIPTION:Round 1 – best of 5 sets\nLuke Woodhouse (19)  vs  Ben Robb\n
- Result: not played yet\n\nSession: Sat 19 Dec evening session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 1 (best of 5 sets)\nLuke Woodhouse vs Ben Robb\n\nStart t
+ ime is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T124500Z
 DTEND:20261220T134500Z
 SUMMARY:Luke Littler vs Adam Sevada
-DESCRIPTION:Round 2 – best of 5 sets\nLuke Littler (1)  vs  Adam Sevada\n
- Result: not played yet\n\nSession: Sun 20 Dec afternoon session.\nStart ti
- me as listed by darts1.de - an estimate\, it moves with the length of earl
- ier matches. From round 2 on the order of play can still change.\nTV: Spor
- t1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed
- : 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nLuke Littler vs Adam Sevada\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T134500Z
 DTEND:20261220T144500Z
 SUMMARY:Joe Cullen vs Scott Williams
-DESCRIPTION:Round 2 – best of 5 sets\nJoe Cullen (32)  vs  Scott Williams
- \nResult: not played yet\n\nSession: Sun 20 Dec afternoon session.\nStart 
- time as listed by darts1.de - an estimate\, it moves with the length of ea
- rlier matches. From round 2 on the order of play can still change.\nTV: Sp
- ort1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refresh
- ed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nJoe Cullen vs Scott Williams\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T144500Z
 DTEND:20261220T154500Z
 SUMMARY:Cor Dekker vs Ian White
-DESCRIPTION:Round 2 – best of 5 sets\nCor Dekker  vs  Ian White\nResult: 
- not played yet\n\nSession: Sun 20 Dec afternoon session.\nStart time as li
- sted by darts1.de - an estimate\, it moves with the length of earlier matc
- hes. From round 2 on the order of play can still change.\nTV: Sport1 (free
-  TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.
- 2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nCor Dekker vs Ian White\n\nStart time
+  is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T154500Z
 DTEND:20261220T164500Z
 SUMMARY:Doets / Herberg vs Connor Scutt
-DESCRIPTION:Round 2 – best of 5 sets\nKevin Doets / Dawid Herberg  vs  Co
- nnor Scutt\nSlash = the winner of that earlier match is not decided yet\; 
- the title updates automatically.\n\nSession: Sun 20 Dec afternoon session.
- \nStart time as listed by darts1.de - an estimate\, it moves with the leng
- th of earlier matches. From round 2 on the order of play can still change.
- \nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar
-  refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nKevin Doets / Dawid Herberg vs Connor
+  Scutt\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T191500Z
 DTEND:20261220T201500Z
 SUMMARY:🇩🇪 Beau Greaves vs GABRIEL CLEMENS
-DESCRIPTION:Round 2 – best of 5 sets\nBeau Greaves  vs  Gabriel Clemens\n
- Result: not played yet\n\nSession: Sun 20 Dec evening session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nBeau Greaves vs Gabriel Clemens\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T201500Z
 DTEND:20261220T211500Z
 SUMMARY:Jack Drayton vs Jeffrey de Graaf
-DESCRIPTION:Round 2 – best of 5 sets\nJack Drayton  vs  Jeffrey de Graaf\
- nResult: not played yet\n\nSession: Sun 20 Dec evening session.\nStart tim
- e as listed by darts1.de - an estimate\, it moves with the length of earli
- er matches. From round 2 on the order of play can still change.\nTV: Sport
- 1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed:
-  14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nJack Drayton vs Jeffrey de Graaf\n\nS
+ tart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T211500Z
 DTEND:20261220T221500Z
 SUMMARY:Aspinall / van Schie vs Callan Rydz
-DESCRIPTION:Round 2 – best of 5 sets\nNathan Aspinall / Jimmy van Schie  
- vs  Callan Rydz\nSlash = the winner of that earlier match is not decided y
- et\; the title updates automatically.\n\nSession: Sun 20 Dec evening sessi
- on.\nStart time as listed by darts1.de - an estimate\, it moves with the l
- ength of earlier matches. From round 2 on the order of play can still chan
- ge.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalen
- dar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nNathan Aspinall / Jimmy van Schie vs 
+ Callan Rydz\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261220T221500Z
 DTEND:20261220T225900Z
-SUMMARY:🇩🇪 Cross / Coulson vs PIETRECZKO / KLOSE
-DESCRIPTION:Round 2 – best of 5 sets\nRob Cross / Derek Coulson  vs  Rica
- rdo Pietreczko / Daniel Klose\nSlash = the winner of that earlier match is
-  not decided yet\; the title updates automatically.\n\nSession: Sun 20 Dec
-  evening session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:🇩🇪 Rob Cross vs PIETRECZKO / KLOSE
+DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko / Dan
+ iel Klose\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T124500Z
 DTEND:20261221T134500Z
 SUMMARY:🇩🇪? Humphries / Bates vs Brooks / KROHNE
-DESCRIPTION:Round 2 – best of 5 sets\nLuke Humphries / Owen Bates  vs  Br
- adley Brooks / Paul Krohne\nSlash = the winner of that earlier match is no
- t decided yet\; the title updates automatically.\n\nSession: Mon 21 Dec af
- ternoon session.\nStart time as listed by darts1.de - an estimate\, it mov
- es with the length of earlier matches. From round 2 on the order of play c
- an still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky S
- ports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nLuke Humphries / Owen Bates vs Bradle
+ y Brooks / Paul Krohne\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T134500Z
 DTEND:20261221T144500Z
 SUMMARY:O'Connor / Wen vs Edhouse / Labanauskas
-DESCRIPTION:Round 2 – best of 5 sets\nWilliam O'Connor / Lihao Wen  vs  R
- itchie Edhouse / Darius Labanauskas\nSlash = the winner of that earlier ma
- tch is not decided yet\; the title updates automatically.\n\nSession: Mon 
- 21 Dec afternoon session.\nStart time as listed by darts1.de - an estimate
- \, it moves with the length of earlier matches. From round 2 on the order 
- of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. 
- UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nWilliam O'Connor / Lihao Wen vs Ritch
+ ie Edhouse / Darius Labanauskas\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T144500Z
 DTEND:20261221T154500Z
 SUMMARY:Rock / Gawlas vs Hurrell / Manby
-DESCRIPTION:Round 2 – best of 5 sets\nJosh Rock / Adam Gawlas  vs  James 
- Hurrell / Charlie Manby\nSlash = the winner of that earlier match is not d
- ecided yet\; the title updates automatically.\n\nSession: Mon 21 Dec after
- noon session.\nStart time as listed by darts1.de - an estimate\, it moves 
- with the length of earlier matches. From round 2 on the order of play can 
- still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Spor
- ts.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nJosh Rock / Adam Gawlas vs James Hurr
+ ell / Charlie Manby\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T154500Z
 DTEND:20261221T164500Z
 SUMMARY:Wattimena / Salate vs Evans / Pilgrim
-DESCRIPTION:Round 2 – best of 5 sets\nJermaine Wattimena / Jesus Salate  
- vs  Ricky Evans / Darryl Pilgrim\nSlash = the winner of that earlier match
-  is not decided yet\; the title updates automatically.\n\nSession: Mon 21 
- Dec afternoon session.\nStart time as listed by darts1.de - an estimate\, 
- it moves with the length of earlier matches. From round 2 on the order of 
- play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK:
-  Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena / Jesus Salate vs 
+ Ricky Evans / Darryl Pilgrim\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T191500Z
 DTEND:20261221T201500Z
 SUMMARY:Clayton / Hunt vs Reyes / Self
-DESCRIPTION:Round 2 – best of 5 sets\nJonny Clayton / Joe Hunt  vs  Crist
- o Reyes / Archie Self\nSlash = the winner of that earlier match is not dec
- ided yet\; the title updates automatically.\n\nSession: Mon 21 Dec evening
-  session.\nStart time as listed by darts1.de - an estimate\, it moves with
-  the length of earlier matches. From round 2 on the order of play can stil
- l change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\
- nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nJonny Clayton / Joe Hunt vs Cristo Re
+ yes / Archie Self\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T201500Z
 DTEND:20261221T211500Z
 SUMMARY:Andrew Gilding vs Haruki Muramatsu
-DESCRIPTION:Round 2 – best of 5 sets\nAndrew Gilding (28)  vs  Haruki Mur
- amatsu\nResult: not played yet\n\nSession: Mon 21 Dec evening session.\nSt
- art time as listed by darts1.de - an estimate\, it moves with the length o
- f earlier matches. From round 2 on the order of play can still change.\nTV
- : Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar ref
- reshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nAndrew Gilding vs Haruki Muramatsu\n\
+ nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T211500Z
 DTEND:20261221T221500Z
 SUMMARY:🇩🇪? SCHINDLER / Vandenbogaerde vs Sedlacek / Munyua
-DESCRIPTION:Round 2 – best of 5 sets\nMartin Schindler / Mario Vandenboga
- erde  vs  Karel Sedlacek / David Munyua\nSlash = the winner of that earlie
- r match is not decided yet\; the title updates automatically.\n\nSession: 
- Mon 21 Dec evening session.\nStart time as listed by darts1.de - an estima
- te\, it moves with the length of earlier matches. From round 2 on the orde
- r of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV
- . UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nMartin Schindler / Mario Vandenbogaer
+ de vs Karel Sedlacek / David Munyua\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261221T221500Z
 DTEND:20261221T225900Z
 SUMMARY:Ratajski / Long vs Bialecki / Perez
-DESCRIPTION:Round 2 – best of 5 sets\nKrzysztof Ratajski / Jim Long  vs  
- Sebastian Bialecki / Christian Perez\nSlash = the winner of that earlier m
- atch is not decided yet\; the title updates automatically.\n\nSession: Mon
-  21 Dec evening session.\nStart time as listed by darts1.de - an estimate\
- , it moves with the length of earlier matches. From round 2 on the order o
- f play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. U
- K: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nKrzysztof Ratajski / Jim Long vs Seba
+ stian Bialecki / Christian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T124500Z
 DTEND:20261222T134500Z
 SUMMARY:Gian van Veen vs Wright / Coates
-DESCRIPTION:Round 2 – best of 5 sets\nGian van Veen (2)  vs  Peter Wright
-  / Henry Coates\nSlash = the winner of that earlier match is not decided y
- et\; the title updates automatically.\n\nSession: Tue 22 Dec afternoon ses
- sion.\nStart time as listed by darts1.de - an estimate\, it moves with the
-  length of earlier matches. From round 2 on the order of play can still ch
- ange.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCal
- endar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nGian van Veen vs Peter Wright / Henry
+  Coates\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T134500Z
 DTEND:20261222T144500Z
 SUMMARY:🇦🇹? Gurney / Borbely vs SULJOVIC / Kosters
-DESCRIPTION:Round 2 – best of 5 sets\nDaryl Gurney / Andras Borbely  vs  
- Mensur Suljovic / Stef Kosters\nSlash = the winner of that earlier match i
- s not decided yet\; the title updates automatically.\n\nSession: Tue 22 De
- c afternoon session.\nStart time as listed by darts1.de - an estimate\, it
-  moves with the length of earlier matches. From round 2 on the order of pl
- ay can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: S
- ky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney / Andras Borbely vs Mens
+ ur Suljovic / Stef Kosters\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T144500Z
 DTEND:20261222T154500Z
 SUMMARY:Noppert / Hall vs Hood / Larsson
-DESCRIPTION:Round 2 – best of 5 sets\nDanny Noppert / Brayden Hall  vs  J
- ustin Hood / Daniel Larsson\nSlash = the winner of that earlier match is n
- ot decided yet\; the title updates automatically.\n\nSession: Tue 22 Dec a
- fternoon session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nDanny Noppert / Brayden Hall vs Justi
+ n Hood / Daniel Larsson\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T154500Z
 DTEND:20261222T164500Z
-SUMMARY:Gary Anderson vs M.Smith / Klinge
-DESCRIPTION:Round 2 – best of 5 sets\nGary Anderson (18)  vs  Michael Smi
- th / Brody Klinge\nSlash = the winner of that earlier match is not decided
-  yet\; the title updates automatically.\n\nSession: Tue 22 Dec afternoon s
- ession.\nStart time as listed by darts1.de - an estimate\, it moves with t
- he length of earlier matches. From round 2 on the order of play can still 
- change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nC
- alendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:Gary Anderson vs Michael Smith
+DESCRIPTION:Round 2 (best of 5 sets)\nGary Anderson vs Michael Smith\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T191500Z
 DTEND:20261222T201500Z
-SUMMARY:🇦🇹? Ro.Smith / RODRIGUEZ vs Owen / Cameron
-DESCRIPTION:Round 2 – best of 5 sets\nRoss Smith / Rusty-Jake Rodriguez  
- vs  Rob Owen / David Cameron\nSlash = the winner of that earlier match is 
- not decided yet\; the title updates automatically.\n\nSession: Tue 22 Dec 
- evening session.\nStart time as listed by darts1.de - an estimate\, it mov
- es with the length of earlier matches. From round 2 on the order of play c
- an still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky S
- ports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:Ross Smith vs Owen / Cameron
+DESCRIPTION:Round 2 (best of 5 sets)\nRoss Smith vs Rob Owen / David Camero
+ n\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 2,Austria
+CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T201500Z
 DTEND:20261222T211500Z
 SUMMARY:Niels Zonneveld vs Paolo Nebrida
-DESCRIPTION:Round 2 – best of 5 sets\nNiels Zonneveld (26)  vs  Paolo Neb
- rida\nResult: not played yet\n\nSession: Tue 22 Dec evening session.\nStar
- t time as listed by darts1.de - an estimate\, it moves with the length of 
- earlier matches. From round 2 on the order of play can still change.\nTV: 
- Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refre
- shed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nNiels Zonneveld vs Paolo Nebrida\n\nS
+ tart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T211500Z
 DTEND:20261222T221500Z
 SUMMARY:🇩🇪 Bunting / Sakai vs LUKAS WENIG
-DESCRIPTION:Round 2 – best of 5 sets\nStephen Bunting / Motomu Sakai  vs 
-  Lukas Wenig\nSlash = the winner of that earlier match is not decided yet\
- ; the title updates automatically.\n\nSession: Tue 22 Dec evening session.
- \nStart time as listed by darts1.de - an estimate\, it moves with the leng
- th of earlier matches. From round 2 on the order of play can still change.
- \nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar
-  refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting / Motomu Sakai vs Luk
+ as Wenig\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261222T221500Z
 DTEND:20261222T225900Z
 SUMMARY:van Duijvenbode / van Staden vs van Barneveld / Hayter
-DESCRIPTION:Round 2 – best of 5 sets\nDirk van Duijvenbode / Rudie van St
- aden  vs  Raymond van Barneveld / Gemma Hayter\nSlash = the winner of that
-  earlier match is not decided yet\; the title updates automatically.\n\nSe
- ssion: Tue 22 Dec evening session.\nStart time as listed by darts1.de - an
-  estimate\, it moves with the length of earlier matches. From round 2 on t
- he order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / P
- luto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nDirk van Duijvenbode / Rudie van Stad
+ en vs Raymond van Barneveld / Gemma Hayter\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T124500Z
 DTEND:20261223T134500Z
 SUMMARY:Price / Ra.Smith vs Soutar / Merkx
-DESCRIPTION:Round 2 – best of 5 sets\nGerwyn Price / Raymond Smith  vs  A
- lan Soutar / Alexander Merkx\nSlash = the winner of that earlier match is 
- not decided yet\; the title updates automatically.\n\nSession: Wed 23 Dec 
- afternoon session.\nStart time as listed by darts1.de - an estimate\, it m
- oves with the length of earlier matches. From round 2 on the order of play
-  can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky
-  Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nGerwyn Price / Raymond Smith vs Alan 
+ Soutar / Alexander Merkx\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T134500Z
 DTEND:20261223T144500Z
 SUMMARY:🇩🇪? SPRINGER / Bissell vs Dolan / Arihara
-DESCRIPTION:Round 2 – best of 5 sets\nNiko Springer / Tom Bissell  vs  Br
- endan Dolan / Ryuta Arihara\nSlash = the winner of that earlier match is n
- ot decided yet\; the title updates automatically.\n\nSession: Wed 23 Dec a
- fternoon session.\nStart time as listed by darts1.de - an estimate\, it mo
- ves with the length of earlier matches. From round 2 on the order of play 
- can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky 
- Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer / Tom Bissell vs Brenda
+ n Dolan / Ryuta Arihara\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T144500Z
 DTEND:20261223T154500Z
 SUMMARY:Searle / Sykes vs Mansell / Crabtree
-DESCRIPTION:Round 2 – best of 5 sets\nRyan Searle / Tom Sykes  vs  Mickey
-  Mansell / Cam Crabtree\nSlash = the winner of that earlier match is not d
- ecided yet\; the title updates automatically.\n\nSession: Wed 23 Dec after
- noon session.\nStart time as listed by darts1.de - an estimate\, it moves 
- with the length of earlier matches. From round 2 on the order of play can 
- still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Spor
- ts.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nRyan Searle / Tom Sykes vs Mickey Man
+ sell / Cam Crabtree\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T154500Z
 DTEND:20261223T164500Z
 SUMMARY:Woodhouse / Robb vs Veenstra / Lok Leung
-DESCRIPTION:Round 2 – best of 5 sets\nLuke Woodhouse / Ben Robb  vs  Rich
- ard Veenstra / Man Lok Leung\nSlash = the winner of that earlier match is 
- not decided yet\; the title updates automatically.\n\nSession: Wed 23 Dec 
- afternoon session.\nStart time as listed by darts1.de - an estimate\, it m
- oves with the length of earlier matches. From round 2 on the order of play
-  can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky
-  Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nLuke Woodhouse / Ben Robb vs Richard 
+ Veenstra / Man Lok Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T191500Z
 DTEND:20261223T201500Z
 SUMMARY:van Gerwen / Marques vs Barry / Sherrock
-DESCRIPTION:Round 2 – best of 5 sets\nMichael van Gerwen / Jose Marques  
- vs  Keane Barry / Fallon Sherrock\nSlash = the winner of that earlier matc
- h is not decided yet\; the title updates automatically.\n\nSession: Wed 23
-  Dec evening session.\nStart time as listed by darts1.de - an estimate\, i
- t moves with the length of earlier matches. From round 2 on the order of p
- lay can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: 
- Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nMichael van Gerwen / Jose Marques vs 
+ Keane Barry / Fallon Sherrock\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T201500Z
 DTEND:20261223T211500Z
 SUMMARY:🇩🇪? Joyce / WEBER vs De Decker / Kumar
-DESCRIPTION:Round 2 – best of 5 sets\nRyan Joyce / Leon Weber  vs  Mike D
- e Decker / Nitin Kumar\nSlash = the winner of that earlier match is not de
- cided yet\; the title updates automatically.\n\nSession: Wed 23 Dec evenin
- g session.\nStart time as listed by darts1.de - an estimate\, it moves wit
- h the length of earlier matches. From round 2 on the order of play can sti
- ll change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.
- \nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce / Leon Weber vs Mike De De
+ cker / Nitin Kumar\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T211500Z
 DTEND:20261223T221500Z
 SUMMARY:🇩🇪 Wessel Nijman vs MAX HOPP
-DESCRIPTION:Round 2 – best of 5 sets\nWessel Nijman (11)  vs  Max Hopp\nR
- esult: not played yet\n\nSession: Wed 23 Dec evening session.\nStart time 
- as listed by darts1.de - an estimate\, it moves with the length of earlier
-  matches. From round 2 on the order of play can still change.\nTV: Sport1 
- (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 1
- 4.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nWessel Nijman vs Max Hopp\n\nStart ti
+ me is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-3@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261223T221500Z
 DTEND:20261223T225900Z
 SUMMARY:Heta / Ostlund vs Chisnall / Ashton
-DESCRIPTION:Round 2 – best of 5 sets\nDamon Heta / Anton Ostlund  vs  Dav
- e Chisnall / Lisa Ashton\nSlash = the winner of that earlier match is not 
- decided yet\; the title updates automatically.\n\nSession: Wed 23 Dec even
- ing session.\nStart time as listed by darts1.de - an estimate\, it moves w
- ith the length of earlier matches. From round 2 on the order of play can s
- till change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sport
- s.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 2 (best of 5 sets)\nDamon Heta / Anton Ostlund vs Dave Ch
+ isnall / Lisa Ashton\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261227T124500Z
 DTEND:20261227T141500Z
 SUMMARY:Littler / Sevada vs Cullen / Williams
-DESCRIPTION:Round 3 – best of 7 sets\nLuke Littler / Adam Sevada  vs  Joe
-  Cullen / Scott Williams\nSlash = the winner of that earlier match is not 
- decided yet\; the title updates automatically.\n\nSession: Sun 27 Dec afte
- rnoon session.\nStart time as listed by darts1.de - an estimate\, it moves
-  with the length of earlier matches. From round 2 on the order of play can
-  still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Spo
- rts.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Littler / Adam Sevada vs Joe Cul
+ len / Scott Williams\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261227T141500Z
 DTEND:20261227T154500Z
 SUMMARY:Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nCor Dekker / Ian White  vs  Kevin D
- oets / Dawid Herberg / Connor Scutt\nSlash = the winner of that earlier ma
- tch is not decided yet\; the title updates automatically.\n\nSession: Sun 
- 27 Dec afternoon session.\nStart time as listed by darts1.de - an estimate
- \, it moves with the length of earlier matches. From round 2 on the order 
- of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. 
- UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nCor Dekker / Ian White vs Kevin Doets
+  / Dawid Herberg / Connor Scutt\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261227T154500Z
 DTEND:20261227T171500Z
 SUMMARY:🇩🇪? Greaves / CLEMENS vs Drayton / de Graaf
-DESCRIPTION:Round 3 – best of 7 sets\nBeau Greaves / Gabriel Clemens  vs 
-  Jack Drayton / Jeffrey de Graaf\nSlash = the winner of that earlier match
-  is not decided yet\; the title updates automatically.\n\nSession: Sun 27 
- Dec afternoon session.\nStart time as listed by darts1.de - an estimate\, 
- it moves with the length of earlier matches. From round 2 on the order of 
- play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK:
-  Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nBeau Greaves / Gabriel Clemens vs Jac
+ k Drayton / Jeffrey de Graaf\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261227T191500Z
 DTEND:20261227T204500Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nNathan Aspinall / Jimmy van Schie /
-  Callan Rydz  vs  Rob Cross / Derek Coulson / Ricardo Pietreczko / Daniel 
- Klose\nSlash = the winner of that earlier match is not decided yet\; the t
- itle updates automatically.\n\nSession: Sun 27 Dec evening session.\nStart
-  time as listed by darts1.de - an estimate\, it moves with the length of e
- arlier matches. From round 2 on the order of play can still change.\nTV: S
- port1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refres
- hed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Jimmy van Schie / C
+ allan Rydz vs Rob Cross / Ricardo Pietreczko / Daniel Klose\n\nStart time 
+ is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nLuke Humphries / Owen Bates / Bradl
- ey Brooks / Paul Krohne  vs  William O'Connor / Lihao Wen / Ritchie Edhous
- e / Darius Labanauskas\nSlash = the winner of that earlier match is not de
- cided yet\; the title updates automatically.\n\nSession: Sun 27 Dec evenin
- g session.\nStart time as listed by darts1.de - an estimate\, it moves wit
- h the length of earlier matches. From round 2 on the order of play can sti
- ll change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.
- \nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Owen Bates / Bradley
+  Brooks / Paul Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse / 
+ Darius Labanauskas\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261227T221500Z
 DTEND:20261227T225900Z
 SUMMARY:Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nJosh Rock / Adam Gawlas / James Hur
- rell / Charlie Manby  vs  Jermaine Wattimena / Jesus Salate / Ricky Evans 
- / Darryl Pilgrim\nSlash = the winner of that earlier match is not decided 
- yet\; the title updates automatically.\n\nSession: Sun 27 Dec evening sess
- ion.\nStart time as listed by darts1.de - an estimate\, it moves with the 
- length of earlier matches. From round 2 on the order of play can still cha
- nge.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCale
- ndar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nJosh Rock / Adam Gawlas / James Hurre
+ ll / Charlie Manby vs Jermaine Wattimena / Jesus Salate / Ricky Evans / Da
+ rryl Pilgrim\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261228T124500Z
 DTEND:20261228T141500Z
 SUMMARY:Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nJonny Clayton / Joe Hunt / Cristo R
- eyes / Archie Self  vs  Andrew Gilding / Haruki Muramatsu\nSlash = the win
- ner of that earlier match is not decided yet\; the title updates automatic
- ally.\n\nSession: Mon 28 Dec afternoon session.\nStart time as listed by d
- arts1.de - an estimate\, it moves with the length of earlier matches. From
-  round 2 on the order of play can still change.\nTV: Sport1 (free TV\, Joy
- n)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:0
- 2 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nJonny Clayton / Joe Hunt / Cristo Rey
+ es / Archie Self vs Andrew Gilding / Haruki Muramatsu\n\nStart time is an 
+ estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nMartin Schindler / Mario Vandenboga
- erde / Karel Sedlacek / David Munyua  vs  Krzysztof Ratajski / Jim Long / 
- Sebastian Bialecki / Christian Perez\nSlash = the winner of that earlier m
- atch is not decided yet\; the title updates automatically.\n\nSession: Mon
-  28 Dec afternoon session.\nStart time as listed by darts1.de - an estimat
- e\, it moves with the length of earlier matches. From round 2 on the order
-  of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV.
-  UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Mario Vandenbogaer
+ de / Karel Sedlacek / David Munyua vs Krzysztof Ratajski / Jim Long / Seba
+ stian Bialecki / Christian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261228T154500Z
 DTEND:20261228T171500Z
 SUMMARY:🇦🇹? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nGian van Veen / Peter Wright / Henr
- y Coates  vs  Daryl Gurney / Andras Borbely / Mensur Suljovic / Stef Koste
- rs\nSlash = the winner of that earlier match is not decided yet\; the titl
- e updates automatically.\n\nSession: Mon 28 Dec afternoon session.\nStart 
- time as listed by darts1.de - an estimate\, it moves with the length of ea
- rlier matches. From round 2 on the order of play can still change.\nTV: Sp
- ort1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refresh
- ed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen / Peter Wright / Henry 
+ Coates vs Daryl Gurney / Andras Borbely / Mensur Suljovic / Stef Kosters\n
+ \nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261228T191500Z
 DTEND:20261228T204500Z
 SUMMARY:Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nDanny Noppert / Brayden Hall / Just
- in Hood / Daniel Larsson  vs  Gary Anderson / Michael Smith / Brody Klinge
- \nSlash = the winner of that earlier match is not decided yet\; the title 
- updates automatically.\n\nSession: Mon 28 Dec evening session.\nStart time
-  as listed by darts1.de - an estimate\, it moves with the length of earlie
- r matches. From round 2 on the order of play can still change.\nTV: Sport1
-  (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 
- 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nDanny Noppert / Brayden Hall / Justin
+  Hood / Daniel Larsson vs Gary Anderson / Michael Smith\n\nStart time is a
+ n estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261228T204500Z
 DTEND:20261228T221500Z
-SUMMARY:🇦🇹? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nRoss Smith / Rusty-Jake Rodriguez /
-  Rob Owen / David Cameron  vs  Niels Zonneveld / Paolo Nebrida\nSlash = th
- e winner of that earlier match is not decided yet\; the title updates auto
- matically.\n\nSession: Mon 28 Dec evening session.\nStart time as listed b
- y darts1.de - an estimate\, it moves with the length of earlier matches. F
- rom round 2 on the order of play can still change.\nTV: Sport1 (free TV\, 
- Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 2
- 2:02 CET
-LOCATION:Alexandra Palace\, London
+SUMMARY:Round 3 – pairing TBC
+DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith / Rob Owen / David Cameron
+  vs Niels Zonneveld / Paolo Nebrida\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 3,Austria
+CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nStephen Bunting / Motomu Sakai / Lu
- kas Wenig  vs  Dirk van Duijvenbode / Rudie van Staden / Raymond van Barne
- veld / Gemma Hayter\nSlash = the winner of that earlier match is not decid
- ed yet\; the title updates automatically.\n\nSession: Mon 28 Dec evening s
- ession.\nStart time as listed by darts1.de - an estimate\, it moves with t
- he length of earlier matches. From round 2 on the order of play can still 
- change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nC
- alendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Motomu Sakai / Luka
+ s Wenig vs Dirk van Duijvenbode / Rudie van Staden / Raymond van Barneveld
+  / Gemma Hayter\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261229T124500Z
 DTEND:20261229T141500Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nGerwyn Price / Raymond Smith / Alan
-  Soutar / Alexander Merkx  vs  Niko Springer / Tom Bissell / Brendan Dolan
-  / Ryuta Arihara\nSlash = the winner of that earlier match is not decided 
- yet\; the title updates automatically.\n\nSession: Tue 29 Dec afternoon se
- ssion.\nStart time as listed by darts1.de - an estimate\, it moves with th
- e length of earlier matches. From round 2 on the order of play can still c
- hange.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCa
- lendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nGerwyn Price / Raymond Smith / Alan S
+ outar / Alexander Merkx vs Niko Springer / Tom Bissell / Brendan Dolan / R
+ yuta Arihara\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261229T141500Z
 DTEND:20261229T154500Z
 SUMMARY:Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nRyan Searle / Tom Sykes / Mickey Ma
- nsell / Cam Crabtree  vs  Luke Woodhouse / Ben Robb / Richard Veenstra / M
- an Lok Leung\nSlash = the winner of that earlier match is not decided yet\
- ; the title updates automatically.\n\nSession: Tue 29 Dec afternoon sessio
- n.\nStart time as listed by darts1.de - an estimate\, it moves with the le
- ngth of earlier matches. From round 2 on the order of play can still chang
- e.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCalend
- ar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nRyan Searle / Tom Sykes / Mickey Mans
+ ell / Cam Crabtree vs Luke Woodhouse / Ben Robb / Richard Veenstra / Man L
+ ok Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261229T154500Z
 DTEND:20261229T171500Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nMichael van Gerwen / Jose Marques /
-  Keane Barry / Fallon Sherrock  vs  Ryan Joyce / Leon Weber / Mike De Deck
- er / Nitin Kumar\nSlash = the winner of that earlier match is not decided 
- yet\; the title updates automatically.\n\nSession: Tue 29 Dec afternoon se
- ssion.\nStart time as listed by darts1.de - an estimate\, it moves with th
- e length of earlier matches. From round 2 on the order of play can still c
- hange.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV. UK: Sky Sports.\nCa
- lendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nMichael van Gerwen / Jose Marques / K
+ eane Barry / Fallon Sherrock vs Ryan Joyce / Leon Weber / Mike De Decker /
+  Nitin Kumar\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261229T191500Z
 DTEND:20261229T204500Z
 SUMMARY:🇩🇪? Round 3 – pairing TBC
-DESCRIPTION:Round 3 – best of 7 sets\nWessel Nijman / Max Hopp  vs  Damon
-  Heta / Anton Ostlund / Dave Chisnall / Lisa Ashton\nSlash = the winner of
-  that earlier match is not decided yet\; the title updates automatically.\
- n\nSession: Tue 29 Dec evening session.\nStart time as listed by darts1.de
-  - an estimate\, it moves with the length of earlier matches. From round 2
-  on the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZ
- N / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 3 (best of 7 sets)\nWessel Nijman / Max Hopp vs Damon Het
+ a / Anton Ostlund / Dave Chisnall / Lisa Ashton\n\nStart time is an estima
+ te.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261229T204500Z
 DTEND:20261229T221500Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Tue 29 Dec evening session.\nStart time as listed by darts1.de -
-  an estimate\, it moves with the length of earlier matches. From round 2 o
- n the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN 
- / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Tue 29 Dec evening session.\nStart time as listed by darts1.de -
-  an estimate\, it moves with the length of earlier matches. From round 2 o
- n the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN 
- / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261230T124500Z
 DTEND:20261230T141500Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Wed 30 Dec afternoon session.\nStart time as listed by darts1.de
-  - an estimate\, it moves with the length of earlier matches. From round 2
-  on the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZ
- N / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Wed 30 Dec afternoon session.\nStart time as listed by darts1.de
-  - an estimate\, it moves with the length of earlier matches. From round 2
-  on the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZ
- N / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Wed 30 Dec afternoon session.\nStart time as listed by darts1.de
-  - an estimate\, it moves with the length of earlier matches. From round 2
-  on the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZ
- N / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261230T191500Z
 DTEND:20261230T204500Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Wed 30 Dec evening session.\nStart time as listed by darts1.de -
-  an estimate\, it moves with the length of earlier matches. From round 2 o
- n the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN 
- / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261230T204500Z
 DTEND:20261230T221500Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Wed 30 Dec evening session.\nStart time as listed by darts1.de -
-  an estimate\, it moves with the length of earlier matches. From round 2 o
- n the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN 
- / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20261230T221500Z
 DTEND:20261230T225900Z
 SUMMARY:Round 4 (last 16) – pairing TBC
-DESCRIPTION:Round 4 (last 16) – best of 7 sets\nResult: not played yet\n\
- nSession: Wed 30 Dec evening session.\nStart time as listed by darts1.de -
-  an estimate\, it moves with the length of earlier matches. From round 2 o
- n the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN 
- / Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270101T124500Z
 DTEND:20270101T144500Z
 SUMMARY:Quarter-final – pairing TBC
-DESCRIPTION:Quarter-final – best of 9 sets\nResult: not played yet\n\nSes
- sion: Fri 01 Jan afternoon session.\nStart time as listed by darts1.de - a
- n estimate\, it moves with the length of earlier matches. From round 2 on 
- the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / 
- Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270101T144500Z
 DTEND:20270101T164500Z
 SUMMARY:Quarter-final – pairing TBC
-DESCRIPTION:Quarter-final – best of 9 sets\nResult: not played yet\n\nSes
- sion: Fri 01 Jan afternoon session.\nStart time as listed by darts1.de - a
- n estimate\, it moves with the length of earlier matches. From round 2 on 
- the order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / 
- Pluto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270101T191500Z
 DTEND:20270101T211500Z
 SUMMARY:Quarter-final – pairing TBC
-DESCRIPTION:Quarter-final – best of 9 sets\nResult: not played yet\n\nSes
- sion: Fri 01 Jan evening session.\nStart time as listed by darts1.de - an 
- estimate\, it moves with the length of earlier matches. From round 2 on th
- e order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pl
- uto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270101T211500Z
 DTEND:20270101T225900Z
 SUMMARY:Quarter-final – pairing TBC
-DESCRIPTION:Quarter-final – best of 9 sets\nResult: not played yet\n\nSes
- sion: Fri 01 Jan evening session.\nStart time as listed by darts1.de - an 
- estimate\, it moves with the length of earlier matches. From round 2 on th
- e order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pl
- uto TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:Semi-final – pairing TBC
-DESCRIPTION:Semi-final – best of 11 sets\nResult: not played yet\n\nSessi
- on: Sat 02 Jan evening session.\nStart time as listed by darts1.de - an es
- timate\, it moves with the length of earlier matches. From round 2 on the 
- order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Plut
- o TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Semi-final (best of 11 sets)\nPairing not decided yet\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-1@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270102T214500Z
 DTEND:20270102T225900Z
 SUMMARY:Semi-final – pairing TBC
-DESCRIPTION:Semi-final – best of 11 sets\nResult: not played yet\n\nSessi
- on: Sat 02 Jan evening session.\nStart time as listed by darts1.de - an es
- timate\, it moves with the length of earlier matches. From round 2 on the 
- order of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Plut
- o TV. UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Semi-final (best of 11 sets)\nPairing not decided yet\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-03-E-0@darts-wm-calendar
-DTSTAMP:20261214T210238Z
+DTSTAMP:20261215T113100Z
 DTSTART:20270103T201500Z
 DTEND:20270103T224500Z
 SUMMARY:Final – pairing TBC
-DESCRIPTION:Final – best of 13 sets\nResult: not played yet\n\nSession: S
- un 03 Jan evening session.\nStart time as listed by darts1.de - an estimat
- e\, it moves with the length of earlier matches. From round 2 on the order
-  of play can still change.\nTV: Sport1 (free TV\, Joyn)\, DAZN / Pluto TV.
-  UK: Sky Sports.\nCalendar refreshed: 14.12.2026 22:02 CET
-LOCATION:Alexandra Palace\, London
+DESCRIPTION:Final (best of 13 sets)\nPairing not decided yet\n\nStart time 
+ is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Final

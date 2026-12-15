@@ -25,9 +25,9 @@ Gian van Veen|3:0|Fred Krueger
 Gary Anderson|3:0|Jurjen van der Velde
 ## 2026-12-14 20:00 | 4 x 1.Runde (Best of 5 sets)
 Haruki Muramatsu|3:0|Kim Huybrechts
-Rob Cross|21:15|Derek Coulson
-Ross Smith|22:15|Rusty Rodriguez
-Michael Smith|23:15|Brody Klinge
+Rob Cross|3:0|Derek Coulson
+Ross Smith|3:1|Rusty Rodriguez
+Michael Smith|3:0|Brody Klinge
 ## 2026-12-15 13:30 | 4 x 1.Runde (Best of 5 sets)
 Justin Hood|13:45|Daniel Larsson
 Daryl Gurney|14:45|Andras Borbely
@@ -87,7 +87,7 @@ Doets / Herberg|16:45|Connor Scutt
 Beau Greaves|20:15|Gabriel Clemens
 Jack Drayton|21:15|Jeffrey de Graaf
 Aspinall / Schie|22:15|Callan Rydz
-Cross / Coulson|23:15|Pietreczko / Klose
+Rob Cross|23:15|Pietreczko / Klose
 ## 2026-12-21 13:30 | 4 x 2.Runde (Best of 5 sets)
 Humphries / Bates|13:45|Brooks / Krohne
 Connor / Wen|14:45|Edhouse / Labanauskas
@@ -102,9 +102,9 @@ Ratajski / Long|23:15|Bialecki / Perez
 Gian van Veen|13:45|Wright / Coates
 Gurney / Borbely|14:45|Suljovic / Kosters
 Noppert / Hall|15:45|Hood / Larsson
-Gary Anderson|16:45|M.Smith / Klinge
+Gary Anderson|16:45|Michael Smith
 ## 2026-12-22 20:00 | 4 x 2.Runde (Best of 5 sets)
-Ro.Smith / Rodriguez|20:15|Owen / Cameron
+Ross Smith|20:15|Owen / Cameron
 Niels Zonneveld|21:15|Paolo Nebrida
 Bunting / Sakai|22:15|Lukas Wenig
 Duijvenbode / Staden|23:15|Barneveld / Hayter
@@ -123,7 +123,7 @@ Littler / Sevada|13:45|Cullen / Williams
 Dekker / White|15:15|Doets / Herberg / Scutt
 Greaves / Clemens|16:45|Drayton / Graaf
 ## 2026-12-27 20:00 | 3 x 3.Runde (Best of 7 sets)
-Aspinall / Schie / Rydz|20:15|Cross / Coulson / Pietreczko / Klose
+Aspinall / Schie / Rydz|20:15|Cross / Pietreczko / Klose
 Humphries / Bates / Brooks / Krohne|21:45|Connor / Wen / Edhouse / Labanauskas
 Rock / Gawlas / Hurrell / Manby|23:15|Wattimena / Salate / Evans / Pilgrim
 ## 2026-12-28 13:30 | 3 x 3.Runde (Best of 7 sets)
@@ -131,8 +131,8 @@ Clayton / Hunt / Reyes / Self|13:45|Gilding / Muramatsu
 Schindler / Vandenbogaerde / Sedlacek / Munyua|15:15|Ratajski / Long / Bialecki / Perez
 Veen / Wright / Coates|16:45|Gurney / Borbely / Suljovic / Kosters
 ## 2026-12-28 20:00 | 3 x 3.Runde (Best of 7 sets)
-Noppert / Hall / Hood / Larsson|20:15|Anderson / M.Smith / Klinge
-Ro.Smith / Rodriguez / Owen / Cameron|21:45|Zonneveld / Nebrida
+Noppert / Hall / Hood / Larsson|20:15|Anderson / M.Smith
+Ro.Smith / Owen / Cameron|21:45|Zonneveld / Nebrida
 Bunting / Sakai / Wenig|23:15|Duijvenbode / Staden / Barneveld / Hayter
 ## 2026-12-29 13:30 | 3 x 3.Runde (Best of 7 sets)
 Price / Ra.Smith / Soutar / Merkx|13:45|Springer / Bissell / Dolan / Arihara
@@ -141,7 +141,7 @@ Gerwen / Marques / Barry / Sherrock|16:45|Joyce / Weber / Decker / Kumar
 ## 2026-12-29 20:00 | 1 x 3.Runde, 2 x 4.Runde (Best of 7 sets)
 Nijman / Hopp|20:15|Heta / Östlund / Chisnall / Ashton
 Littler / Sevada / Cullen / Williams|21:45|Dekker / White / Doets / Herberg / Scutt
-Greaves / Clemens / Drayton / Graaf|23:15|Aspinall / Schie / Rydz / Cross / Coulson / Pietreczko / Klose
+Greaves / Clemens / Drayton / Graaf|23:15|Aspinall / Schie / Rydz / Cross / Pietreczko / Klose
 ## 2026-12-30 13:30 | 3 x 4.Runde (Best of 7 sets)
 TBD|13:45|TBD
 TBD|15:15|TBD

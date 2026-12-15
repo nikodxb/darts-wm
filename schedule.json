@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:03+00:00",
+ "updated": "2026-12-15T11:31+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -307,8 +307,8 @@
    "right": [
     "Derek Coulson"
    ],
-   "score": null,
-   "time": "21:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-14",
@@ -321,8 +321,8 @@
    "right": [
     "Rusty-Jake Rodriguez"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-14",
@@ -335,8 +335,8 @@
    "right": [
     "Brody Klinge"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -1004,8 +1004,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Rob Cross",
-    "Derek Coulson"
+    "Rob Cross"
    ],
    "right": [
     "Ricardo Pietreczko",
@@ -1196,8 +1195,7 @@
     "Gary Anderson"
    ],
    "right": [
-    "Michael Smith",
-    "Brody Klinge"
+    "Michael Smith"
    ],
    "score": null,
    "time": "16:45"
@@ -1208,8 +1206,7 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Ross Smith",
-    "Rusty-Jake Rodriguez"
+    "Ross Smith"
    ],
    "right": [
     "Rob Owen",
@@ -1450,7 +1447,6 @@
    ],
    "right": [
     "Rob Cross",
-    "Derek Coulson",
     "Ricardo Pietreczko",
     "Daniel Klose"
    ],
@@ -1567,8 +1563,7 @@
    ],
    "right": [
     "Gary Anderson",
-    "Michael Smith",
-    "Brody Klinge"
+    "Michael Smith"
    ],
    "score": null,
    "time": "20:15"
@@ -1580,7 +1575,6 @@
    "round": "R3",
    "left": [
     "Ross Smith",
-    "Rusty-Jake Rodriguez",
     "Rob Owen",
     "David Cameron"
    ],
