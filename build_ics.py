@@ -60,14 +60,18 @@ def flags(left, right):
 
 
 def title(e):
+    """Two lines: round on top, matchup (with score) below."""
     L, R, rnd = e["left"], e["right"], e["round"]
     fl = flags(L, R)
     pre = fl + " " if fl else ""
+    rname = ROUND_NAME[rnd]
     if e.get("score"):
-        return f"{pre}{side_text(L)} {e['score']} {side_text(R)}"
-    if len(L) + len(R) > 4 or not L or not R:
-        return f"{pre}{ROUND_NAME[rnd]} \u2013 pairing TBC"
-    return f"{pre}{side_text(L)} vs {side_text(R)}"
+        line2 = f"{pre}{side_text(L)} {e['score']} {side_text(R)}"
+    elif len(L) + len(R) > 4 or not L or not R:
+        line2 = f"{pre}Pairing TBC"
+    else:
+        line2 = f"{pre}{side_text(L)} vs {side_text(R)}"
+    return f"{rname}\n{line2}"
 
 
 def local(date, hm):
