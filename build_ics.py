@@ -4,7 +4,7 @@ player is, or could be, playing) from schedule.json (written by update_from_dart
 Times are CET; start times are the ones listed by darts1.de (played matches without a listed time use the
 same hourly pattern). Events never run past midnight.
 """
-import json, sys, datetime as dt
+import json, re, sys, datetime as dt
 from zoneinfo import ZoneInfo
 
 BERLIN, UTC = ZoneInfo("Europe/Berlin"), ZoneInfo("UTC")
@@ -108,11 +108,33 @@ def fold(line):
 def fmt(t): return t.strftime("%Y%m%dT%H%M%SZ")
 
 
-def vevent(uid, start, end, summary, desc, stamp, cats):
-    lines = ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"DTSTART:{fmt(start)}", f"DTEND:{fmt(end)}",
+def vevent(uid, start, end, summary, desc, stamp, cats, seq=0):
+    lines = ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"LAST-MODIFIED:{stamp}", f"SEQUENCE:{seq}",
+             f"DTSTART:{fmt(start)}", f"DTEND:{fmt(end)}",
              f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}",
              "STATUS:CONFIRMED", "TRANSP:TRANSPARENT", "CATEGORIES:" + ",".join(esc(c) for c in cats), "END:VEVENT"]
     return "\r\n".join(fold(l) for l in lines)
+
+
+META = ("DTSTAMP:", "LAST-MODIFIED:", "SEQUENCE:")
+
+
+def parse_prev(text):
+    """uid -> (sequence, stamp, content) of the events in the previously published file."""
+    prev = {}
+    for blk in re.findall(r"BEGIN:VEVENT\r?\n(.*?)END:VEVENT", text.replace("\r\n ", "").replace("\n ", ""), re.S):
+        lines = [l for l in blk.replace("\r", "").split("\n") if l]
+        d = {l.split(":", 1)[0]: l.split(":", 1)[1] for l in lines if ":" in l}
+        content = "\n".join(l for l in lines if not l.startswith(META))
+        prev[d.get("UID")] = (int(d.get("SEQUENCE", 0)), d.get("DTSTAMP", ""), content)
+    return prev
+
+
+def content_of(uid, start, end, summary, desc, cats):
+    """Same text parse_prev() extracts from a written event (minus the meta lines)."""
+    ev = vevent(uid, start, end, summary, desc, "X", cats).replace("\r\n ", "")
+    return "\n".join(l for l in ev.split("\r\n") if l and l not in ("BEGIN:VEVENT", "END:VEVENT")
+                     and not l.startswith(META))
 
 
 def describe(e):
@@ -130,8 +152,8 @@ def describe(e):
     return "\n".join(lines)
 
 
-def build(sched, seeds, de_at_only=False):
-    stamp = fmt(dt.datetime.fromisoformat(sched["updated"]).astimezone(UTC))   # stable between identical updates
+def build(sched, seeds, prev, de_at_only=False):
+    now = fmt(dt.datetime.now(UTC))
     events = []
     for e in sched["entries"]:
         fl = flags(e["left"], e["right"])
@@ -142,7 +164,13 @@ def build(sched, seeds, de_at_only=False):
         if FLAG_DE in fl: cats.append("Germany")
         if FLAG_AT in fl: cats.append("Austria")
         uid = f"wdc27-{e['date']}-{e['sess']}-{e['order']}@darts-wm-calendar"
-        events.append(vevent(uid, start, end, title(e), describe(e), stamp, cats))
+        summ, desc = title(e), describe(e)
+        old = prev.get(uid)
+        if old and old[2] == content_of(uid, start, end, summ, desc, cats):
+            seq, stamp = old[0], old[1]            # unchanged -> keep the old stamp (no noise)
+        else:
+            seq, stamp = (old[0] + 1 if old else 0), now   # changed/new -> newer stamp + higher sequence
+        events.append(vevent(uid, start, end, summ, desc, stamp, cats, seq))
     name = ("Darts WM 2027 \u2013 \U0001F1E9\U0001F1EA\U0001F1E6\U0001F1F9 Germans & Austrians" if de_at_only
             else "Darts WM 2027 (PDC World Championship)")
     head = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wm-calendar//PDC World Darts 2026-27//EN",
@@ -154,14 +182,17 @@ def build(sched, seeds, de_at_only=False):
 
 
 def main(sched_path="schedule.json", roster_path="matches.json", outdir="."):
+    import os
     sched = json.load(open(sched_path, encoding="utf-8"))
     seeds = {}
     for m in json.load(open(roster_path, encoding="utf-8"))["matches"]:
         if m.get("seed1"): seeds[m["p1"]] = m["seed1"]
         if m.get("seed2"): seeds[m["p2"]] = m["seed2"]
     for fn, only in (("darts-wm-2027.ics", False), ("darts-wm-2027-de-at.ics", True)):
-        text, n = build(sched, seeds, only)
-        with open(f"{outdir}/{fn}", "w", encoding="utf-8", newline="") as f:
+        path = f"{outdir}/{fn}"
+        prev = parse_prev(open(path, encoding="utf-8").read()) if os.path.exists(path) else {}
+        text, n = build(sched, seeds, prev, only)
+        with open(path, "w", encoding="utf-8", newline="") as f:
             f.write(text)
         print(f"{fn}: {n} events")
 
