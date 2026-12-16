@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:36+00:00",
+ "updated": "2026-12-16T15:34+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -456,13 +456,13 @@
    "order": 0,
    "round": "R1",
    "left": [
-    "Sebastian Bialecki"
-   ],
-   "right": [
     "Christian Perez"
    ],
-   "score": null,
-   "time": "13:45"
+   "right": [
+    "Sebastian Bialecki"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -475,8 +475,8 @@
    "right": [
     "David Cameron"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -489,8 +489,8 @@
    "right": [
     "Dawid Herberg"
    ],
-   "score": null,
-   "time": "15:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -946,8 +946,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Kevin Doets",
-    "Dawid Herberg"
+    "Kevin Doets"
    ],
    "right": [
     "Connor Scutt"
@@ -1130,7 +1129,6 @@
     "Jim Long"
    ],
    "right": [
-    "Sebastian Bialecki",
     "Christian Perez"
    ],
    "score": null,
@@ -1204,8 +1202,7 @@
     "Ross Smith"
    ],
    "right": [
-    "Rob Owen",
-    "David Cameron"
+    "Rob Owen"
    ],
    "score": null,
    "time": "20:15"
@@ -1405,7 +1402,6 @@
    ],
    "right": [
     "Kevin Doets",
-    "Dawid Herberg",
     "Connor Scutt"
    ],
    "score": null,
@@ -1514,7 +1510,6 @@
    "right": [
     "Krzysztof Ratajski",
     "Jim Long",
-    "Sebastian Bialecki",
     "Christian Perez"
    ],
    "score": null,
@@ -1562,8 +1557,7 @@
    "round": "R3",
    "left": [
     "Ross Smith",
-    "Rob Owen",
-    "David Cameron"
+    "Rob Owen"
    ],
    "right": [
     "Niels Zonneveld",
@@ -1681,7 +1675,6 @@
     "Cor Dekker",
     "Ian White",
     "Kevin Doets",
-    "Dawid Herberg",
     "Connor Scutt"
    ],
    "score": null,
@@ -1754,7 +1747,6 @@
     "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
-    "Sebastian Bialecki",
     "Christian Perez"
    ],
    "score": null,
@@ -1791,7 +1783,6 @@
    "left": [
     "Ross Smith",
     "Rob Owen",
-    "David Cameron",
     "Niels Zonneveld",
     "Paolo Nebrida"
    ],
@@ -1871,7 +1862,6 @@
     "Cor Dekker",
     "Ian White",
     "Kevin Doets",
-    "Dawid Herberg",
     "Connor Scutt"
    ],
    "right": [
@@ -1922,7 +1912,6 @@
     "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
-    "Sebastian Bialecki",
     "Christian Perez"
    ],
    "score": null,
@@ -1949,7 +1938,6 @@
    "right": [
     "Ross Smith",
     "Rob Owen",
-    "David Cameron",
     "Niels Zonneveld",
     "Paolo Nebrida",
     "Stephen Bunting",
@@ -2015,7 +2003,6 @@
     "Cor Dekker",
     "Ian White",
     "Kevin Doets",
-    "Dawid Herberg",
     "Connor Scutt",
     "Beau Greaves",
     "Gabriel Clemens",
@@ -2054,7 +2041,6 @@
     "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
-    "Sebastian Bialecki",
     "Christian Perez"
    ],
    "score": null,
@@ -2079,7 +2065,6 @@
     "Michael Smith",
     "Ross Smith",
     "Rob Owen",
-    "David Cameron",
     "Niels Zonneveld",
     "Paolo Nebrida",
     "Stephen Bunting",
@@ -2135,7 +2120,6 @@
     "Cor Dekker",
     "Ian White",
     "Kevin Doets",
-    "Dawid Herberg",
     "Connor Scutt",
     "Beau Greaves",
     "Gabriel Clemens",
@@ -2172,7 +2156,6 @@
     "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
-    "Sebastian Bialecki",
     "Christian Perez"
    ],
    "right": [
@@ -2189,7 +2172,6 @@
     "Michael Smith",
     "Ross Smith",
     "Rob Owen",
-    "David Cameron",
     "Niels Zonneveld",
     "Paolo Nebrida",
     "Stephen Bunting",

@@ -317,15 +317,15 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Mario Vandenbogaer
- de / Karel Sedlacek / David Munyua vs Krzysztof Ratajski / Jim Long / Seba
- stian Bialecki / Christian Perez\n\nStart time is an estimate.
+ de / Karel Sedlacek / David Munyua vs Krzysztof Ratajski / Jim Long / Chri
+ stian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany

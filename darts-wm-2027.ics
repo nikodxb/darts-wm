@@ -428,42 +428,40 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261216T124500Z
 DTEND:20261216T134500Z
-SUMMARY:Round 1\nSebastian Bialecki vs Christian Perez
-DESCRIPTION:Round 1 (best of 5 sets)\nSebastian Bialecki vs Christian Perez
- \n\nStart time is an estimate.
+SUMMARY:Round 1\nChristian Perez 3:1 Sebastian Bialecki
+DESCRIPTION:Round 1 (best of 5 sets)\nChristian Perez 3:1 Sebastian Bialeck
+ i
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261216T134500Z
 DTEND:20261216T144500Z
-SUMMARY:Round 1\nRob Owen vs David Cameron
-DESCRIPTION:Round 1 (best of 5 sets)\nRob Owen vs David Cameron\n\nStart ti
- me is an estimate.
+SUMMARY:Round 1\nRob Owen 3:0 David Cameron
+DESCRIPTION:Round 1 (best of 5 sets)\nRob Owen 3:0 David Cameron
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261216T144500Z
 DTEND:20261216T154500Z
-SUMMARY:Round 1\nKevin Doets vs Dawid Herberg
-DESCRIPTION:Round 1 (best of 5 sets)\nKevin Doets vs Dawid Herberg\n\nStart
-  time is an estimate.
+SUMMARY:Round 1\nKevin Doets 3:0 Dawid Herberg
+DESCRIPTION:Round 1 (best of 5 sets)\nKevin Doets 3:0 Dawid Herberg
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -918,14 +916,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261220T154500Z
 DTEND:20261220T164500Z
-SUMMARY:Round 2\nDoets / Herberg vs Connor Scutt
-DESCRIPTION:Round 2 (best of 5 sets)\nKevin Doets / Dawid Herberg vs Connor
-  Scutt\n\nStart time is an estimate.
+SUMMARY:Round 2\nKevin Doets vs Connor Scutt
+DESCRIPTION:Round 2 (best of 5 sets)\nKevin Doets vs Connor Scutt\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1086,14 +1084,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261221T221500Z
 DTEND:20261221T225900Z
-SUMMARY:Round 2\nRatajski / Long vs Bialecki / Perez
-DESCRIPTION:Round 2 (best of 5 sets)\nKrzysztof Ratajski / Jim Long vs Seba
- stian Bialecki / Christian Perez\n\nStart time is an estimate.
+SUMMARY:Round 2\nRatajski / Long vs Christian Perez
+DESCRIPTION:Round 2 (best of 5 sets)\nKrzysztof Ratajski / Jim Long vs Chri
+ stian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1156,14 +1154,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261222T191500Z
 DTEND:20261222T201500Z
-SUMMARY:Round 2\nRoss Smith vs Owen / Cameron
-DESCRIPTION:Round 2 (best of 5 sets)\nRoss Smith vs Rob Owen / David Camero
- n\n\nStart time is an estimate.
+SUMMARY:Round 2\nRoss Smith vs Rob Owen
+DESCRIPTION:Round 2 (best of 5 sets)\nRoss Smith vs Rob Owen\n\nStart time 
+ is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1338,14 +1336,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261227T141500Z
 DTEND:20261227T154500Z
-SUMMARY:Round 3\nPairing TBC
+SUMMARY:Round 3\nDekker / White vs Doets / Scutt
 DESCRIPTION:Round 3 (best of 7 sets)\nCor Dekker / Ian White vs Kevin Doets
-  / Dawid Herberg / Connor Scutt\n\nStart time is an estimate.
+  / Connor Scutt\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1425,15 +1423,15 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Mario Vandenbogaer
- de / Karel Sedlacek / David Munyua vs Krzysztof Ratajski / Jim Long / Seba
- stian Bialecki / Christian Perez\n\nStart time is an estimate.
+ de / Karel Sedlacek / David Munyua vs Krzysztof Ratajski / Jim Long / Chri
+ stian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1469,14 +1467,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261228T204500Z
 DTEND:20261228T221500Z
-SUMMARY:Round 3\nPairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith / Rob Owen / David Cameron
-  vs Niels Zonneveld / Paolo Nebrida\n\nStart time is an estimate.
+SUMMARY:Round 3\nRo.Smith / Owen vs Zonneveld / Nebrida
+DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith / Rob Owen vs Niels Zonnev
+ eld / Paolo Nebrida\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1557,14 +1555,15 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261216T153422Z
+LAST-MODIFIED:20261216T153422Z
+SEQUENCE:2
 DTSTART:20261229T204500Z
 DTEND:20261229T221500Z
 SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler / Adam Sevada 
+ / Joe Cullen / Scott Williams vs Cor Dekker / Ian White / Kevin Doets / Co
+ nnor Scutt\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
