@@ -1,8 +1,14 @@
 name: update-darts-calendar
 on:
   schedule:
-    - cron: "20 0-1,12-23 * * *"   # hourly at :20 during match hours (UTC 12:20-01:20 = 13:20-02:20 CET)
-    - cron: "30 5 * * *"            # one early-morning run as a safety net
+    # 14:00–18:00 Munich time
+    - cron: "0,30 13-16 * * *"
+    - cron: "0 17 * * *"
+
+    # 20:30–00:30 Munich time
+    - cron: "30 19-23 * * *"
+    - cron: "0 20,22,0 * * *"
+
   workflow_dispatch: {}        # run by hand from the Actions tab
 permissions:
   contents: write
