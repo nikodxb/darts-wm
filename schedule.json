@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:31+00:00",
+ "updated": "2026-12-16T09:36+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -349,8 +349,8 @@
    "right": [
     "Daniel Larsson"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -363,8 +363,8 @@
    "right": [
     "Andras Borbely"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -377,8 +377,8 @@
    "right": [
     "Alexander Merkx"
    ],
-   "score": null,
-   "time": "15:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -391,8 +391,8 @@
    "right": [
     "Tom Sykes"
    ],
-   "score": null,
-   "time": "16:45"
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -400,13 +400,13 @@
    "order": 0,
    "round": "R1",
    "left": [
-    "Cristo Reyes"
-   ],
-   "right": [
     "Archie Self"
    ],
-   "score": null,
-   "time": "20:15"
+   "right": [
+    "Cristo Reyes"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -414,13 +414,13 @@
    "order": 1,
    "round": "R1",
    "left": [
-    "James Hurrell"
-   ],
-   "right": [
     "Charlie Manby"
    ],
-   "score": null,
-   "time": "21:15"
+   "right": [
+    "James Hurrell"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -428,13 +428,13 @@
    "order": 2,
    "round": "R1",
    "left": [
-    "Jonny Clayton"
-   ],
-   "right": [
     "Joe Hunt"
    ],
-   "score": null,
-   "time": "22:15"
+   "right": [
+    "Jonny Clayton"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-15",
@@ -447,8 +447,8 @@
    "right": [
     "Anton Ostlund"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -1055,7 +1055,6 @@
     "Adam Gawlas"
    ],
    "right": [
-    "James Hurrell",
     "Charlie Manby"
    ],
    "score": null,
@@ -1083,11 +1082,9 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Jonny Clayton",
     "Joe Hunt"
    ],
    "right": [
-    "Cristo Reyes",
     "Archie Self"
    ],
    "score": null,
@@ -1160,8 +1157,7 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Daryl Gurney",
-    "Andras Borbely"
+    "Daryl Gurney"
    ],
    "right": [
     "Mensur Suljovic",
@@ -1180,8 +1176,7 @@
     "Brayden Hall"
    ],
    "right": [
-    "Justin Hood",
-    "Daniel Larsson"
+    "Justin Hood"
    ],
    "score": null,
    "time": "15:45"
@@ -1270,8 +1265,7 @@
     "Raymond Smith"
    ],
    "right": [
-    "Alan Soutar",
-    "Alexander Merkx"
+    "Alan Soutar"
    ],
    "score": null,
    "time": "13:45"
@@ -1298,8 +1292,7 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Ryan Searle",
-    "Tom Sykes"
+    "Ryan Searle"
    ],
    "right": [
     "Mickey Mansell",
@@ -1376,8 +1369,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Damon Heta",
-    "Anton Ostlund"
+    "Damon Heta"
    ],
    "right": [
     "Dave Chisnall",
@@ -1481,7 +1473,6 @@
    "left": [
     "Josh Rock",
     "Adam Gawlas",
-    "James Hurrell",
     "Charlie Manby"
    ],
    "right": [
@@ -1499,9 +1490,7 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Jonny Clayton",
     "Joe Hunt",
-    "Cristo Reyes",
     "Archie Self"
    ],
    "right": [
@@ -1543,7 +1532,6 @@
    ],
    "right": [
     "Daryl Gurney",
-    "Andras Borbely",
     "Mensur Suljovic",
     "Stef Kosters"
    ],
@@ -1558,8 +1546,7 @@
    "left": [
     "Danny Noppert",
     "Brayden Hall",
-    "Justin Hood",
-    "Daniel Larsson"
+    "Justin Hood"
    ],
    "right": [
     "Gary Anderson",
@@ -1612,8 +1599,7 @@
    "left": [
     "Gerwyn Price",
     "Raymond Smith",
-    "Alan Soutar",
-    "Alexander Merkx"
+    "Alan Soutar"
    ],
    "right": [
     "Niko Springer",
@@ -1631,7 +1617,6 @@
    "round": "R3",
    "left": [
     "Ryan Searle",
-    "Tom Sykes",
     "Mickey Mansell",
     "Cam Crabtree"
    ],
@@ -1675,7 +1660,6 @@
    ],
    "right": [
     "Damon Heta",
-    "Anton Ostlund",
     "Dave Chisnall",
     "Lisa Ashton"
    ],
@@ -1687,8 +1671,19 @@
    "sess": "E",
    "order": 1,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Luke Littler",
+    "Adam Sevada",
+    "Joe Cullen",
+    "Scott Williams"
+   ],
+   "right": [
+    "Cor Dekker",
+    "Ian White",
+    "Kevin Doets",
+    "Dawid Herberg",
+    "Connor Scutt"
+   ],
    "score": null,
    "time": "21:45"
   },
@@ -1697,8 +1692,20 @@
    "sess": "E",
    "order": 2,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Beau Greaves",
+    "Gabriel Clemens",
+    "Jack Drayton",
+    "Jeffrey de Graaf"
+   ],
+   "right": [
+    "Nathan Aspinall",
+    "Jimmy van Schie",
+    "Callan Rydz",
+    "Rob Cross",
+    "Ricardo Pietreczko",
+    "Daniel Klose"
+   ],
    "score": null,
    "time": "23:15"
   },
@@ -1707,8 +1714,25 @@
    "sess": "A",
    "order": 0,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Luke Humphries",
+    "Owen Bates",
+    "Bradley Brooks",
+    "Paul Krohne",
+    "William O'Connor",
+    "Lihao Wen",
+    "Ritchie Edhouse",
+    "Darius Labanauskas"
+   ],
+   "right": [
+    "Josh Rock",
+    "Adam Gawlas",
+    "Charlie Manby",
+    "Jermaine Wattimena",
+    "Jesus Salate",
+    "Ricky Evans",
+    "Darryl Pilgrim"
+   ],
    "score": null,
    "time": "13:45"
   },
@@ -1717,8 +1741,22 @@
    "sess": "A",
    "order": 1,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Joe Hunt",
+    "Archie Self",
+    "Andrew Gilding",
+    "Haruki Muramatsu"
+   ],
+   "right": [
+    "Martin Schindler",
+    "Mario Vandenbogaerde",
+    "Karel Sedlacek",
+    "David Munyua",
+    "Krzysztof Ratajski",
+    "Jim Long",
+    "Sebastian Bialecki",
+    "Christian Perez"
+   ],
    "score": null,
    "time": "15:15"
   },
@@ -1727,8 +1765,21 @@
    "sess": "A",
    "order": 2,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Gian van Veen",
+    "Peter Wright",
+    "Henry Coates",
+    "Daryl Gurney",
+    "Mensur Suljovic",
+    "Stef Kosters"
+   ],
+   "right": [
+    "Danny Noppert",
+    "Brayden Hall",
+    "Justin Hood",
+    "Gary Anderson",
+    "Michael Smith"
+   ],
    "score": null,
    "time": "16:45"
   },
@@ -1737,8 +1788,22 @@
    "sess": "E",
    "order": 0,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Ross Smith",
+    "Rob Owen",
+    "David Cameron",
+    "Niels Zonneveld",
+    "Paolo Nebrida"
+   ],
+   "right": [
+    "Stephen Bunting",
+    "Motomu Sakai",
+    "Lukas Wenig",
+    "Dirk van Duijvenbode",
+    "Rudie van Staden",
+    "Raymond van Barneveld",
+    "Gemma Hayter"
+   ],
    "score": null,
    "time": "20:15"
   },
@@ -1747,8 +1812,24 @@
    "sess": "E",
    "order": 1,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Gerwyn Price",
+    "Raymond Smith",
+    "Alan Soutar",
+    "Niko Springer",
+    "Tom Bissell",
+    "Brendan Dolan",
+    "Ryuta Arihara"
+   ],
+   "right": [
+    "Ryan Searle",
+    "Mickey Mansell",
+    "Cam Crabtree",
+    "Luke Woodhouse",
+    "Ben Robb",
+    "Richard Veenstra",
+    "Man Lok Leung"
+   ],
    "score": null,
    "time": "21:45"
   },
@@ -1757,8 +1838,23 @@
    "sess": "E",
    "order": 2,
    "round": "R4",
-   "left": [],
-   "right": [],
+   "left": [
+    "Michael van Gerwen",
+    "Jose Marques",
+    "Keane Barry",
+    "Fallon Sherrock",
+    "Ryan Joyce",
+    "Leon Weber",
+    "Mike De Decker",
+    "Nitin Kumar"
+   ],
+   "right": [
+    "Wessel Nijman",
+    "Max Hopp",
+    "Damon Heta",
+    "Dave Chisnall",
+    "Lisa Ashton"
+   ],
    "score": null,
    "time": "23:15"
   },
@@ -1767,8 +1863,29 @@
    "sess": "A",
    "order": 0,
    "round": "QF",
-   "left": [],
-   "right": [],
+   "left": [
+    "Luke Littler",
+    "Adam Sevada",
+    "Joe Cullen",
+    "Scott Williams",
+    "Cor Dekker",
+    "Ian White",
+    "Kevin Doets",
+    "Dawid Herberg",
+    "Connor Scutt"
+   ],
+   "right": [
+    "Beau Greaves",
+    "Gabriel Clemens",
+    "Jack Drayton",
+    "Jeffrey de Graaf",
+    "Nathan Aspinall",
+    "Jimmy van Schie",
+    "Callan Rydz",
+    "Rob Cross",
+    "Ricardo Pietreczko",
+    "Daniel Klose"
+   ],
    "score": null,
    "time": "13:45"
   },
@@ -1777,8 +1894,37 @@
    "sess": "A",
    "order": 1,
    "round": "QF",
-   "left": [],
-   "right": [],
+   "left": [
+    "Luke Humphries",
+    "Owen Bates",
+    "Bradley Brooks",
+    "Paul Krohne",
+    "William O'Connor",
+    "Lihao Wen",
+    "Ritchie Edhouse",
+    "Darius Labanauskas",
+    "Josh Rock",
+    "Adam Gawlas",
+    "Charlie Manby",
+    "Jermaine Wattimena",
+    "Jesus Salate",
+    "Ricky Evans",
+    "Darryl Pilgrim"
+   ],
+   "right": [
+    "Joe Hunt",
+    "Archie Self",
+    "Andrew Gilding",
+    "Haruki Muramatsu",
+    "Martin Schindler",
+    "Mario Vandenbogaerde",
+    "Karel Sedlacek",
+    "David Munyua",
+    "Krzysztof Ratajski",
+    "Jim Long",
+    "Sebastian Bialecki",
+    "Christian Perez"
+   ],
    "score": null,
    "time": "15:45"
   },
@@ -1787,8 +1933,33 @@
    "sess": "E",
    "order": 0,
    "round": "QF",
-   "left": [],
-   "right": [],
+   "left": [
+    "Gian van Veen",
+    "Peter Wright",
+    "Henry Coates",
+    "Daryl Gurney",
+    "Mensur Suljovic",
+    "Stef Kosters",
+    "Danny Noppert",
+    "Brayden Hall",
+    "Justin Hood",
+    "Gary Anderson",
+    "Michael Smith"
+   ],
+   "right": [
+    "Ross Smith",
+    "Rob Owen",
+    "David Cameron",
+    "Niels Zonneveld",
+    "Paolo Nebrida",
+    "Stephen Bunting",
+    "Motomu Sakai",
+    "Lukas Wenig",
+    "Dirk van Duijvenbode",
+    "Rudie van Staden",
+    "Raymond van Barneveld",
+    "Gemma Hayter"
+   ],
    "score": null,
    "time": "20:15"
   },
@@ -1797,8 +1968,37 @@
    "sess": "E",
    "order": 1,
    "round": "QF",
-   "left": [],
-   "right": [],
+   "left": [
+    "Gerwyn Price",
+    "Raymond Smith",
+    "Alan Soutar",
+    "Niko Springer",
+    "Tom Bissell",
+    "Brendan Dolan",
+    "Ryuta Arihara",
+    "Ryan Searle",
+    "Mickey Mansell",
+    "Cam Crabtree",
+    "Luke Woodhouse",
+    "Ben Robb",
+    "Richard Veenstra",
+    "Man Lok Leung"
+   ],
+   "right": [
+    "Michael van Gerwen",
+    "Jose Marques",
+    "Keane Barry",
+    "Fallon Sherrock",
+    "Ryan Joyce",
+    "Leon Weber",
+    "Mike De Decker",
+    "Nitin Kumar",
+    "Wessel Nijman",
+    "Max Hopp",
+    "Damon Heta",
+    "Dave Chisnall",
+    "Lisa Ashton"
+   ],
    "score": null,
    "time": "22:15"
   },
@@ -1807,8 +2007,56 @@
    "sess": "E",
    "order": 0,
    "round": "SF",
-   "left": [],
-   "right": [],
+   "left": [
+    "Luke Littler",
+    "Adam Sevada",
+    "Joe Cullen",
+    "Scott Williams",
+    "Cor Dekker",
+    "Ian White",
+    "Kevin Doets",
+    "Dawid Herberg",
+    "Connor Scutt",
+    "Beau Greaves",
+    "Gabriel Clemens",
+    "Jack Drayton",
+    "Jeffrey de Graaf",
+    "Nathan Aspinall",
+    "Jimmy van Schie",
+    "Callan Rydz",
+    "Rob Cross",
+    "Ricardo Pietreczko",
+    "Daniel Klose"
+   ],
+   "right": [
+    "Luke Humphries",
+    "Owen Bates",
+    "Bradley Brooks",
+    "Paul Krohne",
+    "William O'Connor",
+    "Lihao Wen",
+    "Ritchie Edhouse",
+    "Darius Labanauskas",
+    "Josh Rock",
+    "Adam Gawlas",
+    "Charlie Manby",
+    "Jermaine Wattimena",
+    "Jesus Salate",
+    "Ricky Evans",
+    "Darryl Pilgrim",
+    "Joe Hunt",
+    "Archie Self",
+    "Andrew Gilding",
+    "Haruki Muramatsu",
+    "Martin Schindler",
+    "Mario Vandenbogaerde",
+    "Karel Sedlacek",
+    "David Munyua",
+    "Krzysztof Ratajski",
+    "Jim Long",
+    "Sebastian Bialecki",
+    "Christian Perez"
+   ],
    "score": null,
    "time": "20:45"
   },
@@ -1817,8 +2065,60 @@
    "sess": "E",
    "order": 1,
    "round": "SF",
-   "left": [],
-   "right": [],
+   "left": [
+    "Gian van Veen",
+    "Peter Wright",
+    "Henry Coates",
+    "Daryl Gurney",
+    "Mensur Suljovic",
+    "Stef Kosters",
+    "Danny Noppert",
+    "Brayden Hall",
+    "Justin Hood",
+    "Gary Anderson",
+    "Michael Smith",
+    "Ross Smith",
+    "Rob Owen",
+    "David Cameron",
+    "Niels Zonneveld",
+    "Paolo Nebrida",
+    "Stephen Bunting",
+    "Motomu Sakai",
+    "Lukas Wenig",
+    "Dirk van Duijvenbode",
+    "Rudie van Staden",
+    "Raymond van Barneveld",
+    "Gemma Hayter"
+   ],
+   "right": [
+    "Gerwyn Price",
+    "Raymond Smith",
+    "Alan Soutar",
+    "Niko Springer",
+    "Tom Bissell",
+    "Brendan Dolan",
+    "Ryuta Arihara",
+    "Ryan Searle",
+    "Mickey Mansell",
+    "Cam Crabtree",
+    "Luke Woodhouse",
+    "Ben Robb",
+    "Richard Veenstra",
+    "Man Lok Leung",
+    "Michael van Gerwen",
+    "Jose Marques",
+    "Keane Barry",
+    "Fallon Sherrock",
+    "Ryan Joyce",
+    "Leon Weber",
+    "Mike De Decker",
+    "Nitin Kumar",
+    "Wessel Nijman",
+    "Max Hopp",
+    "Damon Heta",
+    "Dave Chisnall",
+    "Lisa Ashton"
+   ],
    "score": null,
    "time": "22:45"
   },
@@ -1827,8 +2127,106 @@
    "sess": "E",
    "order": 0,
    "round": "F",
-   "left": [],
-   "right": [],
+   "left": [
+    "Luke Littler",
+    "Adam Sevada",
+    "Joe Cullen",
+    "Scott Williams",
+    "Cor Dekker",
+    "Ian White",
+    "Kevin Doets",
+    "Dawid Herberg",
+    "Connor Scutt",
+    "Beau Greaves",
+    "Gabriel Clemens",
+    "Jack Drayton",
+    "Jeffrey de Graaf",
+    "Nathan Aspinall",
+    "Jimmy van Schie",
+    "Callan Rydz",
+    "Rob Cross",
+    "Ricardo Pietreczko",
+    "Daniel Klose",
+    "Luke Humphries",
+    "Owen Bates",
+    "Bradley Brooks",
+    "Paul Krohne",
+    "William O'Connor",
+    "Lihao Wen",
+    "Ritchie Edhouse",
+    "Darius Labanauskas",
+    "Josh Rock",
+    "Adam Gawlas",
+    "Charlie Manby",
+    "Jermaine Wattimena",
+    "Jesus Salate",
+    "Ricky Evans",
+    "Darryl Pilgrim",
+    "Joe Hunt",
+    "Archie Self",
+    "Andrew Gilding",
+    "Haruki Muramatsu",
+    "Martin Schindler",
+    "Mario Vandenbogaerde",
+    "Karel Sedlacek",
+    "David Munyua",
+    "Krzysztof Ratajski",
+    "Jim Long",
+    "Sebastian Bialecki",
+    "Christian Perez"
+   ],
+   "right": [
+    "Gian van Veen",
+    "Peter Wright",
+    "Henry Coates",
+    "Daryl Gurney",
+    "Mensur Suljovic",
+    "Stef Kosters",
+    "Danny Noppert",
+    "Brayden Hall",
+    "Justin Hood",
+    "Gary Anderson",
+    "Michael Smith",
+    "Ross Smith",
+    "Rob Owen",
+    "David Cameron",
+    "Niels Zonneveld",
+    "Paolo Nebrida",
+    "Stephen Bunting",
+    "Motomu Sakai",
+    "Lukas Wenig",
+    "Dirk van Duijvenbode",
+    "Rudie van Staden",
+    "Raymond van Barneveld",
+    "Gemma Hayter",
+    "Gerwyn Price",
+    "Raymond Smith",
+    "Alan Soutar",
+    "Niko Springer",
+    "Tom Bissell",
+    "Brendan Dolan",
+    "Ryuta Arihara",
+    "Ryan Searle",
+    "Mickey Mansell",
+    "Cam Crabtree",
+    "Luke Woodhouse",
+    "Ben Robb",
+    "Richard Veenstra",
+    "Man Lok Leung",
+    "Michael van Gerwen",
+    "Jose Marques",
+    "Keane Barry",
+    "Fallon Sherrock",
+    "Ryan Joyce",
+    "Leon Weber",
+    "Mike De Decker",
+    "Nitin Kumar",
+    "Wessel Nijman",
+    "Max Hopp",
+    "Damon Heta",
+    "Dave Chisnall",
+    "Lisa Ashton"
+   ],
    "score": null,
    "time": "21:15"
   }
