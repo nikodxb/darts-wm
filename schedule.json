@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:34+00:00",
+ "updated": "2026-12-16T18:09+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -498,13 +498,13 @@
    "order": 3,
    "round": "R1",
    "left": [
-    "Josh Rock"
-   ],
-   "right": [
     "Adam Gawlas"
    ],
-   "score": null,
-   "time": "16:45"
+   "right": [
+    "Josh Rock"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -1050,7 +1050,6 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Josh Rock",
     "Adam Gawlas"
    ],
    "right": [
@@ -1467,7 +1466,6 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Josh Rock",
     "Adam Gawlas",
     "Charlie Manby"
    ],
@@ -1718,7 +1716,6 @@
     "Darius Labanauskas"
    ],
    "right": [
-    "Josh Rock",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
@@ -1893,7 +1890,6 @@
     "Lihao Wen",
     "Ritchie Edhouse",
     "Darius Labanauskas",
-    "Josh Rock",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
@@ -2024,7 +2020,6 @@
     "Lihao Wen",
     "Ritchie Edhouse",
     "Darius Labanauskas",
-    "Josh Rock",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
@@ -2139,7 +2134,6 @@
     "Lihao Wen",
     "Ritchie Edhouse",
     "Darius Labanauskas",
-    "Josh Rock",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
