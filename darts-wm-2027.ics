@@ -481,56 +481,53 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261216T191500Z
 DTEND:20261216T201500Z
-SUMMARY:Round 1\nKarel Sedlacek vs David Munyua
-DESCRIPTION:Round 1 (best of 5 sets)\nKarel Sedlacek vs David Munyua\n\nSta
- rt time is an estimate.
+SUMMARY:Round 1\nKarel Sedlacek 3:0 David Munyua
+DESCRIPTION:Round 1 (best of 5 sets)\nKarel Sedlacek 3:0 David Munyua
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261216T201500Z
 DTEND:20261216T211500Z
-SUMMARY:Round 1\nRaymond van Barneveld vs Gemma Hayter
-DESCRIPTION:Round 1 (best of 5 sets)\nRaymond van Barneveld vs Gemma Hayter
- \n\nStart time is an estimate.
+SUMMARY:Round 1\nRaymond van Barneveld 3:1 Gemma Hayter
+DESCRIPTION:Round 1 (best of 5 sets)\nRaymond van Barneveld 3:1 Gemma Hayte
+ r
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261216T211500Z
 DTEND:20261216T221500Z
-SUMMARY:Round 1\nLuke Humphries vs Owen Bates
-DESCRIPTION:Round 1 (best of 5 sets)\nLuke Humphries vs Owen Bates\n\nStart
-  time is an estimate.
+SUMMARY:Round 1\nLuke Humphries 3:0 Owen Bates
+DESCRIPTION:Round 1 (best of 5 sets)\nLuke Humphries 3:0 Owen Bates
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-16-E-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261216T221500Z
 DTEND:20261216T225900Z
-SUMMARY:Round 1\n🇩🇪 NIKO SPRINGER vs Tom Bissell
-DESCRIPTION:Round 1 (best of 5 sets)\nNiko Springer vs Tom Bissell\n\nStart
-  time is an estimate.
+SUMMARY:Round 1\n🇩🇪 NIKO SPRINGER 3:2 Tom Bissell
+DESCRIPTION:Round 1 (best of 5 sets)\nNiko Springer 3:2 Tom Bissell
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
@@ -985,14 +982,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261221T124500Z
 DTEND:20261221T134500Z
-SUMMARY:Round 2\n🇩🇪? Humphries / Bates vs Brooks / KROHNE
-DESCRIPTION:Round 2 (best of 5 sets)\nLuke Humphries / Owen Bates vs Bradle
- y Brooks / Paul Krohne\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪? Luke Humphries vs Brooks / KROHNE
+DESCRIPTION:Round 2 (best of 5 sets)\nLuke Humphries vs Bradley Brooks / Pa
+ ul Krohne\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -1069,14 +1066,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261221T211500Z
 DTEND:20261221T221500Z
-SUMMARY:Round 2\n🇩🇪? SCHINDLER / Vandenbogaerde vs Sedlacek / Munyua
+SUMMARY:Round 2\n🇩🇪? SCHINDLER / Vandenbogaerde vs Karel Sedlacek
 DESCRIPTION:Round 2 (best of 5 sets)\nMartin Schindler / Mario Vandenbogaer
- de vs Karel Sedlacek / David Munyua\n\nStart time is an estimate.
+ de vs Karel Sedlacek\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -1195,14 +1192,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261222T221500Z
 DTEND:20261222T225900Z
-SUMMARY:Round 2\nvan Duijvenbode / van Staden vs van Barneveld / Hayter
+SUMMARY:Round 2\nvan Duijvenbode / van Staden vs Raymond van Barneveld
 DESCRIPTION:Round 2 (best of 5 sets)\nDirk van Duijvenbode / Rudie van Stad
- en vs Raymond van Barneveld / Gemma Hayter\n\nStart time is an estimate.
+ en vs Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1223,14 +1220,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261223T134500Z
 DTEND:20261223T144500Z
-SUMMARY:Round 2\n🇩🇪? SPRINGER / Bissell vs Dolan / Arihara
-DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer / Tom Bissell vs Brenda
- n Dolan / Ryuta Arihara\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Dolan / Arihara
+DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Brendan Dolan / Ryut
+ a Arihara\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -1378,15 +1375,15 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Owen Bates / Bradley
-  Brooks / Paul Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse / 
- Darius Labanauskas\n\nStart time is an estimate.
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Bradley Brooks / Pau
+ l Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse / Darius Labana
+ uskas\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1422,15 +1419,15 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261216T153422Z
-LAST-MODIFIED:20261216T153422Z
-SEQUENCE:2
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:3
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Mario Vandenbogaer
- de / Karel Sedlacek / David Munyua vs Krzysztof Ratajski / Jim Long / Chri
- stian Perez\n\nStart time is an estimate.
+ de / Karel Sedlacek vs Krzysztof Ratajski / Jim Long / Christian Perez\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1480,30 +1477,30 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Motomu Sakai / Luka
  s Wenig vs Dirk van Duijvenbode / Rudie van Staden / Raymond van Barneveld
-  / Gemma Hayter\n\nStart time is an estimate.
+ \n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T005917Z
+LAST-MODIFIED:20261217T005917Z
+SEQUENCE:2
 DTSTART:20261229T124500Z
 DTEND:20261229T141500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nGerwyn Price / Raymond Smith / Alan S
- outar vs Niko Springer / Tom Bissell / Brendan Dolan / Ryuta Arihara\n\nSt
- art time is an estimate.
+ outar vs Niko Springer / Brendan Dolan / Ryuta Arihara\n\nStart time is an
+  estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany

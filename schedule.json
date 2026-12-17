@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:09+00:00",
+ "updated": "2026-12-17T00:59+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -517,8 +517,8 @@
    "right": [
     "David Munyua"
    ],
-   "score": null,
-   "time": "20:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -531,8 +531,8 @@
    "right": [
     "Gemma Hayter"
    ],
-   "score": null,
-   "time": "21:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -545,8 +545,8 @@
    "right": [
     "Owen Bates"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-16",
@@ -559,8 +559,8 @@
    "right": [
     "Tom Bissell"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -1018,8 +1018,7 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Luke Humphries",
-    "Owen Bates"
+    "Luke Humphries"
    ],
    "right": [
     "Bradley Brooks",
@@ -1112,8 +1111,7 @@
     "Mario Vandenbogaerde"
    ],
    "right": [
-    "Karel Sedlacek",
-    "David Munyua"
+    "Karel Sedlacek"
    ],
    "score": null,
    "time": "22:15"
@@ -1245,8 +1243,7 @@
     "Rudie van Staden"
    ],
    "right": [
-    "Raymond van Barneveld",
-    "Gemma Hayter"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "23:15"
@@ -1272,8 +1269,7 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Niko Springer",
-    "Tom Bissell"
+    "Niko Springer"
    ],
    "right": [
     "Brendan Dolan",
@@ -1447,7 +1443,6 @@
    "round": "R3",
    "left": [
     "Luke Humphries",
-    "Owen Bates",
     "Bradley Brooks",
     "Paul Krohne"
    ],
@@ -1502,8 +1497,7 @@
    "left": [
     "Martin Schindler",
     "Mario Vandenbogaerde",
-    "Karel Sedlacek",
-    "David Munyua"
+    "Karel Sedlacek"
    ],
    "right": [
     "Krzysztof Ratajski",
@@ -1577,8 +1571,7 @@
    "right": [
     "Dirk van Duijvenbode",
     "Rudie van Staden",
-    "Raymond van Barneveld",
-    "Gemma Hayter"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "23:15"
@@ -1595,7 +1588,6 @@
    ],
    "right": [
     "Niko Springer",
-    "Tom Bissell",
     "Brendan Dolan",
     "Ryuta Arihara"
    ],
@@ -1707,7 +1699,6 @@
    "round": "R4",
    "left": [
     "Luke Humphries",
-    "Owen Bates",
     "Bradley Brooks",
     "Paul Krohne",
     "William O'Connor",
@@ -1741,7 +1732,6 @@
     "Martin Schindler",
     "Mario Vandenbogaerde",
     "Karel Sedlacek",
-    "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
     "Christian Perez"
@@ -1789,8 +1779,7 @@
     "Lukas Wenig",
     "Dirk van Duijvenbode",
     "Rudie van Staden",
-    "Raymond van Barneveld",
-    "Gemma Hayter"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "20:15"
@@ -1805,7 +1794,6 @@
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Tom Bissell",
     "Brendan Dolan",
     "Ryuta Arihara"
    ],
@@ -1883,7 +1871,6 @@
    "round": "QF",
    "left": [
     "Luke Humphries",
-    "Owen Bates",
     "Bradley Brooks",
     "Paul Krohne",
     "William O'Connor",
@@ -1905,7 +1892,6 @@
     "Martin Schindler",
     "Mario Vandenbogaerde",
     "Karel Sedlacek",
-    "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
     "Christian Perez"
@@ -1941,8 +1927,7 @@
     "Lukas Wenig",
     "Dirk van Duijvenbode",
     "Rudie van Staden",
-    "Raymond van Barneveld",
-    "Gemma Hayter"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "20:15"
@@ -1957,7 +1942,6 @@
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Tom Bissell",
     "Brendan Dolan",
     "Ryuta Arihara",
     "Ryan Searle",
@@ -2013,7 +1997,6 @@
    ],
    "right": [
     "Luke Humphries",
-    "Owen Bates",
     "Bradley Brooks",
     "Paul Krohne",
     "William O'Connor",
@@ -2033,7 +2016,6 @@
     "Martin Schindler",
     "Mario Vandenbogaerde",
     "Karel Sedlacek",
-    "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
     "Christian Perez"
@@ -2067,15 +2049,13 @@
     "Lukas Wenig",
     "Dirk van Duijvenbode",
     "Rudie van Staden",
-    "Raymond van Barneveld",
-    "Gemma Hayter"
+    "Raymond van Barneveld"
    ],
    "right": [
     "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Tom Bissell",
     "Brendan Dolan",
     "Ryuta Arihara",
     "Ryan Searle",
@@ -2127,7 +2107,6 @@
     "Ricardo Pietreczko",
     "Daniel Klose",
     "Luke Humphries",
-    "Owen Bates",
     "Bradley Brooks",
     "Paul Krohne",
     "William O'Connor",
@@ -2147,7 +2126,6 @@
     "Martin Schindler",
     "Mario Vandenbogaerde",
     "Karel Sedlacek",
-    "David Munyua",
     "Krzysztof Ratajski",
     "Jim Long",
     "Christian Perez"
@@ -2174,12 +2152,10 @@
     "Dirk van Duijvenbode",
     "Rudie van Staden",
     "Raymond van Barneveld",
-    "Gemma Hayter",
     "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Tom Bissell",
     "Brendan Dolan",
     "Ryuta Arihara",
     "Ryan Searle",
