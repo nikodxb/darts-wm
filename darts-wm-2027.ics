@@ -534,56 +534,54 @@ CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261217T124500Z
 DTEND:20261217T134500Z
-SUMMARY:Round 1\n🇦🇹 MENSUR SULJOVIC vs Stef Kosters
-DESCRIPTION:Round 1 (best of 5 sets)\nMensur Suljovic vs Stef Kosters\n\nSt
- art time is an estimate.
+SUMMARY:Round 1\n🇦🇹 MENSUR SULJOVIC 3:0 Stef Kosters
+DESCRIPTION:Round 1 (best of 5 sets)\nMensur Suljovic 3:0 Stef Kosters
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261217T134500Z
 DTEND:20261217T144500Z
-SUMMARY:Round 1\nRitchie Edhouse vs Darius Labanauskas
-DESCRIPTION:Round 1 (best of 5 sets)\nRitchie Edhouse vs Darius Labanauskas
- \n\nStart time is an estimate.
+SUMMARY:Round 1\nRitchie Edhouse 3:1 Darius Labanauskas
+DESCRIPTION:Round 1 (best of 5 sets)\nRitchie Edhouse 3:1 Darius Labanauska
+ s
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261217T144500Z
 DTEND:20261217T154500Z
-SUMMARY:Round 1\nDirk van Duijvenbode vs Rudie van Staden
-DESCRIPTION:Round 1 (best of 5 sets)\nDirk van Duijvenbode vs Rudie van Sta
- den\n\nStart time is an estimate.
+SUMMARY:Round 1\nDirk van Duijvenbode 3:1 Rudie van Staden
+DESCRIPTION:Round 1 (best of 5 sets)\nDirk van Duijvenbode 3:1 Rudie van St
+ aden
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261217T154500Z
 DTEND:20261217T164500Z
-SUMMARY:Round 1\nStephen Bunting vs Motomu Sakai
-DESCRIPTION:Round 1 (best of 5 sets)\nStephen Bunting vs Motomu Sakai\n\nSt
- art time is an estimate.
+SUMMARY:Round 1\nStephen Bunting 3:0 Motomu Sakai
+DESCRIPTION:Round 1 (best of 5 sets)\nStephen Bunting 3:0 Motomu Sakai
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -996,14 +994,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261221T134500Z
 DTEND:20261221T144500Z
-SUMMARY:Round 2\nO'Connor / Wen vs Edhouse / Labanauskas
+SUMMARY:Round 2\nO'Connor / Wen vs Ritchie Edhouse
 DESCRIPTION:Round 2 (best of 5 sets)\nWilliam O'Connor / Lihao Wen vs Ritch
- ie Edhouse / Darius Labanauskas\n\nStart time is an estimate.
+ ie Edhouse\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1108,14 +1106,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261222T134500Z
 DTEND:20261222T144500Z
-SUMMARY:Round 2\n🇦🇹? Daryl Gurney vs SULJOVIC / Kosters
-DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney vs Mensur Suljovic / Ste
- f Kosters\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇦🇹 Daryl Gurney vs MENSUR SULJOVIC
+DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney vs Mensur Suljovic\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Austria
@@ -1178,28 +1176,28 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261222T211500Z
 DTEND:20261222T221500Z
-SUMMARY:Round 2\n🇩🇪 Bunting / Sakai vs LUKAS WENIG
-DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting / Motomu Sakai vs Luk
- as Wenig\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪 Stephen Bunting vs LUKAS WENIG
+DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting vs Lukas Wenig\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-3@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:3
 DTSTART:20261222T221500Z
 DTEND:20261222T225900Z
-SUMMARY:Round 2\nvan Duijvenbode / van Staden vs Raymond van Barneveld
-DESCRIPTION:Round 2 (best of 5 sets)\nDirk van Duijvenbode / Rudie van Stad
- en vs Raymond van Barneveld\n\nStart time is an estimate.
+SUMMARY:Round 2\nDirk van Duijvenbode vs Raymond van Barneveld
+DESCRIPTION:Round 2 (best of 5 sets)\nDirk van Duijvenbode vs Raymond van B
+ arneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1375,15 +1373,15 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:3
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Bradley Brooks / Pau
- l Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse / Darius Labana
- uskas\n\nStart time is an estimate.
+ l Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse\n\nStart time i
+ s an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1434,15 +1432,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261228T154500Z
 DTEND:20261228T171500Z
 SUMMARY:Round 3\n🇦🇹? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen / Peter Wright / Henry 
- Coates vs Daryl Gurney / Mensur Suljovic / Stef Kosters\n\nStart time is a
- n estimate.
+ Coates vs Daryl Gurney / Mensur Suljovic\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Austria
@@ -1477,15 +1474,15 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:3
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Motomu Sakai / Luka
- s Wenig vs Dirk van Duijvenbode / Rudie van Staden / Raymond van Barneveld
- \n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪? Bunting / WENIG vs van Duijvenbode / van Barneve
+ ld
+DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Lukas Wenig vs Dirk
+  van Duijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1622,17 +1619,18 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261230T191500Z
 DTEND:20261230T204500Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Rob Owen / Nie
+ ls Zonneveld / Paolo Nebrida vs Stephen Bunting / Lukas Wenig / Dirk van D
+ uijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16)
+CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar

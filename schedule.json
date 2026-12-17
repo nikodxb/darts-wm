@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:59+00:00",
+ "updated": "2026-12-17T18:15+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -573,8 +573,8 @@
    "right": [
     "Stef Kosters"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -587,8 +587,8 @@
    "right": [
     "Darius Labanauskas"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -601,8 +601,8 @@
    "right": [
     "Rudie van Staden"
    ],
-   "score": null,
-   "time": "15:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -615,8 +615,8 @@
    "right": [
     "Motomu Sakai"
    ],
-   "score": null,
-   "time": "16:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -1037,8 +1037,7 @@
     "Lihao Wen"
    ],
    "right": [
-    "Ritchie Edhouse",
-    "Darius Labanauskas"
+    "Ritchie Edhouse"
    ],
    "score": null,
    "time": "14:45"
@@ -1155,8 +1154,7 @@
     "Daryl Gurney"
    ],
    "right": [
-    "Mensur Suljovic",
-    "Stef Kosters"
+    "Mensur Suljovic"
    ],
    "score": null,
    "time": "14:45"
@@ -1224,8 +1222,7 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Stephen Bunting",
-    "Motomu Sakai"
+    "Stephen Bunting"
    ],
    "right": [
     "Lukas Wenig"
@@ -1239,8 +1236,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Dirk van Duijvenbode",
-    "Rudie van Staden"
+    "Dirk van Duijvenbode"
    ],
    "right": [
     "Raymond van Barneveld"
@@ -1449,8 +1445,7 @@
    "right": [
     "William O'Connor",
     "Lihao Wen",
-    "Ritchie Edhouse",
-    "Darius Labanauskas"
+    "Ritchie Edhouse"
    ],
    "score": null,
    "time": "21:45"
@@ -1519,8 +1514,7 @@
    ],
    "right": [
     "Daryl Gurney",
-    "Mensur Suljovic",
-    "Stef Kosters"
+    "Mensur Suljovic"
    ],
    "score": null,
    "time": "16:45"
@@ -1565,12 +1559,10 @@
    "round": "R3",
    "left": [
     "Stephen Bunting",
-    "Motomu Sakai",
     "Lukas Wenig"
    ],
    "right": [
     "Dirk van Duijvenbode",
-    "Rudie van Staden",
     "Raymond van Barneveld"
    ],
    "score": null,
@@ -1703,8 +1695,7 @@
     "Paul Krohne",
     "William O'Connor",
     "Lihao Wen",
-    "Ritchie Edhouse",
-    "Darius Labanauskas"
+    "Ritchie Edhouse"
    ],
    "right": [
     "Adam Gawlas",
@@ -1749,8 +1740,7 @@
     "Peter Wright",
     "Henry Coates",
     "Daryl Gurney",
-    "Mensur Suljovic",
-    "Stef Kosters"
+    "Mensur Suljovic"
    ],
    "right": [
     "Danny Noppert",
@@ -1775,10 +1765,8 @@
    ],
    "right": [
     "Stephen Bunting",
-    "Motomu Sakai",
     "Lukas Wenig",
     "Dirk van Duijvenbode",
-    "Rudie van Staden",
     "Raymond van Barneveld"
    ],
    "score": null,
@@ -1876,7 +1864,6 @@
     "William O'Connor",
     "Lihao Wen",
     "Ritchie Edhouse",
-    "Darius Labanauskas",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
@@ -1910,7 +1897,6 @@
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic",
-    "Stef Kosters",
     "Danny Noppert",
     "Brayden Hall",
     "Justin Hood",
@@ -1923,10 +1909,8 @@
     "Niels Zonneveld",
     "Paolo Nebrida",
     "Stephen Bunting",
-    "Motomu Sakai",
     "Lukas Wenig",
     "Dirk van Duijvenbode",
-    "Rudie van Staden",
     "Raymond van Barneveld"
    ],
    "score": null,
@@ -2002,7 +1986,6 @@
     "William O'Connor",
     "Lihao Wen",
     "Ritchie Edhouse",
-    "Darius Labanauskas",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
@@ -2034,7 +2017,6 @@
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic",
-    "Stef Kosters",
     "Danny Noppert",
     "Brayden Hall",
     "Justin Hood",
@@ -2045,10 +2027,8 @@
     "Niels Zonneveld",
     "Paolo Nebrida",
     "Stephen Bunting",
-    "Motomu Sakai",
     "Lukas Wenig",
     "Dirk van Duijvenbode",
-    "Rudie van Staden",
     "Raymond van Barneveld"
    ],
    "right": [
@@ -2112,7 +2092,6 @@
     "William O'Connor",
     "Lihao Wen",
     "Ritchie Edhouse",
-    "Darius Labanauskas",
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
@@ -2136,7 +2115,6 @@
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic",
-    "Stef Kosters",
     "Danny Noppert",
     "Brayden Hall",
     "Justin Hood",
@@ -2147,10 +2125,8 @@
     "Niels Zonneveld",
     "Paolo Nebrida",
     "Stephen Bunting",
-    "Motomu Sakai",
     "Lukas Wenig",
     "Dirk van Duijvenbode",
-    "Rudie van Staden",
     "Raymond van Barneveld",
     "Gerwyn Price",
     "Raymond Smith",

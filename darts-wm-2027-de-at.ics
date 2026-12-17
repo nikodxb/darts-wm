@@ -76,14 +76,13 @@ CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261217T124500Z
 DTEND:20261217T134500Z
-SUMMARY:Round 1\n🇦🇹 MENSUR SULJOVIC vs Stef Kosters
-DESCRIPTION:Round 1 (best of 5 sets)\nMensur Suljovic vs Stef Kosters\n\nSt
- art time is an estimate.
+SUMMARY:Round 1\n🇦🇹 MENSUR SULJOVIC 3:0 Stef Kosters
+DESCRIPTION:Round 1 (best of 5 sets)\nMensur Suljovic 3:0 Stef Kosters
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Austria
@@ -202,28 +201,28 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261222T134500Z
 DTEND:20261222T144500Z
-SUMMARY:Round 2\n🇦🇹? Daryl Gurney vs SULJOVIC / Kosters
-DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney vs Mensur Suljovic / Ste
- f Kosters\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇦🇹 Daryl Gurney vs MENSUR SULJOVIC
+DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney vs Mensur Suljovic\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261222T211500Z
 DTEND:20261222T221500Z
-SUMMARY:Round 2\n🇩🇪 Bunting / Sakai vs LUKAS WENIG
-DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting / Motomu Sakai vs Luk
- as Wenig\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪 Stephen Bunting vs LUKAS WENIG
+DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting vs Lukas Wenig\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -301,15 +300,15 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:3
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Bradley Brooks / Pau
- l Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse / Darius Labana
- uskas\n\nStart time is an estimate.
+ l Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse\n\nStart time i
+ s an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -331,30 +330,29 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:2
 DTSTART:20261228T154500Z
 DTEND:20261228T171500Z
 SUMMARY:Round 3\n🇦🇹? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen / Peter Wright / Henry 
- Coates vs Daryl Gurney / Mensur Suljovic / Stef Kosters\n\nStart time is a
- n estimate.
+ Coates vs Daryl Gurney / Mensur Suljovic\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:3
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Motomu Sakai / Luka
- s Wenig vs Dirk van Duijvenbode / Rudie van Staden / Raymond van Barneveld
- \n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪? Bunting / WENIG vs van Duijvenbode / van Barneve
+ ld
+DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Lukas Wenig vs Dirk
+  van Duijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -402,5 +400,20 @@ DESCRIPTION:Round 3 (best of 7 sets)\nWessel Nijman / Max Hopp vs Damon Het
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-2026-12-30-E-0@darts-wm-calendar
+DTSTAMP:20261217T181521Z
+LAST-MODIFIED:20261217T181521Z
+SEQUENCE:0
+DTSTART:20261230T191500Z
+DTEND:20261230T204500Z
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Rob Owen / Nie
+ ls Zonneveld / Paolo Nebrida vs Stephen Bunting / Lukas Wenig / Dirk van D
+ uijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 END:VCALENDAR
