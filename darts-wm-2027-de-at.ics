@@ -329,15 +329,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:3
 DTSTART:20261229T124500Z
 DTEND:20261229T141500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nGerwyn Price / Raymond Smith / Alan S
- outar vs Niko Springer / Brendan Dolan / Ryuta Arihara\n\nStart time is an
-  estimate.
+DESCRIPTION:Round 3 (best of 7 sets)\nRaymond Smith / Alan Soutar vs Niko S
+ pringer / Brendan Dolan / Ryuta Arihara\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany

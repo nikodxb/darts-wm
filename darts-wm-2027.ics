@@ -601,28 +601,26 @@ CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:2
 DTSTART:20261217T201500Z
 DTEND:20261217T211500Z
-SUMMARY:Round 1\nJermaine Wattimena vs Jesus Salate
-DESCRIPTION:Round 1 (best of 5 sets)\nJermaine Wattimena vs Jesus Salate\n\
- nStart time is an estimate.
+SUMMARY:Round 1\nJermaine Wattimena 3:0 Jesus Salate
+DESCRIPTION:Round 1 (best of 5 sets)\nJermaine Wattimena 3:0 Jesus Salate
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:2
 DTSTART:20261217T211500Z
 DTEND:20261217T221500Z
-SUMMARY:Round 1\nGerwyn Price vs Raymond Smith
-DESCRIPTION:Round 1 (best of 5 sets)\nGerwyn Price vs Raymond Smith\n\nStar
- t time is an estimate.
+SUMMARY:Round 1\nRaymond Smith 3:2 Gerwyn Price
+DESCRIPTION:Round 1 (best of 5 sets)\nRaymond Smith 3:2 Gerwyn Price
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -1021,14 +1019,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:2
 DTSTART:20261221T154500Z
 DTEND:20261221T164500Z
-SUMMARY:Round 2\nWattimena / Salate vs Evans / Pilgrim
-DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena / Jesus Salate vs 
- Ricky Evans / Darryl Pilgrim\n\nStart time is an estimate.
+SUMMARY:Round 2\nJermaine Wattimena vs Evans / Pilgrim
+DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena vs Ricky Evans / D
+ arryl Pilgrim\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1203,14 +1201,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:2
 DTSTART:20261223T124500Z
 DTEND:20261223T134500Z
-SUMMARY:Round 2\nPrice / Ra.Smith vs Alan Soutar
-DESCRIPTION:Round 2 (best of 5 sets)\nGerwyn Price / Raymond Smith vs Alan 
- Soutar\n\nStart time is an estimate.
+SUMMARY:Round 2\nRaymond Smith vs Alan Soutar
+DESCRIPTION:Round 2 (best of 5 sets)\nRaymond Smith vs Alan Soutar\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1386,15 +1384,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-2@darts-wm-calendar
-DTSTAMP:20261216T180949Z
-LAST-MODIFIED:20261216T180949Z
-SEQUENCE:2
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:3
 DTSTART:20261227T221500Z
 DTEND:20261227T225900Z
 SUMMARY:Round 3\nPairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nAdam Gawlas / Charlie Manby vs Jermai
- ne Wattimena / Jesus Salate / Ricky Evans / Darryl Pilgrim\n\nStart time i
- s an estimate.
+ ne Wattimena / Ricky Evans / Darryl Pilgrim\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1487,15 +1484,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
+DTSTAMP:20261217T225642Z
+LAST-MODIFIED:20261217T225642Z
+SEQUENCE:3
 DTSTART:20261229T124500Z
 DTEND:20261229T141500Z
 SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nGerwyn Price / Raymond Smith / Alan S
- outar vs Niko Springer / Brendan Dolan / Ryuta Arihara\n\nStart time is an
-  estimate.
+DESCRIPTION:Round 3 (best of 7 sets)\nRaymond Smith / Alan Soutar vs Niko S
+ pringer / Brendan Dolan / Ryuta Arihara\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany

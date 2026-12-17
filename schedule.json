@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:52+00:00",
+ "updated": "2026-12-17T22:56+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -643,8 +643,8 @@
    "right": [
     "Jesus Salate"
    ],
-   "score": null,
-   "time": "21:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -652,13 +652,13 @@
    "order": 2,
    "round": "R1",
    "left": [
-    "Gerwyn Price"
-   ],
-   "right": [
     "Raymond Smith"
    ],
-   "score": null,
-   "time": "22:15"
+   "right": [
+    "Gerwyn Price"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-17",
@@ -1061,8 +1061,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Jermaine Wattimena",
-    "Jesus Salate"
+    "Jermaine Wattimena"
    ],
    "right": [
     "Ricky Evans",
@@ -1249,7 +1248,6 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Gerwyn Price",
     "Raymond Smith"
    ],
    "right": [
@@ -1459,7 +1457,6 @@
    ],
    "right": [
     "Jermaine Wattimena",
-    "Jesus Salate",
     "Ricky Evans",
     "Darryl Pilgrim"
    ],
@@ -1572,7 +1569,6 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar"
    ],
@@ -1698,7 +1694,6 @@
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
-    "Jesus Salate",
     "Ricky Evans",
     "Darryl Pilgrim"
    ],
@@ -1775,7 +1770,6 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
@@ -1863,7 +1857,6 @@
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
-    "Jesus Salate",
     "Ricky Evans",
     "Darryl Pilgrim"
    ],
@@ -1918,7 +1911,6 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
@@ -1984,7 +1976,6 @@
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
-    "Jesus Salate",
     "Ricky Evans",
     "Darryl Pilgrim",
     "Joe Hunt",
@@ -2027,7 +2018,6 @@
     "Raymond van Barneveld"
    ],
    "right": [
-    "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
@@ -2089,7 +2079,6 @@
     "Adam Gawlas",
     "Charlie Manby",
     "Jermaine Wattimena",
-    "Jesus Salate",
     "Ricky Evans",
     "Darryl Pilgrim",
     "Joe Hunt",
@@ -2122,7 +2111,6 @@
     "Lukas Wenig",
     "Dirk van Duijvenbode",
     "Raymond van Barneveld",
-    "Gerwyn Price",
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
