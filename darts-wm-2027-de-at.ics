@@ -89,14 +89,13 @@ CATEGORIES:Round 1,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T205224Z
+LAST-MODIFIED:20261217T205224Z
+SEQUENCE:2
 DTSTART:20261217T191500Z
 DTEND:20261217T201500Z
-SUMMARY:Round 1\n🇩🇪 Bradley Brooks vs PAUL KROHNE
-DESCRIPTION:Round 1 (best of 5 sets)\nBradley Brooks vs Paul Krohne\n\nStar
- t time is an estimate.
+SUMMARY:Round 1\n🇩🇪 Bradley Brooks 3:2 PAUL KROHNE
+DESCRIPTION:Round 1 (best of 5 sets)\nBradley Brooks 3:2 Paul Krohne
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
@@ -167,20 +166,6 @@ DTEND:20261220T225900Z
 SUMMARY:Round 2\n🇩🇪 Rob Cross vs PIETRECZKO / KLOSE
 DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko / Dan
  iel Klose\n\nStart time is an estimate.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Round 2,Germany
-END:VEVENT
-BEGIN:VEVENT
-UID:wdc27-2026-12-21-A-0@darts-wm-calendar
-DTSTAMP:20261217T005917Z
-LAST-MODIFIED:20261217T005917Z
-SEQUENCE:2
-DTSTART:20261221T124500Z
-DTEND:20261221T134500Z
-SUMMARY:Round 2\n🇩🇪? Luke Humphries vs Brooks / KROHNE
-DESCRIPTION:Round 2 (best of 5 sets)\nLuke Humphries vs Bradley Brooks / Pa
- ul Krohne\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -294,21 +279,6 @@ SUMMARY:Round 3\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Jimmy van Schie / C
  allan Rydz vs Rob Cross / Ricardo Pietreczko / Daniel Klose\n\nStart time 
  is an estimate.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Round 3,Germany
-END:VEVENT
-BEGIN:VEVENT
-UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261217T181521Z
-LAST-MODIFIED:20261217T181521Z
-SEQUENCE:3
-DTSTART:20261227T204500Z
-DTEND:20261227T221500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Bradley Brooks / Pau
- l Krohne vs William O'Connor / Lihao Wen / Ritchie Edhouse\n\nStart time i
- s an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
