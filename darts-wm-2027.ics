@@ -627,14 +627,13 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-17-E-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261217T231338Z
+LAST-MODIFIED:20261217T231338Z
+SEQUENCE:2
 DTSTART:20261217T221500Z
 DTEND:20261217T225900Z
-SUMMARY:Round 1\nRicky Evans vs Darryl Pilgrim
-DESCRIPTION:Round 1 (best of 5 sets)\nRicky Evans vs Darryl Pilgrim\n\nStar
- t time is an estimate.
+SUMMARY:Round 1\nRicky Evans 3:0 Darryl Pilgrim
+DESCRIPTION:Round 1 (best of 5 sets)\nRicky Evans 3:0 Darryl Pilgrim
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -1019,14 +1018,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-3@darts-wm-calendar
-DTSTAMP:20261217T225642Z
-LAST-MODIFIED:20261217T225642Z
-SEQUENCE:2
+DTSTAMP:20261217T231338Z
+LAST-MODIFIED:20261217T231338Z
+SEQUENCE:3
 DTSTART:20261221T154500Z
 DTEND:20261221T164500Z
-SUMMARY:Round 2\nJermaine Wattimena vs Evans / Pilgrim
-DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena vs Ricky Evans / D
- arryl Pilgrim\n\nStart time is an estimate.
+SUMMARY:Round 2\nJermaine Wattimena vs Ricky Evans
+DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena vs Ricky Evans\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1384,14 +1383,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-2@darts-wm-calendar
-DTSTAMP:20261217T225642Z
-LAST-MODIFIED:20261217T225642Z
-SEQUENCE:3
+DTSTAMP:20261217T231338Z
+LAST-MODIFIED:20261217T231338Z
+SEQUENCE:4
 DTSTART:20261227T221500Z
 DTEND:20261227T225900Z
-SUMMARY:Round 3\nPairing TBC
+SUMMARY:Round 3\nGawlas / Manby vs Wattimena / Evans
 DESCRIPTION:Round 3 (best of 7 sets)\nAdam Gawlas / Charlie Manby vs Jermai
- ne Wattimena / Ricky Evans / Darryl Pilgrim\n\nStart time is an estimate.
+ ne Wattimena / Ricky Evans\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
