@@ -693,14 +693,13 @@ CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261218T205234Z
+LAST-MODIFIED:20261218T205234Z
+SEQUENCE:2
 DTSTART:20261218T191500Z
 DTEND:20261218T201500Z
-SUMMARY:Round 1\nMickey Mansell vs Cam Crabtree
-DESCRIPTION:Round 1 (best of 5 sets)\nMickey Mansell vs Cam Crabtree\n\nSta
- rt time is an estimate.
+SUMMARY:Round 1\nCam Crabtree 3:0 Mickey Mansell
+DESCRIPTION:Round 1 (best of 5 sets)\nCam Crabtree 3:0 Mickey Mansell
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -1267,14 +1266,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-1@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261218T205234Z
+LAST-MODIFIED:20261218T205234Z
+SEQUENCE:3
 DTSTART:20261223T201500Z
 DTEND:20261223T211500Z
-SUMMARY:Round 2\nRyan Searle vs Mansell / Crabtree
-DESCRIPTION:Round 2 (best of 5 sets)\nRyan Searle vs Mickey Mansell / Cam C
- rabtree\n\nStart time is an estimate.
+SUMMARY:Round 2\nRyan Searle vs Cam Crabtree
+DESCRIPTION:Round 2 (best of 5 sets)\nRyan Searle vs Cam Crabtree\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1494,15 +1493,15 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261218T205234Z
+LAST-MODIFIED:20261218T205234Z
+SEQUENCE:2
 DTSTART:20261229T141500Z
 DTEND:20261229T154500Z
 SUMMARY:Round 3\nPairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nRyan Searle / Mickey Mansell / Cam Cr
- abtree vs Luke Woodhouse / Ben Robb / Richard Veenstra / Man Lok Leung\n\n
- Start time is an estimate.
+DESCRIPTION:Round 3 (best of 7 sets)\nRyan Searle / Cam Crabtree vs Luke Wo
+ odhouse / Ben Robb / Richard Veenstra / Man Lok Leung\n\nStart time is an 
+ estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
