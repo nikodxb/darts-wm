@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:13+00:00",
+ "updated": "2026-12-18T18:00+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -680,13 +680,13 @@
    "order": 0,
    "round": "R1",
    "left": [
-    "Brendan Dolan"
-   ],
-   "right": [
     "Ryuta Arihara"
    ],
-   "score": null,
-   "time": "13:45"
+   "right": [
+    "Brendan Dolan"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-18",
@@ -699,8 +699,8 @@
    "right": [
     "Leon Weber"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-18",
@@ -708,13 +708,13 @@
    "order": 2,
    "round": "R1",
    "left": [
-    "Peter Wright"
-   ],
-   "right": [
     "Henry Coates"
    ],
-   "score": null,
-   "time": "15:45"
+   "right": [
+    "Peter Wright"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-18",
@@ -727,8 +727,8 @@
    "right": [
     "Mario Vandenbogaerde"
    ],
-   "score": null,
-   "time": "16:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-18",
@@ -904,10 +904,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Luke Littler"
+    "Cor Dekker"
    ],
    "right": [
-    "Adam Sevada"
+    "Ian White"
    ],
    "score": null,
    "time": "13:45"
@@ -918,10 +918,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Joe Cullen"
+    "Andrew Gilding"
    ],
    "right": [
-    "Scott Williams"
+    "Haruki Muramatsu"
    ],
    "score": null,
    "time": "14:45"
@@ -932,10 +932,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Cor Dekker"
+    "Jack Drayton"
    ],
    "right": [
-    "Ian White"
+    "Jeffrey de Graaf"
    ],
    "score": null,
    "time": "15:45"
@@ -946,10 +946,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Kevin Doets"
+    "Joe Cullen"
    ],
    "right": [
-    "Connor Scutt"
+    "Scott Williams"
    ],
    "score": null,
    "time": "16:45"
@@ -960,10 +960,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Beau Greaves"
+    "Kevin Doets"
    ],
    "right": [
-    "Gabriel Clemens"
+    "Connor Scutt"
    ],
    "score": null,
    "time": "20:15"
@@ -974,10 +974,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Jack Drayton"
+    "Beau Greaves"
    ],
    "right": [
-    "Jeffrey de Graaf"
+    "Gabriel Clemens"
    ],
    "score": null,
    "time": "21:15"
@@ -988,11 +988,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Nathan Aspinall",
-    "Jimmy van Schie"
+    "Luke Littler"
    ],
    "right": [
-    "Callan Rydz"
+    "Adam Sevada"
    ],
    "score": null,
    "time": "22:15"
@@ -1003,11 +1002,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Rob Cross"
+    "Jermaine Wattimena"
    ],
    "right": [
-    "Ricardo Pietreczko",
-    "Daniel Klose"
+    "Ricky Evans"
    ],
    "score": null,
    "time": "23:15"
@@ -1018,10 +1016,11 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Luke Humphries"
+    "Rob Cross"
    ],
    "right": [
-    "Bradley Brooks"
+    "Ricardo Pietreczko",
+    "Daniel Klose"
    ],
    "score": null,
    "time": "13:45"
@@ -1032,11 +1031,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "William O'Connor",
-    "Lihao Wen"
+    "Adam Gawlas"
    ],
    "right": [
-    "Ritchie Edhouse"
+    "Charlie Manby"
    ],
    "score": null,
    "time": "14:45"
@@ -1047,10 +1045,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Adam Gawlas"
+    "Luke Humphries"
    ],
    "right": [
-    "Charlie Manby"
+    "Bradley Brooks"
    ],
    "score": null,
    "time": "15:45"
@@ -1061,10 +1059,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Jermaine Wattimena"
+    "Joe Hunt"
    ],
    "right": [
-    "Ricky Evans"
+    "Archie Self"
    ],
    "score": null,
    "time": "16:45"
@@ -1075,10 +1073,11 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Joe Hunt"
+    "Nathan Aspinall",
+    "Jimmy van Schie"
    ],
    "right": [
-    "Archie Self"
+    "Callan Rydz"
    ],
    "score": null,
    "time": "20:15"
@@ -1089,10 +1088,11 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Andrew Gilding"
+    "William O'Connor",
+    "Lihao Wen"
    ],
    "right": [
-    "Haruki Muramatsu"
+    "Ritchie Edhouse"
    ],
    "score": null,
    "time": "21:15"
@@ -1103,8 +1103,7 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Martin Schindler",
-    "Mario Vandenbogaerde"
+    "Martin Schindler"
    ],
    "right": [
     "Karel Sedlacek"
@@ -1133,11 +1132,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Gian van Veen"
+    "Gary Anderson"
    ],
    "right": [
-    "Peter Wright",
-    "Henry Coates"
+    "Michael Smith"
    ],
    "score": null,
    "time": "13:45"
@@ -1148,10 +1146,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Daryl Gurney"
+    "Stephen Bunting"
    ],
    "right": [
-    "Mensur Suljovic"
+    "Lukas Wenig"
    ],
    "score": null,
    "time": "14:45"
@@ -1162,11 +1160,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Danny Noppert",
-    "Brayden Hall"
+    "Daryl Gurney"
    ],
    "right": [
-    "Justin Hood"
+    "Mensur Suljovic"
    ],
    "score": null,
    "time": "15:45"
@@ -1177,10 +1174,11 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Gary Anderson"
+    "Danny Noppert",
+    "Brayden Hall"
    ],
    "right": [
-    "Michael Smith"
+    "Justin Hood"
    ],
    "score": null,
    "time": "16:45"
@@ -1205,10 +1203,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Niels Zonneveld"
+    "Dirk van Duijvenbode"
    ],
    "right": [
-    "Paolo Nebrida"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "21:15"
@@ -1219,10 +1217,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Stephen Bunting"
+    "Gian van Veen"
    ],
    "right": [
-    "Lukas Wenig"
+    "Henry Coates"
    ],
    "score": null,
    "time": "22:15"
@@ -1233,10 +1231,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Dirk van Duijvenbode"
+    "Niels Zonneveld"
    ],
    "right": [
-    "Raymond van Barneveld"
+    "Paolo Nebrida"
    ],
    "score": null,
    "time": "23:15"
@@ -1247,10 +1245,11 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Raymond Smith"
+    "Damon Heta"
    ],
    "right": [
-    "Alan Soutar"
+    "Dave Chisnall",
+    "Lisa Ashton"
    ],
    "score": null,
    "time": "13:45"
@@ -1261,11 +1260,12 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Niko Springer"
+    "Michael van Gerwen",
+    "Jose Marques"
    ],
    "right": [
-    "Brendan Dolan",
-    "Ryuta Arihara"
+    "Keane Barry",
+    "Fallon Sherrock"
    ],
    "score": null,
    "time": "14:45"
@@ -1276,11 +1276,11 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Ryan Searle"
+    "Ryan Joyce"
    ],
    "right": [
-    "Mickey Mansell",
-    "Cam Crabtree"
+    "Mike De Decker",
+    "Nitin Kumar"
    ],
    "score": null,
    "time": "15:45"
@@ -1307,12 +1307,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Michael van Gerwen",
-    "Jose Marques"
+    "Wessel Nijman"
    ],
    "right": [
-    "Keane Barry",
-    "Fallon Sherrock"
+    "Max Hopp"
    ],
    "score": null,
    "time": "20:15"
@@ -1323,12 +1321,11 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Ryan Joyce",
-    "Leon Weber"
+    "Ryan Searle"
    ],
    "right": [
-    "Mike De Decker",
-    "Nitin Kumar"
+    "Mickey Mansell",
+    "Cam Crabtree"
    ],
    "score": null,
    "time": "21:15"
@@ -1339,10 +1336,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Wessel Nijman"
+    "Raymond Smith"
    ],
    "right": [
-    "Max Hopp"
+    "Alan Soutar"
    ],
    "score": null,
    "time": "22:15"
@@ -1353,11 +1350,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Damon Heta"
+    "Niko Springer"
    ],
    "right": [
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Ryuta Arihara"
    ],
    "score": null,
    "time": "23:15"
@@ -1484,7 +1480,6 @@
    "round": "R3",
    "left": [
     "Martin Schindler",
-    "Mario Vandenbogaerde",
     "Karel Sedlacek"
    ],
    "right": [
@@ -1502,7 +1497,6 @@
    "round": "R3",
    "left": [
     "Gian van Veen",
-    "Peter Wright",
     "Henry Coates"
    ],
    "right": [
@@ -1572,7 +1566,6 @@
    ],
    "right": [
     "Niko Springer",
-    "Brendan Dolan",
     "Ryuta Arihara"
    ],
    "score": null,
@@ -1610,7 +1603,6 @@
    ],
    "right": [
     "Ryan Joyce",
-    "Leon Weber",
     "Mike De Decker",
     "Nitin Kumar"
    ],
@@ -1710,7 +1702,6 @@
    ],
    "right": [
     "Martin Schindler",
-    "Mario Vandenbogaerde",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
     "Jim Long",
@@ -1726,7 +1717,6 @@
    "round": "R4",
    "left": [
     "Gian van Veen",
-    "Peter Wright",
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic"
@@ -1770,7 +1760,6 @@
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Brendan Dolan",
     "Ryuta Arihara"
    ],
    "right": [
@@ -1796,7 +1785,6 @@
     "Keane Barry",
     "Fallon Sherrock",
     "Ryan Joyce",
-    "Leon Weber",
     "Mike De Decker",
     "Nitin Kumar"
    ],
@@ -1862,7 +1850,6 @@
     "Andrew Gilding",
     "Haruki Muramatsu",
     "Martin Schindler",
-    "Mario Vandenbogaerde",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
     "Jim Long",
@@ -1878,7 +1865,6 @@
    "round": "QF",
    "left": [
     "Gian van Veen",
-    "Peter Wright",
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic",
@@ -1910,7 +1896,6 @@
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Brendan Dolan",
     "Ryuta Arihara",
     "Ryan Searle",
     "Mickey Mansell",
@@ -1926,7 +1911,6 @@
     "Keane Barry",
     "Fallon Sherrock",
     "Ryan Joyce",
-    "Leon Weber",
     "Mike De Decker",
     "Nitin Kumar",
     "Wessel Nijman",
@@ -1978,7 +1962,6 @@
     "Andrew Gilding",
     "Haruki Muramatsu",
     "Martin Schindler",
-    "Mario Vandenbogaerde",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
     "Jim Long",
@@ -1994,7 +1977,6 @@
    "round": "SF",
    "left": [
     "Gian van Veen",
-    "Peter Wright",
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic",
@@ -2016,7 +1998,6 @@
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Brendan Dolan",
     "Ryuta Arihara",
     "Ryan Searle",
     "Mickey Mansell",
@@ -2030,7 +2011,6 @@
     "Keane Barry",
     "Fallon Sherrock",
     "Ryan Joyce",
-    "Leon Weber",
     "Mike De Decker",
     "Nitin Kumar",
     "Wessel Nijman",
@@ -2080,7 +2060,6 @@
     "Andrew Gilding",
     "Haruki Muramatsu",
     "Martin Schindler",
-    "Mario Vandenbogaerde",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
     "Jim Long",
@@ -2088,7 +2067,6 @@
    ],
    "right": [
     "Gian van Veen",
-    "Peter Wright",
     "Henry Coates",
     "Daryl Gurney",
     "Mensur Suljovic",
@@ -2108,7 +2086,6 @@
     "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Brendan Dolan",
     "Ryuta Arihara",
     "Ryan Searle",
     "Mickey Mansell",
@@ -2122,7 +2099,6 @@
     "Keane Barry",
     "Fallon Sherrock",
     "Ryan Joyce",
-    "Leon Weber",
     "Mike De Decker",
     "Nitin Kumar",
     "Wessel Nijman",
