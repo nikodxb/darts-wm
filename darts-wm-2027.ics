@@ -706,42 +706,39 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:2
 DTSTART:20261218T201500Z
 DTEND:20261218T211500Z
-SUMMARY:Round 1\nKeane Barry vs Fallon Sherrock
-DESCRIPTION:Round 1 (best of 5 sets)\nKeane Barry vs Fallon Sherrock\n\nSta
- rt time is an estimate.
+SUMMARY:Round 1\nKeane Barry 3:1 Fallon Sherrock
+DESCRIPTION:Round 1 (best of 5 sets)\nKeane Barry 3:1 Fallon Sherrock
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:2
 DTSTART:20261218T211500Z
 DTEND:20261218T221500Z
-SUMMARY:Round 1\nMichael van Gerwen vs Jose Marques
-DESCRIPTION:Round 1 (best of 5 sets)\nMichael van Gerwen vs Jose Marques\n\
- nStart time is an estimate.
+SUMMARY:Round 1\nMichael van Gerwen 3:0 Jose Marques
+DESCRIPTION:Round 1 (best of 5 sets)\nMichael van Gerwen 3:0 Jose Marques
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-18-E-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:2
 DTSTART:20261218T221500Z
 DTEND:20261218T225900Z
-SUMMARY:Round 1\nWilliam O'Connor vs Lihao Wen
-DESCRIPTION:Round 1 (best of 5 sets)\nWilliam O'Connor vs Lihao Wen\n\nStar
- t time is an estimate.
+SUMMARY:Round 1\nWilliam O'Connor 3:0 Lihao Wen
+DESCRIPTION:Round 1 (best of 5 sets)\nWilliam O'Connor 3:0 Lihao Wen
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -1042,14 +1039,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-1@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:3
 DTSTART:20261221T201500Z
 DTEND:20261221T211500Z
-SUMMARY:Round 2\nO'Connor / Wen vs Ritchie Edhouse
-DESCRIPTION:Round 2 (best of 5 sets)\nWilliam O'Connor / Lihao Wen vs Ritch
- ie Edhouse\n\nStart time is an estimate.
+SUMMARY:Round 2\nWilliam O'Connor vs Ritchie Edhouse
+DESCRIPTION:Round 2 (best of 5 sets)\nWilliam O'Connor vs Ritchie Edhouse\n
+ \nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1210,14 +1207,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-1@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:3
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:4
 DTSTART:20261223T134500Z
 DTEND:20261223T144500Z
-SUMMARY:Round 2\nvan Gerwen / Marques vs Barry / Sherrock
-DESCRIPTION:Round 2 (best of 5 sets)\nMichael van Gerwen / Jose Marques vs 
- Keane Barry / Fallon Sherrock\n\nStart time is an estimate.
+SUMMARY:Round 2\nMichael van Gerwen vs Keane Barry
+DESCRIPTION:Round 2 (best of 5 sets)\nMichael van Gerwen vs Keane Barry\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1365,14 +1362,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261217T205224Z
-LAST-MODIFIED:20261217T205224Z
-SEQUENCE:4
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:5
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
-SUMMARY:Round 3\nPairing TBC
+SUMMARY:Round 3\nHumphries / Brooks vs O'Connor / Edhouse
 DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Bradley Brooks vs Wi
- lliam O'Connor / Lihao Wen / Ritchie Edhouse\n\nStart time is an estimate.
+ lliam O'Connor / Ritchie Edhouse\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1508,15 +1505,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-2@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:3
 DTSTART:20261229T154500Z
 DTEND:20261229T171500Z
 SUMMARY:Round 3\nPairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nMichael van Gerwen / Jose Marques / K
- eane Barry / Fallon Sherrock vs Ryan Joyce / Mike De Decker / Nitin Kumar\
- n\nStart time is an estimate.
+DESCRIPTION:Round 3 (best of 7 sets)\nMichael van Gerwen / Keane Barry vs R
+ yan Joyce / Mike De Decker / Nitin Kumar\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1566,14 +1562,15 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261218T225748Z
+LAST-MODIFIED:20261218T225748Z
+SEQUENCE:2
 DTSTART:20261230T124500Z
 DTEND:20261230T141500Z
 SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Humphries / Bradley Br
+ ooks / William O'Connor / Ritchie Edhouse vs Adam Gawlas / Charlie Manby /
+  Jermaine Wattimena / Ricky Evans\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:52+00:00",
+ "updated": "2026-12-18T22:57+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -755,8 +755,8 @@
    "right": [
     "Fallon Sherrock"
    ],
-   "score": null,
-   "time": "21:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-18",
@@ -769,8 +769,8 @@
    "right": [
     "Jose Marques"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-18",
@@ -783,8 +783,8 @@
    "right": [
     "Lihao Wen"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -1088,8 +1088,7 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "William O'Connor",
-    "Lihao Wen"
+    "William O'Connor"
    ],
    "right": [
     "Ritchie Edhouse"
@@ -1260,12 +1259,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Michael van Gerwen",
-    "Jose Marques"
+    "Michael van Gerwen"
    ],
    "right": [
-    "Keane Barry",
-    "Fallon Sherrock"
+    "Keane Barry"
    ],
    "score": null,
    "time": "14:45"
@@ -1434,7 +1431,6 @@
    ],
    "right": [
     "William O'Connor",
-    "Lihao Wen",
     "Ritchie Edhouse"
    ],
    "score": null,
@@ -1595,9 +1591,7 @@
    "round": "R3",
    "left": [
     "Michael van Gerwen",
-    "Jose Marques",
-    "Keane Barry",
-    "Fallon Sherrock"
+    "Keane Barry"
    ],
    "right": [
     "Ryan Joyce",
@@ -1675,7 +1669,6 @@
     "Luke Humphries",
     "Bradley Brooks",
     "William O'Connor",
-    "Lihao Wen",
     "Ritchie Edhouse"
    ],
    "right": [
@@ -1778,9 +1771,7 @@
    "round": "R4",
    "left": [
     "Michael van Gerwen",
-    "Jose Marques",
     "Keane Barry",
-    "Fallon Sherrock",
     "Ryan Joyce",
     "Mike De Decker",
     "Nitin Kumar"
@@ -1834,7 +1825,6 @@
     "Luke Humphries",
     "Bradley Brooks",
     "William O'Connor",
-    "Lihao Wen",
     "Ritchie Edhouse",
     "Adam Gawlas",
     "Charlie Manby",
@@ -1903,9 +1893,7 @@
    ],
    "right": [
     "Michael van Gerwen",
-    "Jose Marques",
     "Keane Barry",
-    "Fallon Sherrock",
     "Ryan Joyce",
     "Mike De Decker",
     "Nitin Kumar",
@@ -1947,7 +1935,6 @@
     "Luke Humphries",
     "Bradley Brooks",
     "William O'Connor",
-    "Lihao Wen",
     "Ritchie Edhouse",
     "Adam Gawlas",
     "Charlie Manby",
@@ -2002,9 +1989,7 @@
     "Richard Veenstra",
     "Man Lok Leung",
     "Michael van Gerwen",
-    "Jose Marques",
     "Keane Barry",
-    "Fallon Sherrock",
     "Ryan Joyce",
     "Mike De Decker",
     "Nitin Kumar",
@@ -2044,7 +2029,6 @@
     "Luke Humphries",
     "Bradley Brooks",
     "William O'Connor",
-    "Lihao Wen",
     "Ritchie Edhouse",
     "Adam Gawlas",
     "Charlie Manby",
@@ -2089,9 +2073,7 @@
     "Richard Veenstra",
     "Man Lok Leung",
     "Michael van Gerwen",
-    "Jose Marques",
     "Keane Barry",
-    "Fallon Sherrock",
     "Ryan Joyce",
     "Mike De Decker",
     "Nitin Kumar",
