@@ -270,15 +270,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:4
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:5
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
+SUMMARY:Round 3\n🇩🇪? SCHINDLER / Sedlacek vs Ratajski / Perez
 DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Karel Sedlacek vs 
- Krzysztof Ratajski / Jim Long / Christian Perez\n\nStart time is an estima
- te.
+ Krzysztof Ratajski / Christian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -328,17 +327,47 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261229T191500Z
 DTEND:20261229T204500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
+SUMMARY:Round 3\n🇩🇪? Nijman / HOPP vs Heta / Chisnall
 DESCRIPTION:Round 3 (best of 7 sets)\nWessel Nijman / Max Hopp vs Damon Het
- a / Dave Chisnall / Lisa Ashton\n\nStart time is an estimate.
+ a / Dave Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-2026-12-30-A-1@darts-wm-calendar
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:0
+DTSTART:20261230T141500Z
+DTEND:20261230T154500Z
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nJoe Hunt / Archie Self / An
+ drew Gilding / Haruki Muramatsu vs Martin Schindler / Karel Sedlacek / Krz
+ ysztof Ratajski / Christian Perez\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 4 (last 16),Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-2026-12-30-A-2@darts-wm-calendar
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:0
+DTSTART:20261230T154500Z
+DTEND:20261230T171500Z
+SUMMARY:Round 4 (last 16)\n🇦🇹? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Henry Coate
+ s / Daryl Gurney / Mensur Suljovic vs Danny Noppert / Justin Hood / Gary A
+ nderson / Michael Smith\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 4 (last 16),Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar

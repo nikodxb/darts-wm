@@ -745,56 +745,52 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261219T124500Z
 DTEND:20261219T134500Z
-SUMMARY:Round 1\nRichard Veenstra vs Man Lok Leung
-DESCRIPTION:Round 1 (best of 5 sets)\nRichard Veenstra vs Man Lok Leung\n\n
- Start time is an estimate.
+SUMMARY:Round 1\nMan Lok Leung 3:0 Richard Veenstra
+DESCRIPTION:Round 1 (best of 5 sets)\nMan Lok Leung 3:0 Richard Veenstra
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261219T134500Z
 DTEND:20261219T144500Z
-SUMMARY:Round 1\nDave Chisnall vs Lisa Ashton
-DESCRIPTION:Round 1 (best of 5 sets)\nDave Chisnall vs Lisa Ashton\n\nStart
-  time is an estimate.
+SUMMARY:Round 1\nDave Chisnall 3:0 Lisa Ashton
+DESCRIPTION:Round 1 (best of 5 sets)\nDave Chisnall 3:0 Lisa Ashton
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261219T144500Z
 DTEND:20261219T154500Z
-SUMMARY:Round 1\nKrzysztof Ratajski vs Jim Long
-DESCRIPTION:Round 1 (best of 5 sets)\nKrzysztof Ratajski vs Jim Long\n\nSta
- rt time is an estimate.
+SUMMARY:Round 1\nKrzysztof Ratajski 3:0 Jim Long
+DESCRIPTION:Round 1 (best of 5 sets)\nKrzysztof Ratajski 3:0 Jim Long
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-A-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261219T154500Z
 DTEND:20261219T164500Z
-SUMMARY:Round 1\nDanny Noppert vs Brayden Hall
-DESCRIPTION:Round 1 (best of 5 sets)\nDanny Noppert vs Brayden Hall\n\nStar
- t time is an estimate.
+SUMMARY:Round 1\nDanny Noppert 3:2 Brayden Hall
+DESCRIPTION:Round 1 (best of 5 sets)\nDanny Noppert 3:2 Brayden Hall
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -1067,14 +1063,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-3@darts-wm-calendar
-DTSTAMP:20261216T153422Z
-LAST-MODIFIED:20261216T153422Z
-SEQUENCE:2
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:3
 DTSTART:20261221T221500Z
 DTEND:20261221T225900Z
-SUMMARY:Round 2\nRatajski / Long vs Christian Perez
-DESCRIPTION:Round 2 (best of 5 sets)\nKrzysztof Ratajski / Jim Long vs Chri
- stian Perez\n\nStart time is an estimate.
+SUMMARY:Round 2\nKrzysztof Ratajski vs Christian Perez
+DESCRIPTION:Round 2 (best of 5 sets)\nKrzysztof Ratajski vs Christian Perez
+ \n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1123,14 +1119,14 @@ CATEGORIES:Round 2,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-3@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:3
 DTSTART:20261222T154500Z
 DTEND:20261222T164500Z
-SUMMARY:Round 2\nNoppert / Hall vs Justin Hood
-DESCRIPTION:Round 2 (best of 5 sets)\nDanny Noppert / Brayden Hall vs Justi
- n Hood\n\nStart time is an estimate.
+SUMMARY:Round 2\nDanny Noppert vs Justin Hood
+DESCRIPTION:Round 2 (best of 5 sets)\nDanny Noppert vs Justin Hood\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1193,14 +1189,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:3
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:4
 DTSTART:20261223T124500Z
 DTEND:20261223T134500Z
-SUMMARY:Round 2\nDamon Heta vs Chisnall / Ashton
-DESCRIPTION:Round 2 (best of 5 sets)\nDamon Heta vs Dave Chisnall / Lisa As
- hton\n\nStart time is an estimate.
+SUMMARY:Round 2\nDamon Heta vs Dave Chisnall
+DESCRIPTION:Round 2 (best of 5 sets)\nDamon Heta vs Dave Chisnall\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1235,14 +1231,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-3@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261223T154500Z
 DTEND:20261223T164500Z
-SUMMARY:Round 2\nWoodhouse / Robb vs Veenstra / Lok Leung
-DESCRIPTION:Round 2 (best of 5 sets)\nLuke Woodhouse / Ben Robb vs Richard 
- Veenstra / Man Lok Leung\n\nStart time is an estimate.
+SUMMARY:Round 2\nWoodhouse / Robb vs Man Lok Leung
+DESCRIPTION:Round 2 (best of 5 sets)\nLuke Woodhouse / Ben Robb vs Man Lok 
+ Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1404,15 +1400,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:4
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:5
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
+SUMMARY:Round 3\n🇩🇪? SCHINDLER / Sedlacek vs Ratajski / Perez
 DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Karel Sedlacek vs 
- Krzysztof Ratajski / Jim Long / Christian Perez\n\nStart time is an estima
- te.
+ Krzysztof Ratajski / Christian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1433,14 +1428,14 @@ CATEGORIES:Round 3,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261228T191500Z
 DTEND:20261228T204500Z
-SUMMARY:Round 3\nPairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nDanny Noppert / Brayden Hall / Justin
-  Hood vs Gary Anderson / Michael Smith\n\nStart time is an estimate.
+SUMMARY:Round 3\nNoppert / Hood vs Anderson / M.Smith
+DESCRIPTION:Round 3 (best of 7 sets)\nDanny Noppert / Justin Hood vs Gary A
+ nderson / Michael Smith\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1490,15 +1485,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-1@darts-wm-calendar
-DTSTAMP:20261218T205234Z
-LAST-MODIFIED:20261218T205234Z
-SEQUENCE:2
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:3
 DTSTART:20261229T141500Z
 DTEND:20261229T154500Z
 SUMMARY:Round 3\nPairing TBC
 DESCRIPTION:Round 3 (best of 7 sets)\nRyan Searle / Cam Crabtree vs Luke Wo
- odhouse / Ben Robb / Richard Veenstra / Man Lok Leung\n\nStart time is an 
- estimate.
+ odhouse / Ben Robb / Man Lok Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1519,14 +1513,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261229T191500Z
 DTEND:20261229T204500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
+SUMMARY:Round 3\n🇩🇪? Nijman / HOPP vs Heta / Chisnall
 DESCRIPTION:Round 3 (best of 7 sets)\nWessel Nijman / Max Hopp vs Damon Het
- a / Dave Chisnall / Lisa Ashton\n\nStart time is an estimate.
+ a / Dave Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1577,31 +1571,33 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nJoe Hunt / Archie Self / An
+ drew Gilding / Haruki Muramatsu vs Martin Schindler / Karel Sedlacek / Krz
+ ysztof Ratajski / Christian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16)
+CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T172922Z
+LAST-MODIFIED:20261219T172922Z
+SEQUENCE:2
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇦🇹? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Henry Coate
+ s / Daryl Gurney / Mensur Suljovic vs Danny Noppert / Justin Hood / Gary A
+ nderson / Michael Smith\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16)
+CATEGORIES:Round 4 (last 16),Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar

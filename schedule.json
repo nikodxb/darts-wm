@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:57+00:00",
+ "updated": "2026-12-19T17:29+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -792,13 +792,13 @@
    "order": 0,
    "round": "R1",
    "left": [
-    "Richard Veenstra"
-   ],
-   "right": [
     "Man Lok Leung"
    ],
-   "score": null,
-   "time": "13:45"
+   "right": [
+    "Richard Veenstra"
+   ],
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -811,8 +811,8 @@
    "right": [
     "Lisa Ashton"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -825,8 +825,8 @@
    "right": [
     "Jim Long"
    ],
-   "score": null,
-   "time": "15:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -839,8 +839,8 @@
    "right": [
     "Brayden Hall"
    ],
-   "score": null,
-   "time": "16:45"
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -1116,8 +1116,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Krzysztof Ratajski",
-    "Jim Long"
+    "Krzysztof Ratajski"
    ],
    "right": [
     "Christian Perez"
@@ -1173,8 +1172,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Danny Noppert",
-    "Brayden Hall"
+    "Danny Noppert"
    ],
    "right": [
     "Justin Hood"
@@ -1247,8 +1245,7 @@
     "Damon Heta"
    ],
    "right": [
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "13:45"
@@ -1292,7 +1289,6 @@
     "Ben Robb"
    ],
    "right": [
-    "Richard Veenstra",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1479,7 +1475,6 @@
    ],
    "right": [
     "Krzysztof Ratajski",
-    "Jim Long",
     "Christian Perez"
    ],
    "score": null,
@@ -1508,7 +1503,6 @@
    "round": "R3",
    "left": [
     "Danny Noppert",
-    "Brayden Hall",
     "Justin Hood"
    ],
    "right": [
@@ -1578,7 +1572,6 @@
    "right": [
     "Luke Woodhouse",
     "Ben Robb",
-    "Richard Veenstra",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1612,8 +1605,7 @@
    ],
    "right": [
     "Damon Heta",
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "20:15"
@@ -1695,7 +1687,6 @@
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
-    "Jim Long",
     "Christian Perez"
    ],
    "score": null,
@@ -1714,7 +1705,6 @@
    ],
    "right": [
     "Danny Noppert",
-    "Brayden Hall",
     "Justin Hood",
     "Gary Anderson",
     "Michael Smith"
@@ -1758,7 +1748,6 @@
     "Cam Crabtree",
     "Luke Woodhouse",
     "Ben Robb",
-    "Richard Veenstra",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1780,8 +1769,7 @@
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "23:15"
@@ -1839,7 +1827,6 @@
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
-    "Jim Long",
     "Christian Perez"
    ],
    "score": null,
@@ -1856,7 +1843,6 @@
     "Daryl Gurney",
     "Mensur Suljovic",
     "Danny Noppert",
-    "Brayden Hall",
     "Justin Hood",
     "Gary Anderson",
     "Michael Smith"
@@ -1888,7 +1874,6 @@
     "Cam Crabtree",
     "Luke Woodhouse",
     "Ben Robb",
-    "Richard Veenstra",
     "Man Lok Leung"
    ],
    "right": [
@@ -1900,8 +1885,7 @@
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "22:15"
@@ -1947,7 +1931,6 @@
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
-    "Jim Long",
     "Christian Perez"
    ],
    "score": null,
@@ -1964,7 +1947,6 @@
     "Daryl Gurney",
     "Mensur Suljovic",
     "Danny Noppert",
-    "Brayden Hall",
     "Justin Hood",
     "Gary Anderson",
     "Michael Smith",
@@ -1986,7 +1968,6 @@
     "Cam Crabtree",
     "Luke Woodhouse",
     "Ben Robb",
-    "Richard Veenstra",
     "Man Lok Leung",
     "Michael van Gerwen",
     "Keane Barry",
@@ -1996,8 +1977,7 @@
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "22:45"
@@ -2041,7 +2021,6 @@
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
-    "Jim Long",
     "Christian Perez"
    ],
    "right": [
@@ -2050,7 +2029,6 @@
     "Daryl Gurney",
     "Mensur Suljovic",
     "Danny Noppert",
-    "Brayden Hall",
     "Justin Hood",
     "Gary Anderson",
     "Michael Smith",
@@ -2070,7 +2048,6 @@
     "Cam Crabtree",
     "Luke Woodhouse",
     "Ben Robb",
-    "Richard Veenstra",
     "Man Lok Leung",
     "Michael van Gerwen",
     "Keane Barry",
@@ -2080,8 +2057,7 @@
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
-    "Dave Chisnall",
-    "Lisa Ashton"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "21:15"
