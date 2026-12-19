@@ -797,42 +797,39 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261219T191500Z
 DTEND:20261219T201500Z
-SUMMARY:Round 1\nMike De Decker vs Nitin Kumar
-DESCRIPTION:Round 1 (best of 5 sets)\nMike De Decker vs Nitin Kumar\n\nStar
- t time is an estimate.
+SUMMARY:Round 1\nNitin Kumar 3:2 Mike De Decker
+DESCRIPTION:Round 1 (best of 5 sets)\nNitin Kumar 3:2 Mike De Decker
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261219T201500Z
 DTEND:20261219T211500Z
-SUMMARY:Round 1\n🇩🇪🇩🇪 RICARDO PIETRECZKO vs DANIEL KLOSE
-DESCRIPTION:Round 1 (best of 5 sets)\nRicardo Pietreczko vs Daniel Klose\n\
- nStart time is an estimate.
+SUMMARY:Round 1\n🇩🇪🇩🇪 RICARDO PIETRECZKO 3:0 DANIEL KLOSE
+DESCRIPTION:Round 1 (best of 5 sets)\nRicardo Pietreczko 3:0 Daniel Klose
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261219T211500Z
 DTEND:20261219T221500Z
-SUMMARY:Round 1\nNathan Aspinall vs Jimmy van Schie
-DESCRIPTION:Round 1 (best of 5 sets)\nNathan Aspinall vs Jimmy van Schie\n\
- nStart time is an estimate.
+SUMMARY:Round 1\nNathan Aspinall 3:1 Jimmy van Schie
+DESCRIPTION:Round 1 (best of 5 sets)\nNathan Aspinall 3:1 Jimmy van Schie
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1
@@ -965,14 +962,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:4
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:5
 DTSTART:20261221T124500Z
 DTEND:20261221T134500Z
-SUMMARY:Round 2\n🇩🇪 Rob Cross vs PIETRECZKO / KLOSE
-DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko / Dan
- iel Klose\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪 Rob Cross vs RICARDO PIETRECZKO
+DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -1021,14 +1018,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:3
 DTSTART:20261221T191500Z
 DTEND:20261221T201500Z
-SUMMARY:Round 2\nAspinall / van Schie vs Callan Rydz
-DESCRIPTION:Round 2 (best of 5 sets)\nNathan Aspinall / Jimmy van Schie vs 
- Callan Rydz\n\nStart time is an estimate.
+SUMMARY:Round 2\nNathan Aspinall vs Callan Rydz
+DESCRIPTION:Round 2 (best of 5 sets)\nNathan Aspinall vs Callan Rydz\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1217,14 +1214,14 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-2@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:3
 DTSTART:20261223T144500Z
 DTEND:20261223T154500Z
-SUMMARY:Round 2\nRyan Joyce vs De Decker / Kumar
-DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce vs Mike De Decker / Nitin 
- Kumar\n\nStart time is an estimate.
+SUMMARY:Round 2\nRyan Joyce vs Nitin Kumar
+DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce vs Nitin Kumar\n\nStart ti
+ me is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1343,15 +1340,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261227T191500Z
 DTEND:20261227T204500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Jimmy van Schie / C
- allan Rydz vs Rob Cross / Ricardo Pietreczko / Daniel Klose\n\nStart time 
- is an estimate.
+SUMMARY:Round 3\n🇩🇪? Aspinall / Rydz vs Cross / PIETRECZKO
+DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Callan Rydz vs Rob 
+ Cross / Ricardo Pietreczko\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1499,14 +1495,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-2@darts-wm-calendar
-DTSTAMP:20261218T225748Z
-LAST-MODIFIED:20261218T225748Z
-SEQUENCE:3
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:4
 DTSTART:20261229T154500Z
 DTEND:20261229T171500Z
-SUMMARY:Round 3\nPairing TBC
+SUMMARY:Round 3\nvan Gerwen / Barry vs Joyce / Kumar
 DESCRIPTION:Round 3 (best of 7 sets)\nMichael van Gerwen / Keane Barry vs R
- yan Joyce / Mike De Decker / Nitin Kumar\n\nStart time is an estimate.
+ yan Joyce / Nitin Kumar\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1542,17 +1538,18 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Gabriel Clem
+ ens / Jack Drayton / Jeffrey de Graaf vs Nathan Aspinall / Callan Rydz / R
+ ob Cross / Ricardo Pietreczko\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16)
+CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
@@ -1630,17 +1627,18 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261230T221500Z
 DTEND:20261230T225900Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nPairing not decided yet\n\n
- Start time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Keane 
+ Barry / Ryan Joyce / Nitin Kumar vs Wessel Nijman / Max Hopp / Damon Heta 
+ / Dave Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16)
+CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar

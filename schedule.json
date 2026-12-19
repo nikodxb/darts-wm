@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:29+00:00",
+ "updated": "2026-12-19T22:25+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -848,13 +848,13 @@
    "order": 0,
    "round": "R1",
    "left": [
-    "Mike De Decker"
-   ],
-   "right": [
     "Nitin Kumar"
    ],
-   "score": null,
-   "time": "20:15"
+   "right": [
+    "Mike De Decker"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -867,8 +867,8 @@
    "right": [
     "Daniel Klose"
    ],
-   "score": null,
-   "time": "21:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -881,8 +881,8 @@
    "right": [
     "Jimmy van Schie"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-19",
@@ -1019,8 +1019,7 @@
     "Rob Cross"
    ],
    "right": [
-    "Ricardo Pietreczko",
-    "Daniel Klose"
+    "Ricardo Pietreczko"
    ],
    "score": null,
    "time": "13:45"
@@ -1073,8 +1072,7 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Nathan Aspinall",
-    "Jimmy van Schie"
+    "Nathan Aspinall"
    ],
    "right": [
     "Callan Rydz"
@@ -1273,7 +1271,6 @@
     "Ryan Joyce"
    ],
    "right": [
-    "Mike De Decker",
     "Nitin Kumar"
    ],
    "score": null,
@@ -1405,13 +1402,11 @@
    "round": "R3",
    "left": [
     "Nathan Aspinall",
-    "Jimmy van Schie",
     "Callan Rydz"
    ],
    "right": [
     "Rob Cross",
-    "Ricardo Pietreczko",
-    "Daniel Klose"
+    "Ricardo Pietreczko"
    ],
    "score": null,
    "time": "20:15"
@@ -1588,7 +1583,6 @@
    ],
    "right": [
     "Ryan Joyce",
-    "Mike De Decker",
     "Nitin Kumar"
    ],
    "score": null,
@@ -1643,11 +1637,9 @@
    ],
    "right": [
     "Nathan Aspinall",
-    "Jimmy van Schie",
     "Callan Rydz",
     "Rob Cross",
-    "Ricardo Pietreczko",
-    "Daniel Klose"
+    "Ricardo Pietreczko"
    ],
    "score": null,
    "time": "23:15"
@@ -1762,7 +1754,6 @@
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Mike De Decker",
     "Nitin Kumar"
    ],
    "right": [
@@ -1795,11 +1786,9 @@
     "Jack Drayton",
     "Jeffrey de Graaf",
     "Nathan Aspinall",
-    "Jimmy van Schie",
     "Callan Rydz",
     "Rob Cross",
-    "Ricardo Pietreczko",
-    "Daniel Klose"
+    "Ricardo Pietreczko"
    ],
    "score": null,
    "time": "13:45"
@@ -1880,7 +1869,6 @@
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Mike De Decker",
     "Nitin Kumar",
     "Wessel Nijman",
     "Max Hopp",
@@ -1909,11 +1897,9 @@
     "Jack Drayton",
     "Jeffrey de Graaf",
     "Nathan Aspinall",
-    "Jimmy van Schie",
     "Callan Rydz",
     "Rob Cross",
-    "Ricardo Pietreczko",
-    "Daniel Klose"
+    "Ricardo Pietreczko"
    ],
    "right": [
     "Luke Humphries",
@@ -1972,7 +1958,6 @@
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Mike De Decker",
     "Nitin Kumar",
     "Wessel Nijman",
     "Max Hopp",
@@ -2001,11 +1986,9 @@
     "Jack Drayton",
     "Jeffrey de Graaf",
     "Nathan Aspinall",
-    "Jimmy van Schie",
     "Callan Rydz",
     "Rob Cross",
     "Ricardo Pietreczko",
-    "Daniel Klose",
     "Luke Humphries",
     "Bradley Brooks",
     "William O'Connor",
@@ -2052,7 +2035,6 @@
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Mike De Decker",
     "Nitin Kumar",
     "Wessel Nijman",
     "Max Hopp",

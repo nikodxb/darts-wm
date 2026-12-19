@@ -129,14 +129,13 @@ CATEGORIES:Round 1,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-19-E-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261219T201500Z
 DTEND:20261219T211500Z
-SUMMARY:Round 1\n🇩🇪🇩🇪 RICARDO PIETRECZKO vs DANIEL KLOSE
-DESCRIPTION:Round 1 (best of 5 sets)\nRicardo Pietreczko vs Daniel Klose\n\
- nStart time is an estimate.
+SUMMARY:Round 1\n🇩🇪🇩🇪 RICARDO PIETRECZKO 3:0 DANIEL KLOSE
+DESCRIPTION:Round 1 (best of 5 sets)\nRicardo Pietreczko 3:0 Daniel Klose
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 1,Germany
@@ -157,14 +156,14 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:0
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:1
 DTSTART:20261221T124500Z
 DTEND:20261221T134500Z
-SUMMARY:Round 2\n🇩🇪 Rob Cross vs PIETRECZKO / KLOSE
-DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko / Dan
- iel Klose\n\nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪 Rob Cross vs RICARDO PIETRECZKO
+DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -255,15 +254,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:2
 DTSTART:20261227T191500Z
 DTEND:20261227T204500Z
-SUMMARY:Round 3\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Jimmy van Schie / C
- allan Rydz vs Rob Cross / Ricardo Pietreczko / Daniel Klose\n\nStart time 
- is an estimate.
+SUMMARY:Round 3\n🇩🇪? Aspinall / Rydz vs Cross / PIETRECZKO
+DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Callan Rydz vs Rob 
+ Cross / Ricardo Pietreczko\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -340,6 +338,21 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
+UID:wdc27-2026-12-29-E-2@darts-wm-calendar
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:0
+DTSTART:20261229T221500Z
+DTEND:20261229T225900Z
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Gabriel Clem
+ ens / Jack Drayton / Jeffrey de Graaf vs Nathan Aspinall / Callan Rydz / R
+ ob Cross / Ricardo Pietreczko\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 4 (last 16),Germany
+END:VEVENT
+BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
 DTSTAMP:20261219T172922Z
 LAST-MODIFIED:20261219T172922Z
@@ -380,6 +393,21 @@ SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Rob Owen / Nie
  ls Zonneveld / Paolo Nebrida vs Stephen Bunting / Lukas Wenig / Dirk van D
  uijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 4 (last 16),Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-2026-12-30-E-2@darts-wm-calendar
+DTSTAMP:20261219T222543Z
+LAST-MODIFIED:20261219T222543Z
+SEQUENCE:0
+DTSTART:20261230T221500Z
+DTEND:20261230T225900Z
+SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Keane 
+ Barry / Ryan Joyce / Nitin Kumar vs Wessel Nijman / Max Hopp / Damon Heta 
+ / Dave Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
