@@ -940,14 +940,13 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-E-3@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261220T225611Z
+LAST-MODIFIED:20261220T225611Z
+SEQUENCE:3
 DTSTART:20261220T221500Z
 DTEND:20261220T225900Z
-SUMMARY:Round 2\nJermaine Wattimena vs Ricky Evans
-DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena vs Ricky Evans\n\n
- Start time is an estimate.
+SUMMARY:Round 2\nJermaine Wattimena 3:0 Ricky Evans
+DESCRIPTION:Round 2 (best of 5 sets)\nJermaine Wattimena 3:0 Ricky Evans
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1360,14 +1359,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-2@darts-wm-calendar
-DTSTAMP:20261217T231338Z
-LAST-MODIFIED:20261217T231338Z
-SEQUENCE:4
+DTSTAMP:20261220T225611Z
+LAST-MODIFIED:20261220T225611Z
+SEQUENCE:5
 DTSTART:20261227T221500Z
 DTEND:20261227T225900Z
-SUMMARY:Round 3\nGawlas / Manby vs Wattimena / Evans
+SUMMARY:Round 3\nGawlas / Manby vs Jermaine Wattimena
 DESCRIPTION:Round 3 (best of 7 sets)\nAdam Gawlas / Charlie Manby vs Jermai
- ne Wattimena / Ricky Evans\n\nStart time is an estimate.
+ ne Wattimena\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1544,15 +1543,15 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
-DTSTAMP:20261218T225748Z
-LAST-MODIFIED:20261218T225748Z
-SEQUENCE:2
+DTSTAMP:20261220T225611Z
+LAST-MODIFIED:20261220T225611Z
+SEQUENCE:3
 DTSTART:20261230T124500Z
 DTEND:20261230T141500Z
 SUMMARY:Round 4 (last 16)\nPairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Humphries / Bradley Br
  ooks / William O'Connor / Ritchie Edhouse vs Adam Gawlas / Charlie Manby /
-  Jermaine Wattimena / Ricky Evans\n\nStart time is an estimate.
+  Jermaine Wattimena\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
