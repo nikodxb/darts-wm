@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:25+00:00",
+ "updated": "2026-12-20T01:16+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -895,8 +895,8 @@
    "right": [
     "Ben Robb"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-20",
@@ -1016,10 +1016,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Rob Cross"
+    "William O'Connor"
    ],
    "right": [
-    "Ricardo Pietreczko"
+    "Ritchie Edhouse"
    ],
    "score": null,
    "time": "13:45"
@@ -1030,10 +1030,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Adam Gawlas"
+    "Krzysztof Ratajski"
    ],
    "right": [
-    "Charlie Manby"
+    "Christian Perez"
    ],
    "score": null,
    "time": "14:45"
@@ -1044,10 +1044,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Luke Humphries"
+    "Adam Gawlas"
    ],
    "right": [
-    "Bradley Brooks"
+    "Charlie Manby"
    ],
    "score": null,
    "time": "15:45"
@@ -1058,10 +1058,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Joe Hunt"
+    "Rob Cross"
    ],
    "right": [
-    "Archie Self"
+    "Ricardo Pietreczko"
    ],
    "score": null,
    "time": "16:45"
@@ -1072,10 +1072,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Nathan Aspinall"
+    "Martin Schindler"
    ],
    "right": [
-    "Callan Rydz"
+    "Karel Sedlacek"
    ],
    "score": null,
    "time": "20:15"
@@ -1086,10 +1086,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "William O'Connor"
+    "Joe Hunt"
    ],
    "right": [
-    "Ritchie Edhouse"
+    "Archie Self"
    ],
    "score": null,
    "time": "21:15"
@@ -1100,10 +1100,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Martin Schindler"
+    "Luke Humphries"
    ],
    "right": [
-    "Karel Sedlacek"
+    "Bradley Brooks"
    ],
    "score": null,
    "time": "22:15"
@@ -1114,10 +1114,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Krzysztof Ratajski"
+    "Nathan Aspinall"
    ],
    "right": [
-    "Christian Perez"
+    "Callan Rydz"
    ],
    "score": null,
    "time": "23:15"
@@ -1128,10 +1128,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Gary Anderson"
+    "Daryl Gurney"
    ],
    "right": [
-    "Michael Smith"
+    "Mensur Suljovic"
    ],
    "score": null,
    "time": "13:45"
@@ -1142,10 +1142,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Stephen Bunting"
+    "Niels Zonneveld"
    ],
    "right": [
-    "Lukas Wenig"
+    "Paolo Nebrida"
    ],
    "score": null,
    "time": "14:45"
@@ -1156,10 +1156,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Daryl Gurney"
+    "Danny Noppert"
    ],
    "right": [
-    "Mensur Suljovic"
+    "Justin Hood"
    ],
    "score": null,
    "time": "15:45"
@@ -1170,10 +1170,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Danny Noppert"
+    "Stephen Bunting"
    ],
    "right": [
-    "Justin Hood"
+    "Lukas Wenig"
    ],
    "score": null,
    "time": "16:45"
@@ -1184,10 +1184,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Ross Smith"
+    "Dirk van Duijvenbode"
    ],
    "right": [
-    "Rob Owen"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "20:15"
@@ -1198,10 +1198,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Dirk van Duijvenbode"
+    "Gary Anderson"
    ],
    "right": [
-    "Raymond van Barneveld"
+    "Michael Smith"
    ],
    "score": null,
    "time": "21:15"
@@ -1226,10 +1226,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Niels Zonneveld"
+    "Ross Smith"
    ],
    "right": [
-    "Paolo Nebrida"
+    "Rob Owen"
    ],
    "score": null,
    "time": "23:15"
@@ -1282,8 +1282,7 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Luke Woodhouse",
-    "Ben Robb"
+    "Luke Woodhouse"
    ],
    "right": [
     "Man Lok Leung"
@@ -1566,7 +1565,6 @@
    ],
    "right": [
     "Luke Woodhouse",
-    "Ben Robb",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1739,7 +1737,6 @@
     "Ryan Searle",
     "Cam Crabtree",
     "Luke Woodhouse",
-    "Ben Robb",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1862,7 +1859,6 @@
     "Ryan Searle",
     "Cam Crabtree",
     "Luke Woodhouse",
-    "Ben Robb",
     "Man Lok Leung"
    ],
    "right": [
@@ -1953,7 +1949,6 @@
     "Ryan Searle",
     "Cam Crabtree",
     "Luke Woodhouse",
-    "Ben Robb",
     "Man Lok Leung",
     "Michael van Gerwen",
     "Keane Barry",
@@ -2030,7 +2025,6 @@
     "Ryan Searle",
     "Cam Crabtree",
     "Luke Woodhouse",
-    "Ben Robb",
     "Man Lok Leung",
     "Michael van Gerwen",
     "Keane Barry",
