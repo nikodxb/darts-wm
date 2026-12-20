@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:16+00:00",
+ "updated": "2026-12-20T17:38+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -909,8 +909,8 @@
    "right": [
     "Ian White"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-20",
@@ -923,8 +923,8 @@
    "right": [
     "Haruki Muramatsu"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-20",
@@ -937,8 +937,8 @@
    "right": [
     "Jeffrey de Graaf"
    ],
-   "score": null,
-   "time": "15:45"
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-20",
@@ -946,13 +946,13 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Joe Cullen"
-   ],
-   "right": [
     "Scott Williams"
    ],
-   "score": null,
-   "time": "16:45"
+   "right": [
+    "Joe Cullen"
+   ],
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-20",
@@ -1240,10 +1240,10 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Damon Heta"
+    "Niko Springer"
    ],
    "right": [
-    "Dave Chisnall"
+    "Ryuta Arihara"
    ],
    "score": null,
    "time": "13:45"
@@ -1254,10 +1254,10 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Michael van Gerwen"
+    "Ryan Joyce"
    ],
    "right": [
-    "Keane Barry"
+    "Nitin Kumar"
    ],
    "score": null,
    "time": "14:45"
@@ -1268,10 +1268,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Ryan Joyce"
+    "Raymond Smith"
    ],
    "right": [
-    "Nitin Kumar"
+    "Alan Soutar"
    ],
    "score": null,
    "time": "15:45"
@@ -1324,10 +1324,10 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Raymond Smith"
+    "Michael van Gerwen"
    ],
    "right": [
-    "Alan Soutar"
+    "Keane Barry"
    ],
    "score": null,
    "time": "22:15"
@@ -1338,10 +1338,10 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Niko Springer"
+    "Damon Heta"
    ],
    "right": [
-    "Ryuta Arihara"
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "23:15"
@@ -1356,7 +1356,6 @@
     "Adam Sevada"
    ],
    "right": [
-    "Joe Cullen",
     "Scott Williams"
    ],
    "score": null,
@@ -1368,8 +1367,7 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Cor Dekker",
-    "Ian White"
+    "Cor Dekker"
    ],
    "right": [
     "Kevin Doets",
@@ -1388,8 +1386,7 @@
     "Gabriel Clemens"
    ],
    "right": [
-    "Jack Drayton",
-    "Jeffrey de Graaf"
+    "Jack Drayton"
    ],
    "score": null,
    "time": "16:45"
@@ -1452,8 +1449,7 @@
     "Archie Self"
    ],
    "right": [
-    "Andrew Gilding",
-    "Haruki Muramatsu"
+    "Andrew Gilding"
    ],
    "score": null,
    "time": "13:45"
@@ -1610,12 +1606,10 @@
    "left": [
     "Luke Littler",
     "Adam Sevada",
-    "Joe Cullen",
     "Scott Williams"
    ],
    "right": [
     "Cor Dekker",
-    "Ian White",
     "Kevin Doets",
     "Connor Scutt"
    ],
@@ -1630,8 +1624,7 @@
    "left": [
     "Beau Greaves",
     "Gabriel Clemens",
-    "Jack Drayton",
-    "Jeffrey de Graaf"
+    "Jack Drayton"
    ],
    "right": [
     "Nathan Aspinall",
@@ -1670,8 +1663,7 @@
    "left": [
     "Joe Hunt",
     "Archie Self",
-    "Andrew Gilding",
-    "Haruki Muramatsu"
+    "Andrew Gilding"
    ],
    "right": [
     "Martin Schindler",
@@ -1770,10 +1762,8 @@
    "left": [
     "Luke Littler",
     "Adam Sevada",
-    "Joe Cullen",
     "Scott Williams",
     "Cor Dekker",
-    "Ian White",
     "Kevin Doets",
     "Connor Scutt"
    ],
@@ -1781,7 +1771,6 @@
     "Beau Greaves",
     "Gabriel Clemens",
     "Jack Drayton",
-    "Jeffrey de Graaf",
     "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross",
@@ -1809,7 +1798,6 @@
     "Joe Hunt",
     "Archie Self",
     "Andrew Gilding",
-    "Haruki Muramatsu",
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
@@ -1882,16 +1870,13 @@
    "left": [
     "Luke Littler",
     "Adam Sevada",
-    "Joe Cullen",
     "Scott Williams",
     "Cor Dekker",
-    "Ian White",
     "Kevin Doets",
     "Connor Scutt",
     "Beau Greaves",
     "Gabriel Clemens",
     "Jack Drayton",
-    "Jeffrey de Graaf",
     "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross",
@@ -1909,7 +1894,6 @@
     "Joe Hunt",
     "Archie Self",
     "Andrew Gilding",
-    "Haruki Muramatsu",
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",
@@ -1970,16 +1954,13 @@
    "left": [
     "Luke Littler",
     "Adam Sevada",
-    "Joe Cullen",
     "Scott Williams",
     "Cor Dekker",
-    "Ian White",
     "Kevin Doets",
     "Connor Scutt",
     "Beau Greaves",
     "Gabriel Clemens",
     "Jack Drayton",
-    "Jeffrey de Graaf",
     "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross",
@@ -1995,7 +1976,6 @@
     "Joe Hunt",
     "Archie Self",
     "Andrew Gilding",
-    "Haruki Muramatsu",
     "Martin Schindler",
     "Karel Sedlacek",
     "Krzysztof Ratajski",

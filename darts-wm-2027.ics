@@ -849,56 +849,52 @@ CATEGORIES:Round 1
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261220T124500Z
 DTEND:20261220T134500Z
-SUMMARY:Round 2\nCor Dekker vs Ian White
-DESCRIPTION:Round 2 (best of 5 sets)\nCor Dekker vs Ian White\n\nStart time
-  is an estimate.
+SUMMARY:Round 2\nCor Dekker 3:1 Ian White
+DESCRIPTION:Round 2 (best of 5 sets)\nCor Dekker 3:1 Ian White
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-1@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261220T134500Z
 DTEND:20261220T144500Z
-SUMMARY:Round 2\nAndrew Gilding vs Haruki Muramatsu
-DESCRIPTION:Round 2 (best of 5 sets)\nAndrew Gilding vs Haruki Muramatsu\n\
- nStart time is an estimate.
+SUMMARY:Round 2\nAndrew Gilding 3:1 Haruki Muramatsu
+DESCRIPTION:Round 2 (best of 5 sets)\nAndrew Gilding 3:1 Haruki Muramatsu
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-2@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261220T144500Z
 DTEND:20261220T154500Z
-SUMMARY:Round 2\nJack Drayton vs Jeffrey de Graaf
-DESCRIPTION:Round 2 (best of 5 sets)\nJack Drayton vs Jeffrey de Graaf\n\nS
- tart time is an estimate.
+SUMMARY:Round 2\nJack Drayton 3:2 Jeffrey de Graaf
+DESCRIPTION:Round 2 (best of 5 sets)\nJack Drayton 3:2 Jeffrey de Graaf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-20-A-3@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:3
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:4
 DTSTART:20261220T154500Z
 DTEND:20261220T164500Z
-SUMMARY:Round 2\nJoe Cullen vs Scott Williams
-DESCRIPTION:Round 2 (best of 5 sets)\nJoe Cullen vs Scott Williams\n\nStart
-  time is an estimate.
+SUMMARY:Round 2\nScott Williams 3:0 Joe Cullen
+DESCRIPTION:Round 2 (best of 5 sets)\nScott Williams 3:0 Joe Cullen
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1185,42 +1181,42 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-0@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:4
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:5
 DTSTART:20261223T124500Z
 DTEND:20261223T134500Z
-SUMMARY:Round 2\nDamon Heta vs Dave Chisnall
-DESCRIPTION:Round 2 (best of 5 sets)\nDamon Heta vs Dave Chisnall\n\nStart 
- time is an estimate.
+SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Ryuta Arihara
+DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Ryuta Arihara\n\nSta
+ rt time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 2
+CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-1@darts-wm-calendar
-DTSTAMP:20261218T225748Z
-LAST-MODIFIED:20261218T225748Z
-SEQUENCE:4
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:5
 DTSTART:20261223T134500Z
 DTEND:20261223T144500Z
-SUMMARY:Round 2\nMichael van Gerwen vs Keane Barry
-DESCRIPTION:Round 2 (best of 5 sets)\nMichael van Gerwen vs Keane Barry\n\n
- Start time is an estimate.
+SUMMARY:Round 2\nRyan Joyce vs Nitin Kumar
+DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce vs Nitin Kumar\n\nStart ti
+ me is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-2@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:3
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:4
 DTSTART:20261223T144500Z
 DTEND:20261223T154500Z
-SUMMARY:Round 2\nRyan Joyce vs Nitin Kumar
-DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce vs Nitin Kumar\n\nStart ti
- me is an estimate.
+SUMMARY:Round 2\nRaymond Smith vs Alan Soutar
+DESCRIPTION:Round 2 (best of 5 sets)\nRaymond Smith vs Alan Soutar\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1269,70 +1265,70 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-2@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261223T211500Z
 DTEND:20261223T221500Z
-SUMMARY:Round 2\nRaymond Smith vs Alan Soutar
-DESCRIPTION:Round 2 (best of 5 sets)\nRaymond Smith vs Alan Soutar\n\nStart
-  time is an estimate.
+SUMMARY:Round 2\nMichael van Gerwen vs Keane Barry
+DESCRIPTION:Round 2 (best of 5 sets)\nMichael van Gerwen vs Keane Barry\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-3@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261223T221500Z
 DTEND:20261223T225900Z
-SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Ryuta Arihara
-DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Ryuta Arihara\n\nSta
- rt time is an estimate.
+SUMMARY:Round 2\nDamon Heta vs Dave Chisnall
+DESCRIPTION:Round 2 (best of 5 sets)\nDamon Heta vs Dave Chisnall\n\nStart 
+ time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 2,Germany
+CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:2
 DTSTART:20261227T124500Z
 DTEND:20261227T141500Z
-SUMMARY:Round 3\nLittler / Sevada vs Cullen / Williams
-DESCRIPTION:Round 3 (best of 7 sets)\nLuke Littler / Adam Sevada vs Joe Cul
- len / Scott Williams\n\nStart time is an estimate.
+SUMMARY:Round 3\nLittler / Sevada vs Scott Williams
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Littler / Adam Sevada vs Scott W
+ illiams\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-1@darts-wm-calendar
-DTSTAMP:20261216T153422Z
-LAST-MODIFIED:20261216T153422Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261227T141500Z
 DTEND:20261227T154500Z
-SUMMARY:Round 3\nDekker / White vs Doets / Scutt
-DESCRIPTION:Round 3 (best of 7 sets)\nCor Dekker / Ian White vs Kevin Doets
-  / Connor Scutt\n\nStart time is an estimate.
+SUMMARY:Round 3\nCor Dekker vs Doets / Scutt
+DESCRIPTION:Round 3 (best of 7 sets)\nCor Dekker vs Kevin Doets / Connor Sc
+ utt\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:2
 DTSTART:20261227T154500Z
 DTEND:20261227T171500Z
-SUMMARY:Round 3\n🇩🇪? Greaves / CLEMENS vs Drayton / de Graaf
+SUMMARY:Round 3\n🇩🇪? Greaves / CLEMENS vs Jack Drayton
 DESCRIPTION:Round 3 (best of 7 sets)\nBeau Greaves / Gabriel Clemens vs Jac
- k Drayton / Jeffrey de Graaf\n\nStart time is an estimate.
+ k Drayton\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1381,14 +1377,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:2
 DTSTART:20261228T124500Z
 DTEND:20261228T141500Z
-SUMMARY:Round 3\nHunt / Self vs Gilding / Muramatsu
+SUMMARY:Round 3\nHunt / Self vs Andrew Gilding
 DESCRIPTION:Round 3 (best of 7 sets)\nJoe Hunt / Archie Self vs Andrew Gild
- ing / Haruki Muramatsu\n\nStart time is an estimate.
+ ing\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1522,30 +1518,30 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-1@darts-wm-calendar
-DTSTAMP:20261216T153422Z
-LAST-MODIFIED:20261216T153422Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261229T204500Z
 DTEND:20261229T221500Z
 SUMMARY:Round 4 (last 16)\nPairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler / Adam Sevada 
- / Joe Cullen / Scott Williams vs Cor Dekker / Ian White / Kevin Doets / Co
- nnor Scutt\n\nStart time is an estimate.
+ / Scott Williams vs Cor Dekker / Kevin Doets / Connor Scutt\n\nStart time 
+ is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Gabriel Clem
- ens / Jack Drayton / Jeffrey de Graaf vs Nathan Aspinall / Callan Rydz / R
- ob Cross / Ricardo Pietreczko\n\nStart time is an estimate.
+ ens / Jack Drayton vs Nathan Aspinall / Callan Rydz / Rob Cross / Ricardo 
+ Pietreczko\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
@@ -1567,15 +1563,15 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:2
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:3
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nJoe Hunt / Archie Self / An
- drew Gilding / Haruki Muramatsu vs Martin Schindler / Karel Sedlacek / Krz
- ysztof Ratajski / Christian Perez\n\nStart time is an estimate.
+ drew Gilding vs Martin Schindler / Karel Sedlacek / Krzysztof Ratajski / C
+ hristian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany

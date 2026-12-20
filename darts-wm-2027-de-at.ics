@@ -211,6 +211,20 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
+UID:wdc27-2026-12-23-A-0@darts-wm-calendar
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:0
+DTSTART:20261223T124500Z
+DTEND:20261223T134500Z
+SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Ryuta Arihara
+DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Ryuta Arihara\n\nSta
+ rt time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 2,Germany
+END:VEVENT
+BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-0@darts-wm-calendar
 DTSTAMP:20261218T180026Z
 LAST-MODIFIED:20261218T180026Z
@@ -225,29 +239,15 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:wdc27-2026-12-23-E-3@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:0
-DTSTART:20261223T221500Z
-DTEND:20261223T225900Z
-SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Ryuta Arihara
-DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Ryuta Arihara\n\nSta
- rt time is an estimate.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Round 2,Germany
-END:VEVENT
-BEGIN:VEVENT
 UID:wdc27-2026-12-27-A-2@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:2
 DTSTART:20261227T154500Z
 DTEND:20261227T171500Z
-SUMMARY:Round 3\n🇩🇪? Greaves / CLEMENS vs Drayton / de Graaf
+SUMMARY:Round 3\n🇩🇪? Greaves / CLEMENS vs Jack Drayton
 DESCRIPTION:Round 3 (best of 7 sets)\nBeau Greaves / Gabriel Clemens vs Jac
- k Drayton / Jeffrey de Graaf\n\nStart time is an estimate.
+ k Drayton\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -339,30 +339,30 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:0
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:1
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Gabriel Clem
- ens / Jack Drayton / Jeffrey de Graaf vs Nathan Aspinall / Callan Rydz / R
- ob Cross / Ricardo Pietreczko\n\nStart time is an estimate.
+ ens / Jack Drayton vs Nathan Aspinall / Callan Rydz / Rob Cross / Ricardo 
+ Pietreczko\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:0
+DTSTAMP:20261220T173844Z
+LAST-MODIFIED:20261220T173844Z
+SEQUENCE:1
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nJoe Hunt / Archie Self / An
- drew Gilding / Haruki Muramatsu vs Martin Schindler / Karel Sedlacek / Krz
- ysztof Ratajski / Christian Perez\n\nStart time is an estimate.
+ drew Gilding vs Martin Schindler / Karel Sedlacek / Krzysztof Ratajski / C
+ hristian Perez\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
