@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:56+00:00",
+ "updated": "2026-12-21T21:33+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1016,13 +1016,13 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "William O'Connor"
-   ],
-   "right": [
     "Ritchie Edhouse"
    ],
-   "score": null,
-   "time": "13:45"
+   "right": [
+    "William O'Connor"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1035,8 +1035,8 @@
    "right": [
     "Christian Perez"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1049,8 +1049,8 @@
    "right": [
     "Charlie Manby"
    ],
-   "score": null,
-   "time": "15:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1063,8 +1063,8 @@
    "right": [
     "Ricardo Pietreczko"
    ],
-   "score": null,
-   "time": "16:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1077,8 +1077,8 @@
    "right": [
     "Karel Sedlacek"
    ],
-   "score": null,
-   "time": "20:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1086,13 +1086,13 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Joe Hunt"
-   ],
-   "right": [
     "Archie Self"
    ],
-   "score": null,
-   "time": "21:15"
+   "right": [
+    "Joe Hunt"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1398,8 +1398,7 @@
     "Callan Rydz"
    ],
    "right": [
-    "Rob Cross",
-    "Ricardo Pietreczko"
+    "Rob Cross"
    ],
    "score": null,
    "time": "20:15"
@@ -1414,7 +1413,6 @@
     "Bradley Brooks"
    ],
    "right": [
-    "William O'Connor",
     "Ritchie Edhouse"
    ],
    "score": null,
@@ -1426,8 +1424,7 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Adam Gawlas",
-    "Charlie Manby"
+    "Adam Gawlas"
    ],
    "right": [
     "Jermaine Wattimena"
@@ -1441,7 +1438,6 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Joe Hunt",
     "Archie Self"
    ],
    "right": [
@@ -1456,12 +1452,10 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Martin Schindler",
-    "Karel Sedlacek"
+    "Martin Schindler"
    ],
    "right": [
-    "Krzysztof Ratajski",
-    "Christian Perez"
+    "Krzysztof Ratajski"
    ],
    "score": null,
    "time": "15:15"
@@ -1622,8 +1616,7 @@
    "right": [
     "Nathan Aspinall",
     "Callan Rydz",
-    "Rob Cross",
-    "Ricardo Pietreczko"
+    "Rob Cross"
    ],
    "score": null,
    "time": "23:15"
@@ -1636,12 +1629,10 @@
    "left": [
     "Luke Humphries",
     "Bradley Brooks",
-    "William O'Connor",
     "Ritchie Edhouse"
    ],
    "right": [
     "Adam Gawlas",
-    "Charlie Manby",
     "Jermaine Wattimena"
    ],
    "score": null,
@@ -1653,15 +1644,12 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Joe Hunt",
     "Archie Self",
     "Andrew Gilding"
    ],
    "right": [
     "Martin Schindler",
-    "Karel Sedlacek",
-    "Krzysztof Ratajski",
-    "Christian Perez"
+    "Krzysztof Ratajski"
    ],
    "score": null,
    "time": "15:15"
@@ -1762,8 +1750,7 @@
     "Jack Drayton",
     "Nathan Aspinall",
     "Callan Rydz",
-    "Rob Cross",
-    "Ricardo Pietreczko"
+    "Rob Cross"
    ],
    "score": null,
    "time": "13:45"
@@ -1776,20 +1763,15 @@
    "left": [
     "Luke Humphries",
     "Bradley Brooks",
-    "William O'Connor",
     "Ritchie Edhouse",
     "Adam Gawlas",
-    "Charlie Manby",
     "Jermaine Wattimena"
    ],
    "right": [
-    "Joe Hunt",
     "Archie Self",
     "Andrew Gilding",
     "Martin Schindler",
-    "Karel Sedlacek",
-    "Krzysztof Ratajski",
-    "Christian Perez"
+    "Krzysztof Ratajski"
    ],
    "score": null,
    "time": "15:45"
@@ -1864,24 +1846,18 @@
     "Jack Drayton",
     "Nathan Aspinall",
     "Callan Rydz",
-    "Rob Cross",
-    "Ricardo Pietreczko"
+    "Rob Cross"
    ],
    "right": [
     "Luke Humphries",
     "Bradley Brooks",
-    "William O'Connor",
     "Ritchie Edhouse",
     "Adam Gawlas",
-    "Charlie Manby",
     "Jermaine Wattimena",
-    "Joe Hunt",
     "Archie Self",
     "Andrew Gilding",
     "Martin Schindler",
-    "Karel Sedlacek",
-    "Krzysztof Ratajski",
-    "Christian Perez"
+    "Krzysztof Ratajski"
    ],
    "score": null,
    "time": "20:45"
@@ -1945,21 +1921,15 @@
     "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross",
-    "Ricardo Pietreczko",
     "Luke Humphries",
     "Bradley Brooks",
-    "William O'Connor",
     "Ritchie Edhouse",
     "Adam Gawlas",
-    "Charlie Manby",
     "Jermaine Wattimena",
-    "Joe Hunt",
     "Archie Self",
     "Andrew Gilding",
     "Martin Schindler",
-    "Karel Sedlacek",
-    "Krzysztof Ratajski",
-    "Christian Perez"
+    "Krzysztof Ratajski"
    ],
    "right": [
     "Gian van Veen",

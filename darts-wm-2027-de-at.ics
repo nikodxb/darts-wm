@@ -155,28 +155,26 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-A-3@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:0
+DTSTAMP:20261221T213346Z
+LAST-MODIFIED:20261221T213346Z
+SEQUENCE:1
 DTSTART:20261221T154500Z
 DTEND:20261221T164500Z
-SUMMARY:Round 2\n🇩🇪 Rob Cross vs RICARDO PIETRECZKO
-DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross vs Ricardo Pietreczko\n\nSt
- art time is an estimate.
+SUMMARY:Round 2\n🇩🇪 Rob Cross 3:0 RICARDO PIETRECZKO
+DESCRIPTION:Round 2 (best of 5 sets)\nRob Cross 3:0 Ricardo Pietreczko
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-0@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:0
+DTSTAMP:20261221T213346Z
+LAST-MODIFIED:20261221T213346Z
+SEQUENCE:1
 DTSTART:20261221T191500Z
 DTEND:20261221T201500Z
-SUMMARY:Round 2\n🇩🇪 MARTIN SCHINDLER vs Karel Sedlacek
-DESCRIPTION:Round 2 (best of 5 sets)\nMartin Schindler vs Karel Sedlacek\n\
- nStart time is an estimate.
+SUMMARY:Round 2\n🇩🇪 MARTIN SCHINDLER 3:0 Karel Sedlacek
+DESCRIPTION:Round 2 (best of 5 sets)\nMartin Schindler 3:0 Karel Sedlacek
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -238,29 +236,15 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:wdc27-2026-12-27-E-0@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:2
-DTSTART:20261227T191500Z
-DTEND:20261227T204500Z
-SUMMARY:Round 3\n🇩🇪? Aspinall / Rydz vs Cross / PIETRECZKO
-DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Callan Rydz vs Rob 
- Cross / Ricardo Pietreczko\n\nStart time is an estimate.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Round 3,Germany
-END:VEVENT
-BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:5
+DTSTAMP:20261221T213346Z
+LAST-MODIFIED:20261221T213346Z
+SEQUENCE:6
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
-SUMMARY:Round 3\n🇩🇪? SCHINDLER / Sedlacek vs Ratajski / Perez
-DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler / Karel Sedlacek vs 
- Krzysztof Ratajski / Christian Perez\n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪 MARTIN SCHINDLER vs Krzysztof Ratajski
+DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler vs Krzysztof Ratajsk
+ i\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -323,31 +307,15 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261220T223844Z
-LAST-MODIFIED:20261220T223844Z
-SEQUENCE:2
-DTSTART:20261229T221500Z
-DTEND:20261229T225900Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Jack Drayton
-  vs Nathan Aspinall / Callan Rydz / Rob Cross / Ricardo Pietreczko\n\nStar
- t time is an estimate.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16),Germany
-END:VEVENT
-BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261220T173844Z
-LAST-MODIFIED:20261220T173844Z
-SEQUENCE:1
+DTSTAMP:20261221T213346Z
+LAST-MODIFIED:20261221T213346Z
+SEQUENCE:2
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nJoe Hunt / Archie Self / An
- drew Gilding vs Martin Schindler / Karel Sedlacek / Krzysztof Ratajski / C
- hristian Perez\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪? Self / Gilding vs SCHINDLER / Ratajski
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nArchie Self / Andrew Gildin
+ g vs Martin Schindler / Krzysztof Ratajski\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
