@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:33+00:00",
+ "updated": "2026-12-21T23:20+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1105,8 +1105,8 @@
    "right": [
     "Bradley Brooks"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-21",
@@ -1114,13 +1114,13 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Nathan Aspinall"
-   ],
-   "right": [
     "Callan Rydz"
    ],
-   "score": null,
-   "time": "23:15"
+   "right": [
+    "Nathan Aspinall"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-22",
@@ -1394,7 +1394,6 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Nathan Aspinall",
     "Callan Rydz"
    ],
    "right": [
@@ -1409,8 +1408,7 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Luke Humphries",
-    "Bradley Brooks"
+    "Luke Humphries"
    ],
    "right": [
     "Ritchie Edhouse"
@@ -1614,7 +1612,6 @@
     "Jack Drayton"
    ],
    "right": [
-    "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross"
    ],
@@ -1628,7 +1625,6 @@
    "round": "R4",
    "left": [
     "Luke Humphries",
-    "Bradley Brooks",
     "Ritchie Edhouse"
    ],
    "right": [
@@ -1748,7 +1744,6 @@
    "right": [
     "Beau Greaves",
     "Jack Drayton",
-    "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross"
    ],
@@ -1762,7 +1757,6 @@
    "round": "QF",
    "left": [
     "Luke Humphries",
-    "Bradley Brooks",
     "Ritchie Edhouse",
     "Adam Gawlas",
     "Jermaine Wattimena"
@@ -1844,13 +1838,11 @@
     "Kevin Doets",
     "Beau Greaves",
     "Jack Drayton",
-    "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross"
    ],
    "right": [
     "Luke Humphries",
-    "Bradley Brooks",
     "Ritchie Edhouse",
     "Adam Gawlas",
     "Jermaine Wattimena",
@@ -1918,11 +1910,9 @@
     "Kevin Doets",
     "Beau Greaves",
     "Jack Drayton",
-    "Nathan Aspinall",
     "Callan Rydz",
     "Rob Cross",
     "Luke Humphries",
-    "Bradley Brooks",
     "Ritchie Edhouse",
     "Adam Gawlas",
     "Jermaine Wattimena",

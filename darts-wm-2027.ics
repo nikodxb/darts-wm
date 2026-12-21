@@ -1032,28 +1032,26 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-2@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:4
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:5
 DTSTART:20261221T211500Z
 DTEND:20261221T221500Z
-SUMMARY:Round 2\nLuke Humphries vs Bradley Brooks
-DESCRIPTION:Round 2 (best of 5 sets)\nLuke Humphries vs Bradley Brooks\n\nS
- tart time is an estimate.
+SUMMARY:Round 2\nLuke Humphries 3:0 Bradley Brooks
+DESCRIPTION:Round 2 (best of 5 sets)\nLuke Humphries 3:0 Bradley Brooks
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-21-E-3@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:4
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:5
 DTSTART:20261221T221500Z
 DTEND:20261221T225900Z
-SUMMARY:Round 2\nNathan Aspinall vs Callan Rydz
-DESCRIPTION:Round 2 (best of 5 sets)\nNathan Aspinall vs Callan Rydz\n\nSta
- rt time is an estimate.
+SUMMARY:Round 2\nCallan Rydz 3:1 Nathan Aspinall
+DESCRIPTION:Round 2 (best of 5 sets)\nCallan Rydz 3:1 Nathan Aspinall
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1326,28 +1324,28 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-0@darts-wm-calendar
-DTSTAMP:20261221T213346Z
-LAST-MODIFIED:20261221T213346Z
-SEQUENCE:3
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:4
 DTSTART:20261227T191500Z
 DTEND:20261227T204500Z
-SUMMARY:Round 3\nAspinall / Rydz vs Rob Cross
-DESCRIPTION:Round 3 (best of 7 sets)\nNathan Aspinall / Callan Rydz vs Rob 
- Cross\n\nStart time is an estimate.
+SUMMARY:Round 3\nCallan Rydz vs Rob Cross
+DESCRIPTION:Round 3 (best of 7 sets)\nCallan Rydz vs Rob Cross\n\nStart tim
+ e is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261221T213346Z
-LAST-MODIFIED:20261221T213346Z
-SEQUENCE:6
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:7
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
-SUMMARY:Round 3\nHumphries / Brooks vs Ritchie Edhouse
-DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries / Bradley Brooks vs Ri
- tchie Edhouse\n\nStart time is an estimate.
+SUMMARY:Round 3\nLuke Humphries vs Ritchie Edhouse
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries vs Ritchie Edhouse\n\n
+ Start time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1523,30 +1521,28 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261221T213346Z
-LAST-MODIFIED:20261221T213346Z
-SEQUENCE:5
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:6
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
+SUMMARY:Round 4 (last 16)\nGreaves / Drayton vs Rydz / Cross
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Jack Drayton
-  vs Nathan Aspinall / Callan Rydz / Rob Cross\n\nStart time is an estimate
- .
+  vs Callan Rydz / Rob Cross\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
-DTSTAMP:20261221T213346Z
-LAST-MODIFIED:20261221T213346Z
-SEQUENCE:4
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:5
 DTSTART:20261230T124500Z
 DTEND:20261230T141500Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Humphries / Bradley Br
- ooks / Ritchie Edhouse vs Adam Gawlas / Jermaine Wattimena\n\nStart time i
- s an estimate.
+SUMMARY:Round 4 (last 16)\nHumphries / Edhouse vs Gawlas / Wattimena
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Humphries / Ritchie Ed
+ house vs Adam Gawlas / Jermaine Wattimena\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1627,31 +1623,33 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:2
 DTSTART:20270101T124500Z
 DTEND:20270101T144500Z
 SUMMARY:Quarter-final\nPairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
- t time is an estimate.
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Scott Williams /
+  Cor Dekker / Kevin Doets vs Beau Greaves / Jack Drayton / Callan Rydz / R
+ ob Cross\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-1@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:2
 DTSTART:20270101T144500Z
 DTEND:20270101T164500Z
-SUMMARY:Quarter-final\nPairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
- t time is an estimate.
+SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Ritchie Edhous
+ e / Adam Gawlas / Jermaine Wattimena vs Archie Self / Andrew Gilding / Mar
+ tin Schindler / Krzysztof Ratajski\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Quarter-final
+CATEGORIES:Quarter-final,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-0@darts-wm-calendar

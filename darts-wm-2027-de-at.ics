@@ -380,4 +380,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-2027-01-01-A-1@darts-wm-calendar
+DTSTAMP:20261221T232038Z
+LAST-MODIFIED:20261221T232038Z
+SEQUENCE:0
+DTSTART:20270101T144500Z
+DTEND:20270101T164500Z
+SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Ritchie Edhous
+ e / Adam Gawlas / Jermaine Wattimena vs Archie Self / Andrew Gilding / Mar
+ tin Schindler / Krzysztof Ratajski\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Quarter-final,Germany
+END:VEVENT
 END:VCALENDAR
