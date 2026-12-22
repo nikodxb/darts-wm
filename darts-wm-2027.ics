@@ -1058,56 +1058,52 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-0@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:3
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:4
 DTSTART:20261222T124500Z
 DTEND:20261222T134500Z
-SUMMARY:Round 2\n🇦🇹 Daryl Gurney vs MENSUR SULJOVIC
-DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney vs Mensur Suljovic\n\nSt
- art time is an estimate.
+SUMMARY:Round 2\n🇦🇹 Daryl Gurney 3:2 MENSUR SULJOVIC
+DESCRIPTION:Round 2 (best of 5 sets)\nDaryl Gurney 3:2 Mensur Suljovic
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Austria
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-1@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:4
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:5
 DTSTART:20261222T134500Z
 DTEND:20261222T144500Z
-SUMMARY:Round 2\nNiels Zonneveld vs Paolo Nebrida
-DESCRIPTION:Round 2 (best of 5 sets)\nNiels Zonneveld vs Paolo Nebrida\n\nS
- tart time is an estimate.
+SUMMARY:Round 2\nNiels Zonneveld 3:2 Paolo Nebrida
+DESCRIPTION:Round 2 (best of 5 sets)\nNiels Zonneveld 3:2 Paolo Nebrida
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-2@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:3
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:4
 DTSTART:20261222T144500Z
 DTEND:20261222T154500Z
-SUMMARY:Round 2\nDanny Noppert vs Justin Hood
-DESCRIPTION:Round 2 (best of 5 sets)\nDanny Noppert vs Justin Hood\n\nStart
-  time is an estimate.
+SUMMARY:Round 2\nJustin Hood 3:1 Danny Noppert
+DESCRIPTION:Round 2 (best of 5 sets)\nJustin Hood 3:1 Danny Noppert
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-A-3@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:4
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:5
 DTSTART:20261222T154500Z
 DTEND:20261222T164500Z
-SUMMARY:Round 2\n🇩🇪 Stephen Bunting vs LUKAS WENIG
-DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting vs Lukas Wenig\n\nSta
- rt time is an estimate.
+SUMMARY:Round 2\n🇩🇪 Stephen Bunting 3:0 LUKAS WENIG
+DESCRIPTION:Round 2 (best of 5 sets)\nStephen Bunting 3:0 Lukas Wenig
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -1394,60 +1390,59 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-2@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:3
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:4
 DTSTART:20261228T154500Z
 DTEND:20261228T171500Z
-SUMMARY:Round 3\n🇦🇹? van Veen / Coates vs Gurney / SULJOVIC
+SUMMARY:Round 3\nvan Veen / Coates vs Daryl Gurney
 DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen / Henry Coates vs Daryl
-  Gurney / Mensur Suljovic\n\nStart time is an estimate.
+  Gurney\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 3,Austria
+CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-0@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:2
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:3
 DTSTART:20261228T191500Z
 DTEND:20261228T204500Z
-SUMMARY:Round 3\nNoppert / Hood vs Anderson / M.Smith
-DESCRIPTION:Round 3 (best of 7 sets)\nDanny Noppert / Justin Hood vs Gary A
- nderson / Michael Smith\n\nStart time is an estimate.
+SUMMARY:Round 3\nJustin Hood vs Anderson / M.Smith
+DESCRIPTION:Round 3 (best of 7 sets)\nJustin Hood vs Gary Anderson / Michae
+ l Smith\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-1@darts-wm-calendar
-DTSTAMP:20261216T153422Z
-LAST-MODIFIED:20261216T153422Z
-SEQUENCE:2
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:3
 DTSTART:20261228T204500Z
 DTEND:20261228T221500Z
-SUMMARY:Round 3\nRo.Smith / Owen vs Zonneveld / Nebrida
+SUMMARY:Round 3\nRo.Smith / Owen vs Niels Zonneveld
 DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith / Rob Owen vs Niels Zonnev
- eld / Paolo Nebrida\n\nStart time is an estimate.
+ eld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261217T181521Z
-LAST-MODIFIED:20261217T181521Z
-SEQUENCE:3
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:4
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
-SUMMARY:Round 3\n🇩🇪? Bunting / WENIG vs van Duijvenbode / van Barneve
- ld
-DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting / Lukas Wenig vs Dirk
-  van Duijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
+SUMMARY:Round 3\nStephen Bunting vs van Duijvenbode / van Barneveld
+DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting vs Dirk van Duijvenbo
+ de / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 3,Germany
+CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
@@ -1563,33 +1558,33 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:2
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:3
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
-SUMMARY:Round 4 (last 16)\n🇦🇹? Pairing TBC
+SUMMARY:Round 4 (last 16)\nPairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Henry Coate
- s / Daryl Gurney / Mensur Suljovic vs Danny Noppert / Justin Hood / Gary A
- nderson / Michael Smith\n\nStart time is an estimate.
+ s / Daryl Gurney vs Justin Hood / Gary Anderson / Michael Smith\n\nStart t
+ ime is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16),Austria
+CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar
-DTSTAMP:20261217T181521Z
-LAST-MODIFIED:20261217T181521Z
-SEQUENCE:2
+DTSTAMP:20261222T195053Z
+LAST-MODIFIED:20261222T195053Z
+SEQUENCE:3
 DTSTART:20261230T191500Z
 DTEND:20261230T204500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+SUMMARY:Round 4 (last 16)\nPairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Rob Owen / Nie
- ls Zonneveld / Paolo Nebrida vs Stephen Bunting / Lukas Wenig / Dirk van D
- uijvenbode / Raymond van Barneveld\n\nStart time is an estimate.
+ ls Zonneveld vs Stephen Bunting / Dirk van Duijvenbode / Raymond van Barne
+ veld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16),Germany
+CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar
