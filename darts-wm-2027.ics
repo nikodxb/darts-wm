@@ -1110,28 +1110,27 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-0@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:3
+DTSTAMP:20261222T214331Z
+LAST-MODIFIED:20261222T214331Z
+SEQUENCE:4
 DTSTART:20261222T191500Z
 DTEND:20261222T201500Z
-SUMMARY:Round 2\nDirk van Duijvenbode vs Raymond van Barneveld
-DESCRIPTION:Round 2 (best of 5 sets)\nDirk van Duijvenbode vs Raymond van B
- arneveld\n\nStart time is an estimate.
+SUMMARY:Round 2\nRaymond van Barneveld 3:1 Dirk van Duijvenbode
+DESCRIPTION:Round 2 (best of 5 sets)\nRaymond van Barneveld 3:1 Dirk van Du
+ ijvenbode
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-1@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:3
+DTSTAMP:20261222T214331Z
+LAST-MODIFIED:20261222T214331Z
+SEQUENCE:4
 DTSTART:20261222T201500Z
 DTEND:20261222T211500Z
-SUMMARY:Round 2\nGary Anderson vs Michael Smith
-DESCRIPTION:Round 2 (best of 5 sets)\nGary Anderson vs Michael Smith\n\nSta
- rt time is an estimate.
+SUMMARY:Round 2\nGary Anderson 3:0 Michael Smith
+DESCRIPTION:Round 2 (best of 5 sets)\nGary Anderson 3:0 Michael Smith
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1404,14 +1403,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-0@darts-wm-calendar
-DTSTAMP:20261222T195053Z
-LAST-MODIFIED:20261222T195053Z
-SEQUENCE:3
+DTSTAMP:20261222T214331Z
+LAST-MODIFIED:20261222T214331Z
+SEQUENCE:4
 DTSTART:20261228T191500Z
 DTEND:20261228T204500Z
-SUMMARY:Round 3\nJustin Hood vs Anderson / M.Smith
-DESCRIPTION:Round 3 (best of 7 sets)\nJustin Hood vs Gary Anderson / Michae
- l Smith\n\nStart time is an estimate.
+SUMMARY:Round 3\nJustin Hood vs Gary Anderson
+DESCRIPTION:Round 3 (best of 7 sets)\nJustin Hood vs Gary Anderson\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1432,14 +1431,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261222T195053Z
-LAST-MODIFIED:20261222T195053Z
-SEQUENCE:4
+DTSTAMP:20261222T214331Z
+LAST-MODIFIED:20261222T214331Z
+SEQUENCE:5
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
-SUMMARY:Round 3\nStephen Bunting vs van Duijvenbode / van Barneveld
-DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting vs Dirk van Duijvenbo
- de / Raymond van Barneveld\n\nStart time is an estimate.
+SUMMARY:Round 3\nStephen Bunting vs Raymond van Barneveld
+DESCRIPTION:Round 3 (best of 7 sets)\nStephen Bunting vs Raymond van Barnev
+ eld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1558,30 +1557,30 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261222T195053Z
-LAST-MODIFIED:20261222T195053Z
-SEQUENCE:3
+DTSTAMP:20261222T214331Z
+LAST-MODIFIED:20261222T214331Z
+SEQUENCE:4
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
 SUMMARY:Round 4 (last 16)\nPairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Henry Coate
- s / Daryl Gurney vs Justin Hood / Gary Anderson / Michael Smith\n\nStart t
- ime is an estimate.
+ s / Daryl Gurney vs Justin Hood / Gary Anderson\n\nStart time is an estima
+ te.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar
-DTSTAMP:20261222T195053Z
-LAST-MODIFIED:20261222T195053Z
-SEQUENCE:3
+DTSTAMP:20261222T214331Z
+LAST-MODIFIED:20261222T214331Z
+SEQUENCE:4
 DTSTART:20261230T191500Z
 DTEND:20261230T204500Z
 SUMMARY:Round 4 (last 16)\nPairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Rob Owen / Nie
- ls Zonneveld vs Stephen Bunting / Dirk van Duijvenbode / Raymond van Barne
- veld\n\nStart time is an estimate.
+ ls Zonneveld vs Stephen Bunting / Raymond van Barneveld\n\nStart time is a
+ n estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)

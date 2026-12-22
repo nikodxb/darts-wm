@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:50+00:00",
+ "updated": "2026-12-22T21:43+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1184,13 +1184,13 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Dirk van Duijvenbode"
-   ],
-   "right": [
     "Raymond van Barneveld"
    ],
-   "score": null,
-   "time": "20:15"
+   "right": [
+    "Dirk van Duijvenbode"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-22",
@@ -1203,8 +1203,8 @@
    "right": [
     "Michael Smith"
    ],
-   "score": null,
-   "time": "21:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-22",
@@ -1482,8 +1482,7 @@
     "Justin Hood"
    ],
    "right": [
-    "Gary Anderson",
-    "Michael Smith"
+    "Gary Anderson"
    ],
    "score": null,
    "time": "20:15"
@@ -1512,7 +1511,6 @@
     "Stephen Bunting"
    ],
    "right": [
-    "Dirk van Duijvenbode",
     "Raymond van Barneveld"
    ],
    "score": null,
@@ -1658,8 +1656,7 @@
    ],
    "right": [
     "Justin Hood",
-    "Gary Anderson",
-    "Michael Smith"
+    "Gary Anderson"
    ],
    "score": null,
    "time": "16:45"
@@ -1676,7 +1673,6 @@
    ],
    "right": [
     "Stephen Bunting",
-    "Dirk van Duijvenbode",
     "Raymond van Barneveld"
    ],
    "score": null,
@@ -1772,15 +1768,13 @@
     "Henry Coates",
     "Daryl Gurney",
     "Justin Hood",
-    "Gary Anderson",
-    "Michael Smith"
+    "Gary Anderson"
    ],
    "right": [
     "Ross Smith",
     "Rob Owen",
     "Niels Zonneveld",
     "Stephen Bunting",
-    "Dirk van Duijvenbode",
     "Raymond van Barneveld"
    ],
    "score": null,
@@ -1853,12 +1847,10 @@
     "Daryl Gurney",
     "Justin Hood",
     "Gary Anderson",
-    "Michael Smith",
     "Ross Smith",
     "Rob Owen",
     "Niels Zonneveld",
     "Stephen Bunting",
-    "Dirk van Duijvenbode",
     "Raymond van Barneveld"
    ],
    "right": [
@@ -1911,12 +1903,10 @@
     "Daryl Gurney",
     "Justin Hood",
     "Gary Anderson",
-    "Michael Smith",
     "Ross Smith",
     "Rob Owen",
     "Niels Zonneveld",
     "Stephen Bunting",
-    "Dirk van Duijvenbode",
     "Raymond van Barneveld",
     "Raymond Smith",
     "Alan Soutar",
