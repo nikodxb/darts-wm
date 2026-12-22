@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:43+00:00",
+ "updated": "2026-12-22T23:54+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1217,8 +1217,8 @@
    "right": [
     "Henry Coates"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-22",
@@ -1231,8 +1231,8 @@
    "right": [
     "Rob Owen"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1464,8 +1464,7 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Gian van Veen",
-    "Henry Coates"
+    "Gian van Veen"
    ],
    "right": [
     "Daryl Gurney"
@@ -1493,8 +1492,7 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Ross Smith",
-    "Rob Owen"
+    "Ross Smith"
    ],
    "right": [
     "Niels Zonneveld"
@@ -1651,7 +1649,6 @@
    "round": "R4",
    "left": [
     "Gian van Veen",
-    "Henry Coates",
     "Daryl Gurney"
    ],
    "right": [
@@ -1668,7 +1665,6 @@
    "round": "R4",
    "left": [
     "Ross Smith",
-    "Rob Owen",
     "Niels Zonneveld"
    ],
    "right": [
@@ -1765,14 +1761,12 @@
    "round": "QF",
    "left": [
     "Gian van Veen",
-    "Henry Coates",
     "Daryl Gurney",
     "Justin Hood",
     "Gary Anderson"
    ],
    "right": [
     "Ross Smith",
-    "Rob Owen",
     "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld"
@@ -1843,12 +1837,10 @@
    "round": "SF",
    "left": [
     "Gian van Veen",
-    "Henry Coates",
     "Daryl Gurney",
     "Justin Hood",
     "Gary Anderson",
     "Ross Smith",
-    "Rob Owen",
     "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld"
@@ -1899,12 +1891,10 @@
    ],
    "right": [
     "Gian van Veen",
-    "Henry Coates",
     "Daryl Gurney",
     "Justin Hood",
     "Gary Anderson",
     "Ross Smith",
-    "Rob Owen",
     "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld",

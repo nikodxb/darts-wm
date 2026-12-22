@@ -1137,28 +1137,26 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-2@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:3
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:4
 DTSTART:20261222T211500Z
 DTEND:20261222T221500Z
-SUMMARY:Round 2\nGian van Veen vs Henry Coates
-DESCRIPTION:Round 2 (best of 5 sets)\nGian van Veen vs Henry Coates\n\nStar
- t time is an estimate.
+SUMMARY:Round 2\nGian van Veen 3:0 Henry Coates
+DESCRIPTION:Round 2 (best of 5 sets)\nGian van Veen 3:0 Henry Coates
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-22-E-3@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:5
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:6
 DTSTART:20261222T221500Z
 DTEND:20261222T225900Z
-SUMMARY:Round 2\nRoss Smith vs Rob Owen
-DESCRIPTION:Round 2 (best of 5 sets)\nRoss Smith vs Rob Owen\n\nStart time 
- is an estimate.
+SUMMARY:Round 2\nRoss Smith 3:1 Rob Owen
+DESCRIPTION:Round 2 (best of 5 sets)\nRoss Smith 3:1 Rob Owen
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1389,14 +1387,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-2@darts-wm-calendar
-DTSTAMP:20261222T195053Z
-LAST-MODIFIED:20261222T195053Z
-SEQUENCE:4
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:5
 DTSTART:20261228T154500Z
 DTEND:20261228T171500Z
-SUMMARY:Round 3\nvan Veen / Coates vs Daryl Gurney
-DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen / Henry Coates vs Daryl
-  Gurney\n\nStart time is an estimate.
+SUMMARY:Round 3\nGian van Veen vs Daryl Gurney
+DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen vs Daryl Gurney\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1417,14 +1415,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-1@darts-wm-calendar
-DTSTAMP:20261222T195053Z
-LAST-MODIFIED:20261222T195053Z
-SEQUENCE:3
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:4
 DTSTART:20261228T204500Z
 DTEND:20261228T221500Z
-SUMMARY:Round 3\nRo.Smith / Owen vs Niels Zonneveld
-DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith / Rob Owen vs Niels Zonnev
- eld\n\nStart time is an estimate.
+SUMMARY:Round 3\nRoss Smith vs Niels Zonneveld
+DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith vs Niels Zonneveld\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1557,30 +1555,28 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261222T214331Z
-LAST-MODIFIED:20261222T214331Z
-SEQUENCE:4
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:5
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Henry Coate
- s / Daryl Gurney vs Justin Hood / Gary Anderson\n\nStart time is an estima
- te.
+SUMMARY:Round 4 (last 16)\nvan Veen / Gurney vs Hood / Anderson
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Daryl Gurne
+ y vs Justin Hood / Gary Anderson\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar
-DTSTAMP:20261222T214331Z
-LAST-MODIFIED:20261222T214331Z
-SEQUENCE:4
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:5
 DTSTART:20261230T191500Z
 DTEND:20261230T204500Z
-SUMMARY:Round 4 (last 16)\nPairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Rob Owen / Nie
- ls Zonneveld vs Stephen Bunting / Raymond van Barneveld\n\nStart time is a
- n estimate.
+SUMMARY:Round 4 (last 16)\nRo.Smith / Zonneveld vs Bunting / van Barneveld
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Niels Zonnevel
+ d vs Stephen Bunting / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1647,14 +1643,15 @@ CATEGORIES:Quarter-final,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261222T235458Z
+LAST-MODIFIED:20261222T235458Z
+SEQUENCE:2
 DTSTART:20270101T191500Z
 DTEND:20270101T211500Z
 SUMMARY:Quarter-final\nPairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nPairing not decided yet\n\nStar
- t time is an estimate.
+DESCRIPTION:Quarter-final (best of 9 sets)\nGian van Veen / Daryl Gurney / 
+ Justin Hood / Gary Anderson vs Ross Smith / Niels Zonneveld / Stephen Bunt
+ ing / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
