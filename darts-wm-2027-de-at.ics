@@ -207,14 +207,13 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-0@darts-wm-calendar
-DTSTAMP:20261220T173844Z
-LAST-MODIFIED:20261220T173844Z
-SEQUENCE:0
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:1
 DTSTART:20261223T124500Z
 DTEND:20261223T134500Z
-SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Ryuta Arihara
-DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Ryuta Arihara\n\nSta
- rt time is an estimate.
+SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER 3:1 Ryuta Arihara
+DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer 3:1 Ryuta Arihara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -249,14 +248,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:4
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:5
 DTSTART:20261229T124500Z
 DTEND:20261229T141500Z
-SUMMARY:Round 3\n🇩🇪? Ra.Smith / Soutar vs SPRINGER / Arihara
-DESCRIPTION:Round 3 (best of 7 sets)\nRaymond Smith / Alan Soutar vs Niko S
- pringer / Ryuta Arihara\n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪 Alan Soutar vs NIKO SPRINGER
+DESCRIPTION:Round 3 (best of 7 sets)\nAlan Soutar vs Niko Springer\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -291,30 +290,30 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:0
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:1
 DTSTART:20261230T204500Z
 DTEND:20261230T221500Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRaymond Smith / Alan Soutar
-  / Niko Springer / Ryuta Arihara vs Ryan Searle / Cam Crabtree / Luke Wood
- house / Man Lok Leung\n\nStart time is an estimate.
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar / Niko Springer
+  vs Ryan Searle / Cam Crabtree / Man Lok Leung\n\nStart time is an estimat
+ e.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:0
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:1
 DTSTART:20261230T221500Z
 DTEND:20261230T225900Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Keane 
- Barry / Ryan Joyce / Nitin Kumar vs Wessel Nijman / Max Hopp / Damon Heta 
- / Dave Chisnall\n\nStart time is an estimate.
+ Barry / Ryan Joyce vs Wessel Nijman / Max Hopp / Damon Heta / Dave Chisnal
+ l\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany

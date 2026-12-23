@@ -1163,56 +1163,52 @@ CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-0@darts-wm-calendar
-DTSTAMP:20261220T173844Z
-LAST-MODIFIED:20261220T173844Z
-SEQUENCE:5
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:6
 DTSTART:20261223T124500Z
 DTEND:20261223T134500Z
-SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER vs Ryuta Arihara
-DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer vs Ryuta Arihara\n\nSta
- rt time is an estimate.
+SUMMARY:Round 2\n🇩🇪 NIKO SPRINGER 3:1 Ryuta Arihara
+DESCRIPTION:Round 2 (best of 5 sets)\nNiko Springer 3:1 Ryuta Arihara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-1@darts-wm-calendar
-DTSTAMP:20261220T173844Z
-LAST-MODIFIED:20261220T173844Z
-SEQUENCE:5
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:6
 DTSTART:20261223T134500Z
 DTEND:20261223T144500Z
-SUMMARY:Round 2\nRyan Joyce vs Nitin Kumar
-DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce vs Nitin Kumar\n\nStart ti
- me is an estimate.
+SUMMARY:Round 2\nRyan Joyce 3:0 Nitin Kumar
+DESCRIPTION:Round 2 (best of 5 sets)\nRyan Joyce 3:0 Nitin Kumar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-2@darts-wm-calendar
-DTSTAMP:20261220T173844Z
-LAST-MODIFIED:20261220T173844Z
-SEQUENCE:4
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:5
 DTSTART:20261223T144500Z
 DTEND:20261223T154500Z
-SUMMARY:Round 2\nRaymond Smith vs Alan Soutar
-DESCRIPTION:Round 2 (best of 5 sets)\nRaymond Smith vs Alan Soutar\n\nStart
-  time is an estimate.
+SUMMARY:Round 2\nAlan Soutar 3:2 Raymond Smith
+DESCRIPTION:Round 2 (best of 5 sets)\nAlan Soutar 3:2 Raymond Smith
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-A-3@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:3
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:4
 DTSTART:20261223T154500Z
 DTEND:20261223T164500Z
-SUMMARY:Round 2\nLuke Woodhouse vs Man Lok Leung
-DESCRIPTION:Round 2 (best of 5 sets)\nLuke Woodhouse vs Man Lok Leung\n\nSt
- art time is an estimate.
+SUMMARY:Round 2\nMan Lok Leung 3:2 Luke Woodhouse
+DESCRIPTION:Round 2 (best of 5 sets)\nMan Lok Leung 3:2 Luke Woodhouse
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2
@@ -1443,42 +1439,42 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:4
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:5
 DTSTART:20261229T124500Z
 DTEND:20261229T141500Z
-SUMMARY:Round 3\n🇩🇪? Ra.Smith / Soutar vs SPRINGER / Arihara
-DESCRIPTION:Round 3 (best of 7 sets)\nRaymond Smith / Alan Soutar vs Niko S
- pringer / Ryuta Arihara\n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪 Alan Soutar vs NIKO SPRINGER
+DESCRIPTION:Round 3 (best of 7 sets)\nAlan Soutar vs Niko Springer\n\nStart
+  time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-1@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:4
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:5
 DTSTART:20261229T141500Z
 DTEND:20261229T154500Z
-SUMMARY:Round 3\nSearle / Crabtree vs Woodhouse / Lok Leung
-DESCRIPTION:Round 3 (best of 7 sets)\nRyan Searle / Cam Crabtree vs Luke Wo
- odhouse / Man Lok Leung\n\nStart time is an estimate.
+SUMMARY:Round 3\nSearle / Crabtree vs Man Lok Leung
+DESCRIPTION:Round 3 (best of 7 sets)\nRyan Searle / Cam Crabtree vs Man Lok
+  Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-A-2@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:4
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:5
 DTSTART:20261229T154500Z
 DTEND:20261229T171500Z
-SUMMARY:Round 3\nvan Gerwen / Barry vs Joyce / Kumar
+SUMMARY:Round 3\nvan Gerwen / Barry vs Ryan Joyce
 DESCRIPTION:Round 3 (best of 7 sets)\nMichael van Gerwen / Keane Barry vs R
- yan Joyce / Nitin Kumar\n\nStart time is an estimate.
+ yan Joyce\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1583,30 +1579,30 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar
-DTSTAMP:20261220T011650Z
-LAST-MODIFIED:20261220T011650Z
-SEQUENCE:2
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:3
 DTSTART:20261230T204500Z
 DTEND:20261230T221500Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRaymond Smith / Alan Soutar
-  / Niko Springer / Ryuta Arihara vs Ryan Searle / Cam Crabtree / Luke Wood
- house / Man Lok Leung\n\nStart time is an estimate.
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar / Niko Springer
+  vs Ryan Searle / Cam Crabtree / Man Lok Leung\n\nStart time is an estimat
+ e.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
-DTSTAMP:20261219T222543Z
-LAST-MODIFIED:20261219T222543Z
-SEQUENCE:2
+DTSTAMP:20261223T192952Z
+LAST-MODIFIED:20261223T192952Z
+SEQUENCE:3
 DTSTART:20261230T221500Z
 DTEND:20261230T225900Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Keane 
- Barry / Ryan Joyce / Nitin Kumar vs Wessel Nijman / Max Hopp / Damon Heta 
- / Dave Chisnall\n\nStart time is an estimate.
+ Barry / Ryan Joyce vs Wessel Nijman / Max Hopp / Damon Heta / Dave Chisnal
+ l\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany

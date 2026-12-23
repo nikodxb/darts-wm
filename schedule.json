@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:54+00:00",
+ "updated": "2026-12-23T19:29+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1245,8 +1245,8 @@
    "right": [
     "Ryuta Arihara"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1259,8 +1259,8 @@
    "right": [
     "Nitin Kumar"
    ],
-   "score": null,
-   "time": "14:45"
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1268,13 +1268,13 @@
    "order": 2,
    "round": "R2",
    "left": [
-    "Raymond Smith"
-   ],
-   "right": [
     "Alan Soutar"
    ],
-   "score": null,
-   "time": "15:45"
+   "right": [
+    "Raymond Smith"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1282,13 +1282,13 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Luke Woodhouse"
-   ],
-   "right": [
     "Man Lok Leung"
    ],
-   "score": null,
-   "time": "16:45"
+   "right": [
+    "Luke Woodhouse"
+   ],
+   "score": "3:2",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1520,12 +1520,10 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Raymond Smith",
     "Alan Soutar"
    ],
    "right": [
-    "Niko Springer",
-    "Ryuta Arihara"
+    "Niko Springer"
    ],
    "score": null,
    "time": "13:45"
@@ -1540,7 +1538,6 @@
     "Cam Crabtree"
    ],
    "right": [
-    "Luke Woodhouse",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1556,8 +1553,7 @@
     "Keane Barry"
    ],
    "right": [
-    "Ryan Joyce",
-    "Nitin Kumar"
+    "Ryan Joyce"
    ],
    "score": null,
    "time": "16:45"
@@ -1680,15 +1676,12 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Raymond Smith",
     "Alan Soutar",
-    "Niko Springer",
-    "Ryuta Arihara"
+    "Niko Springer"
    ],
    "right": [
     "Ryan Searle",
     "Cam Crabtree",
-    "Luke Woodhouse",
     "Man Lok Leung"
    ],
    "score": null,
@@ -1702,8 +1695,7 @@
    "left": [
     "Michael van Gerwen",
     "Keane Barry",
-    "Ryan Joyce",
-    "Nitin Kumar"
+    "Ryan Joyce"
    ],
    "right": [
     "Wessel Nijman",
@@ -1780,20 +1772,16 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Ryuta Arihara",
     "Ryan Searle",
     "Cam Crabtree",
-    "Luke Woodhouse",
     "Man Lok Leung"
    ],
    "right": [
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Nitin Kumar",
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
@@ -1846,18 +1834,14 @@
     "Raymond van Barneveld"
    ],
    "right": [
-    "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Ryuta Arihara",
     "Ryan Searle",
     "Cam Crabtree",
-    "Luke Woodhouse",
     "Man Lok Leung",
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Nitin Kumar",
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
@@ -1898,18 +1882,14 @@
     "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld",
-    "Raymond Smith",
     "Alan Soutar",
     "Niko Springer",
-    "Ryuta Arihara",
     "Ryan Searle",
     "Cam Crabtree",
-    "Luke Woodhouse",
     "Man Lok Leung",
     "Michael van Gerwen",
     "Keane Barry",
     "Ryan Joyce",
-    "Nitin Kumar",
     "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
