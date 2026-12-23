@@ -220,14 +220,13 @@ CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-23-E-0@darts-wm-calendar
-DTSTAMP:20261218T180026Z
-LAST-MODIFIED:20261218T180026Z
-SEQUENCE:0
+DTSTAMP:20261223T214138Z
+LAST-MODIFIED:20261223T214138Z
+SEQUENCE:1
 DTSTART:20261223T191500Z
 DTEND:20261223T201500Z
-SUMMARY:Round 2\n🇩🇪 Wessel Nijman vs MAX HOPP
-DESCRIPTION:Round 2 (best of 5 sets)\nWessel Nijman vs Max Hopp\n\nStart ti
- me is an estimate.
+SUMMARY:Round 2\n🇩🇪 MAX HOPP 3:0 Wessel Nijman
+DESCRIPTION:Round 2 (best of 5 sets)\nMax Hopp 3:0 Wessel Nijman
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
@@ -262,14 +261,14 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-0@darts-wm-calendar
-DTSTAMP:20261219T172922Z
-LAST-MODIFIED:20261219T172922Z
-SEQUENCE:2
+DTSTAMP:20261223T214138Z
+LAST-MODIFIED:20261223T214138Z
+SEQUENCE:3
 DTSTART:20261229T191500Z
 DTEND:20261229T204500Z
-SUMMARY:Round 3\n🇩🇪? Nijman / HOPP vs Heta / Chisnall
-DESCRIPTION:Round 3 (best of 7 sets)\nWessel Nijman / Max Hopp vs Damon Het
- a / Dave Chisnall\n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪 MAX HOPP vs Heta / Chisnall
+DESCRIPTION:Round 3 (best of 7 sets)\nMax Hopp vs Damon Heta / Dave Chisnal
+ l\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -290,30 +289,30 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar
-DTSTAMP:20261223T192952Z
-LAST-MODIFIED:20261223T192952Z
-SEQUENCE:1
+DTSTAMP:20261223T214138Z
+LAST-MODIFIED:20261223T214138Z
+SEQUENCE:2
 DTSTART:20261230T204500Z
 DTEND:20261230T221500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+SUMMARY:Round 4 (last 16)\n🇩🇪? Soutar / SPRINGER vs Crabtree / Lok Le
+ ung
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar / Niko Springer
-  vs Ryan Searle / Cam Crabtree / Man Lok Leung\n\nStart time is an estimat
- e.
+  vs Cam Crabtree / Man Lok Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
-DTSTAMP:20261223T192952Z
-LAST-MODIFIED:20261223T192952Z
-SEQUENCE:1
+DTSTAMP:20261223T214138Z
+LAST-MODIFIED:20261223T214138Z
+SEQUENCE:2
 DTSTART:20261230T221500Z
 DTEND:20261230T225900Z
 SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Keane 
- Barry / Ryan Joyce vs Wessel Nijman / Max Hopp / Damon Heta / Dave Chisnal
- l\n\nStart time is an estimate.
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Ryan J
+ oyce vs Max Hopp / Damon Heta / Dave Chisnall\n\nStart time is an estimate
+ .
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany

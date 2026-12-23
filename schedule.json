@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:29+00:00",
+ "updated": "2026-12-23T21:41+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1296,13 +1296,13 @@
    "order": 0,
    "round": "R2",
    "left": [
-    "Wessel Nijman"
-   ],
-   "right": [
     "Max Hopp"
    ],
-   "score": null,
-   "time": "20:15"
+   "right": [
+    "Wessel Nijman"
+   ],
+   "score": "3:0",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1310,13 +1310,13 @@
    "order": 1,
    "round": "R2",
    "left": [
-    "Ryan Searle"
-   ],
-   "right": [
     "Cam Crabtree"
    ],
-   "score": null,
-   "time": "21:15"
+   "right": [
+    "Ryan Searle"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1329,8 +1329,8 @@
    "right": [
     "Keane Barry"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-23",
@@ -1534,7 +1534,6 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Ryan Searle",
     "Cam Crabtree"
    ],
    "right": [
@@ -1549,8 +1548,7 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Michael van Gerwen",
-    "Keane Barry"
+    "Michael van Gerwen"
    ],
    "right": [
     "Ryan Joyce"
@@ -1564,7 +1562,6 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Wessel Nijman",
     "Max Hopp"
    ],
    "right": [
@@ -1680,7 +1677,6 @@
     "Niko Springer"
    ],
    "right": [
-    "Ryan Searle",
     "Cam Crabtree",
     "Man Lok Leung"
    ],
@@ -1694,11 +1690,9 @@
    "round": "R4",
    "left": [
     "Michael van Gerwen",
-    "Keane Barry",
     "Ryan Joyce"
    ],
    "right": [
-    "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
     "Dave Chisnall"
@@ -1774,15 +1768,12 @@
    "left": [
     "Alan Soutar",
     "Niko Springer",
-    "Ryan Searle",
     "Cam Crabtree",
     "Man Lok Leung"
    ],
    "right": [
     "Michael van Gerwen",
-    "Keane Barry",
     "Ryan Joyce",
-    "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
     "Dave Chisnall"
@@ -1836,13 +1827,10 @@
    "right": [
     "Alan Soutar",
     "Niko Springer",
-    "Ryan Searle",
     "Cam Crabtree",
     "Man Lok Leung",
     "Michael van Gerwen",
-    "Keane Barry",
     "Ryan Joyce",
-    "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
     "Dave Chisnall"
@@ -1884,13 +1872,10 @@
     "Raymond van Barneveld",
     "Alan Soutar",
     "Niko Springer",
-    "Ryan Searle",
     "Cam Crabtree",
     "Man Lok Leung",
     "Michael van Gerwen",
-    "Keane Barry",
     "Ryan Joyce",
-    "Wessel Nijman",
     "Max Hopp",
     "Damon Heta",
     "Dave Chisnall"
