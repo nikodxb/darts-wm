@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:41+00:00",
+ "updated": "2026-12-23T23:48+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1338,13 +1338,13 @@
    "order": 3,
    "round": "R2",
    "left": [
-    "Damon Heta"
-   ],
-   "right": [
     "Dave Chisnall"
    ],
-   "score": null,
-   "time": "23:15"
+   "right": [
+    "Damon Heta"
+   ],
+   "score": "3:1",
+   "time": null
   },
   {
    "date": "2026-12-27",
@@ -1352,10 +1352,10 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Luke Littler"
+    "Adam Gawlas"
    ],
    "right": [
-    "Scott Williams"
+    "Jermaine Wattimena"
    ],
    "score": null,
    "time": "13:45"
@@ -1380,10 +1380,10 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Beau Greaves"
+    "Callan Rydz"
    ],
    "right": [
-    "Jack Drayton"
+    "Rob Cross"
    ],
    "score": null,
    "time": "16:45"
@@ -1392,62 +1392,6 @@
    "date": "2026-12-27",
    "sess": "E",
    "order": 0,
-   "round": "R3",
-   "left": [
-    "Callan Rydz"
-   ],
-   "right": [
-    "Rob Cross"
-   ],
-   "score": null,
-   "time": "20:15"
-  },
-  {
-   "date": "2026-12-27",
-   "sess": "E",
-   "order": 1,
-   "round": "R3",
-   "left": [
-    "Luke Humphries"
-   ],
-   "right": [
-    "Ritchie Edhouse"
-   ],
-   "score": null,
-   "time": "21:45"
-  },
-  {
-   "date": "2026-12-27",
-   "sess": "E",
-   "order": 2,
-   "round": "R3",
-   "left": [
-    "Adam Gawlas"
-   ],
-   "right": [
-    "Jermaine Wattimena"
-   ],
-   "score": null,
-   "time": "23:15"
-  },
-  {
-   "date": "2026-12-28",
-   "sess": "A",
-   "order": 0,
-   "round": "R3",
-   "left": [
-    "Archie Self"
-   ],
-   "right": [
-    "Andrew Gilding"
-   ],
-   "score": null,
-   "time": "13:45"
-  },
-  {
-   "date": "2026-12-28",
-   "sess": "A",
-   "order": 1,
    "round": "R3",
    "left": [
     "Martin Schindler"
@@ -1456,66 +1400,38 @@
     "Krzysztof Ratajski"
    ],
    "score": null,
-   "time": "15:15"
-  },
-  {
-   "date": "2026-12-28",
-   "sess": "A",
-   "order": 2,
-   "round": "R3",
-   "left": [
-    "Gian van Veen"
-   ],
-   "right": [
-    "Daryl Gurney"
-   ],
-   "score": null,
-   "time": "16:45"
-  },
-  {
-   "date": "2026-12-28",
-   "sess": "E",
-   "order": 0,
-   "round": "R3",
-   "left": [
-    "Justin Hood"
-   ],
-   "right": [
-    "Gary Anderson"
-   ],
-   "score": null,
    "time": "20:15"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "sess": "E",
    "order": 1,
    "round": "R3",
    "left": [
-    "Ross Smith"
+    "Beau Greaves"
    ],
    "right": [
-    "Niels Zonneveld"
+    "Jack Drayton"
    ],
    "score": null,
    "time": "21:45"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "sess": "E",
    "order": 2,
    "round": "R3",
    "left": [
-    "Stephen Bunting"
+    "Luke Littler"
    ],
    "right": [
-    "Raymond van Barneveld"
+    "Scott Williams"
    ],
    "score": null,
    "time": "23:15"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "sess": "A",
    "order": 0,
    "round": "R3",
@@ -1529,15 +1445,99 @@
    "time": "13:45"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "sess": "A",
    "order": 1,
+   "round": "R3",
+   "left": [
+    "Archie Self"
+   ],
+   "right": [
+    "Andrew Gilding"
+   ],
+   "score": null,
+   "time": "15:15"
+  },
+  {
+   "date": "2026-12-28",
+   "sess": "A",
+   "order": 2,
+   "round": "R3",
+   "left": [
+    "Justin Hood"
+   ],
+   "right": [
+    "Gary Anderson"
+   ],
+   "score": null,
+   "time": "16:45"
+  },
+  {
+   "date": "2026-12-28",
+   "sess": "E",
+   "order": 0,
+   "round": "R3",
+   "left": [
+    "Ross Smith"
+   ],
+   "right": [
+    "Niels Zonneveld"
+   ],
+   "score": null,
+   "time": "20:15"
+  },
+  {
+   "date": "2026-12-28",
+   "sess": "E",
+   "order": 1,
+   "round": "R3",
+   "left": [
+    "Luke Humphries"
+   ],
+   "right": [
+    "Ritchie Edhouse"
+   ],
+   "score": null,
+   "time": "21:45"
+  },
+  {
+   "date": "2026-12-28",
+   "sess": "E",
+   "order": 2,
+   "round": "R3",
+   "left": [
+    "Gian van Veen"
+   ],
+   "right": [
+    "Daryl Gurney"
+   ],
+   "score": null,
+   "time": "23:15"
+  },
+  {
+   "date": "2026-12-29",
+   "sess": "A",
+   "order": 0,
    "round": "R3",
    "left": [
     "Cam Crabtree"
    ],
    "right": [
     "Man Lok Leung"
+   ],
+   "score": null,
+   "time": "13:45"
+  },
+  {
+   "date": "2026-12-29",
+   "sess": "A",
+   "order": 1,
+   "round": "R3",
+   "left": [
+    "Max Hopp"
+   ],
+   "right": [
+    "Dave Chisnall"
    ],
    "score": null,
    "time": "15:15"
@@ -1548,10 +1548,10 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Michael van Gerwen"
+    "Stephen Bunting"
    ],
    "right": [
-    "Ryan Joyce"
+    "Raymond van Barneveld"
    ],
    "score": null,
    "time": "16:45"
@@ -1562,11 +1562,10 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Max Hopp"
+    "Michael van Gerwen"
    ],
    "right": [
-    "Damon Heta",
-    "Dave Chisnall"
+    "Ryan Joyce"
    ],
    "score": null,
    "time": "20:15"
@@ -1694,7 +1693,6 @@
    ],
    "right": [
     "Max Hopp",
-    "Damon Heta",
     "Dave Chisnall"
    ],
    "score": null,
@@ -1775,7 +1773,6 @@
     "Michael van Gerwen",
     "Ryan Joyce",
     "Max Hopp",
-    "Damon Heta",
     "Dave Chisnall"
    ],
    "score": null,
@@ -1832,7 +1829,6 @@
     "Michael van Gerwen",
     "Ryan Joyce",
     "Max Hopp",
-    "Damon Heta",
     "Dave Chisnall"
    ],
    "score": null,
@@ -1877,7 +1873,6 @@
     "Michael van Gerwen",
     "Ryan Joyce",
     "Max Hopp",
-    "Damon Heta",
     "Dave Chisnall"
    ],
    "score": null,

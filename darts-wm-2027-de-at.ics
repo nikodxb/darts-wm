@@ -232,12 +232,12 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 2,Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261221T213346Z
-LAST-MODIFIED:20261221T213346Z
-SEQUENCE:6
-DTSTART:20261228T141500Z
-DTEND:20261228T154500Z
+UID:wdc27-2026-12-27-E-0@darts-wm-calendar
+DTSTAMP:20261223T234828Z
+LAST-MODIFIED:20261223T234828Z
+SEQUENCE:0
+DTSTART:20261227T191500Z
+DTEND:20261227T204500Z
 SUMMARY:Round 3\n🇩🇪 MARTIN SCHINDLER vs Krzysztof Ratajski
 DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler vs Krzysztof Ratajsk
  i\n\nStart time is an estimate.
@@ -246,12 +246,12 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:wdc27-2026-12-29-A-0@darts-wm-calendar
-DTSTAMP:20261223T192952Z
-LAST-MODIFIED:20261223T192952Z
-SEQUENCE:5
-DTSTART:20261229T124500Z
-DTEND:20261229T141500Z
+UID:wdc27-2026-12-28-A-0@darts-wm-calendar
+DTSTAMP:20261223T234828Z
+LAST-MODIFIED:20261223T234828Z
+SEQUENCE:0
+DTSTART:20261228T124500Z
+DTEND:20261228T141500Z
 SUMMARY:Round 3\n🇩🇪 Alan Soutar vs NIKO SPRINGER
 DESCRIPTION:Round 3 (best of 7 sets)\nAlan Soutar vs Niko Springer\n\nStart
   time is an estimate.
@@ -260,15 +260,15 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:wdc27-2026-12-29-E-0@darts-wm-calendar
-DTSTAMP:20261223T214138Z
-LAST-MODIFIED:20261223T214138Z
-SEQUENCE:3
-DTSTART:20261229T191500Z
-DTEND:20261229T204500Z
-SUMMARY:Round 3\n🇩🇪 MAX HOPP vs Heta / Chisnall
-DESCRIPTION:Round 3 (best of 7 sets)\nMax Hopp vs Damon Heta / Dave Chisnal
- l\n\nStart time is an estimate.
+UID:wdc27-2026-12-29-A-1@darts-wm-calendar
+DTSTAMP:20261223T234828Z
+LAST-MODIFIED:20261223T234828Z
+SEQUENCE:0
+DTSTART:20261229T141500Z
+DTEND:20261229T154500Z
+SUMMARY:Round 3\n🇩🇪 MAX HOPP vs Dave Chisnall
+DESCRIPTION:Round 3 (best of 7 sets)\nMax Hopp vs Dave Chisnall\n\nStart ti
+ me is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -304,15 +304,14 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
-DTSTAMP:20261223T214138Z
-LAST-MODIFIED:20261223T214138Z
-SEQUENCE:2
+DTSTAMP:20261223T234828Z
+LAST-MODIFIED:20261223T234828Z
+SEQUENCE:3
 DTSTART:20261230T221500Z
 DTEND:20261230T225900Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Pairing TBC
+SUMMARY:Round 4 (last 16)\n🇩🇪? van Gerwen / Joyce vs HOPP / Chisnall
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nMichael van Gerwen / Ryan J
- oyce vs Max Hopp / Damon Heta / Dave Chisnall\n\nStart time is an estimate
- .
+ oyce vs Max Hopp / Dave Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
@@ -328,6 +327,21 @@ SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
 DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Ritchie Edhous
  e / Adam Gawlas / Jermaine Wattimena vs Archie Self / Andrew Gilding / Mar
  tin Schindler / Krzysztof Ratajski\n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Quarter-final,Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:wdc27-2027-01-01-E-1@darts-wm-calendar
+DTSTAMP:20261223T234828Z
+LAST-MODIFIED:20261223T234828Z
+SEQUENCE:0
+DTSTART:20270101T211500Z
+DTEND:20270101T225900Z
+SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
+DESCRIPTION:Quarter-final (best of 9 sets)\nAlan Soutar / Niko Springer / C
+ am Crabtree / Man Lok Leung vs Michael van Gerwen / Ryan Joyce / Max Hopp 
+ / Dave Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final,Germany
