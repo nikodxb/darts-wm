@@ -1306,14 +1306,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-0@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:5
+DTSTAMP:20261227T211024Z
+LAST-MODIFIED:20261227T211024Z
+SEQUENCE:6
 DTSTART:20261227T191500Z
 DTEND:20261227T204500Z
-SUMMARY:Round 3\n🇩🇪 MARTIN SCHINDLER vs Krzysztof Ratajski
-DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler vs Krzysztof Ratajsk
- i\n\nStart time is an estimate.
+SUMMARY:Round 3\n🇩🇪 MARTIN SCHINDLER 4:2 Krzysztof Ratajski
+DESCRIPTION:Round 3 (best of 7 sets)\nMartin Schindler 4:2 Krzysztof Ratajs
+ ki
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
@@ -1530,14 +1530,14 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261221T213346Z
-LAST-MODIFIED:20261221T213346Z
-SEQUENCE:4
+DTSTAMP:20261227T211024Z
+LAST-MODIFIED:20261227T211024Z
+SEQUENCE:5
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Self / Gilding vs SCHINDLER / Ratajski
+SUMMARY:Round 4 (last 16)\n🇩🇪 Self / Gilding vs MARTIN SCHINDLER
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nArchie Self / Andrew Gildin
- g vs Martin Schindler / Krzysztof Ratajski\n\nStart time is an estimate.
+ g vs Martin Schindler\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
@@ -1616,15 +1616,15 @@ CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-1@darts-wm-calendar
-DTSTAMP:20261227T182411Z
-LAST-MODIFIED:20261227T182411Z
-SEQUENCE:3
+DTSTAMP:20261227T211024Z
+LAST-MODIFIED:20261227T211024Z
+SEQUENCE:4
 DTSTART:20270101T144500Z
 DTEND:20270101T164500Z
 SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
 DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Ritchie Edhous
- e / Jermaine Wattimena vs Archie Self / Andrew Gilding / Martin Schindler 
- / Krzysztof Ratajski\n\nStart time is an estimate.
+ e / Jermaine Wattimena vs Archie Self / Andrew Gilding / Martin Schindler\
+ n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final,Germany
