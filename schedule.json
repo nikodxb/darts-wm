@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:48+00:00",
+ "updated": "2026-12-27T18:24+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1352,13 +1352,13 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Adam Gawlas"
-   ],
-   "right": [
     "Jermaine Wattimena"
    ],
-   "score": null,
-   "time": "13:45"
+   "right": [
+    "Adam Gawlas"
+   ],
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-27",
@@ -1371,8 +1371,8 @@
    "right": [
     "Kevin Doets"
    ],
-   "score": null,
-   "time": "15:15"
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-27",
@@ -1380,13 +1380,13 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Callan Rydz"
-   ],
-   "right": [
     "Rob Cross"
    ],
-   "score": null,
-   "time": "16:45"
+   "right": [
+    "Callan Rydz"
+   ],
+   "score": "4:0",
+   "time": null
   },
   {
    "date": "2026-12-27",
@@ -1580,8 +1580,7 @@
     "Scott Williams"
    ],
    "right": [
-    "Cor Dekker",
-    "Kevin Doets"
+    "Cor Dekker"
    ],
    "score": null,
    "time": "21:45"
@@ -1596,7 +1595,6 @@
     "Jack Drayton"
    ],
    "right": [
-    "Callan Rydz",
     "Rob Cross"
    ],
    "score": null,
@@ -1612,7 +1610,6 @@
     "Ritchie Edhouse"
    ],
    "right": [
-    "Adam Gawlas",
     "Jermaine Wattimena"
    ],
    "score": null,
@@ -1706,13 +1703,11 @@
    "left": [
     "Luke Littler",
     "Scott Williams",
-    "Cor Dekker",
-    "Kevin Doets"
+    "Cor Dekker"
    ],
    "right": [
     "Beau Greaves",
     "Jack Drayton",
-    "Callan Rydz",
     "Rob Cross"
    ],
    "score": null,
@@ -1726,7 +1721,6 @@
    "left": [
     "Luke Humphries",
     "Ritchie Edhouse",
-    "Adam Gawlas",
     "Jermaine Wattimena"
    ],
    "right": [
@@ -1787,16 +1781,13 @@
     "Luke Littler",
     "Scott Williams",
     "Cor Dekker",
-    "Kevin Doets",
     "Beau Greaves",
     "Jack Drayton",
-    "Callan Rydz",
     "Rob Cross"
    ],
    "right": [
     "Luke Humphries",
     "Ritchie Edhouse",
-    "Adam Gawlas",
     "Jermaine Wattimena",
     "Archie Self",
     "Andrew Gilding",
@@ -1843,14 +1834,11 @@
     "Luke Littler",
     "Scott Williams",
     "Cor Dekker",
-    "Kevin Doets",
     "Beau Greaves",
     "Jack Drayton",
-    "Callan Rydz",
     "Rob Cross",
     "Luke Humphries",
     "Ritchie Edhouse",
-    "Adam Gawlas",
     "Jermaine Wattimena",
     "Archie Self",
     "Andrew Gilding",
