@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:05+00:00",
+ "updated": "2026-12-27T23:22+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1427,8 +1427,8 @@
    "right": [
     "Scott Williams"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-28",
@@ -1576,8 +1576,7 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Luke Littler",
-    "Scott Williams"
+    "Luke Littler"
    ],
    "right": [
     "Cor Dekker"
@@ -1700,7 +1699,6 @@
    "round": "QF",
    "left": [
     "Luke Littler",
-    "Scott Williams",
     "Cor Dekker"
    ],
    "right": [
@@ -1775,7 +1773,6 @@
    "round": "SF",
    "left": [
     "Luke Littler",
-    "Scott Williams",
     "Cor Dekker",
     "Beau Greaves",
     "Rob Cross"
@@ -1826,7 +1823,6 @@
    "round": "F",
    "left": [
     "Luke Littler",
-    "Scott Williams",
     "Cor Dekker",
     "Beau Greaves",
     "Rob Cross",

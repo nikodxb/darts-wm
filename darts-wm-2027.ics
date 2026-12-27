@@ -1333,14 +1333,13 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-2@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:7
+DTSTAMP:20261227T232226Z
+LAST-MODIFIED:20261227T232226Z
+SEQUENCE:8
 DTSTART:20261227T221500Z
 DTEND:20261227T225900Z
-SUMMARY:Round 3\nLuke Littler vs Scott Williams
-DESCRIPTION:Round 3 (best of 7 sets)\nLuke Littler vs Scott Williams\n\nSta
- rt time is an estimate.
+SUMMARY:Round 3\nLuke Littler 4:2 Scott Williams
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Littler 4:2 Scott Williams
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1487,14 +1486,14 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-1@darts-wm-calendar
-DTSTAMP:20261227T182411Z
-LAST-MODIFIED:20261227T182411Z
-SEQUENCE:6
+DTSTAMP:20261227T232226Z
+LAST-MODIFIED:20261227T232226Z
+SEQUENCE:7
 DTSTART:20261229T204500Z
 DTEND:20261229T221500Z
-SUMMARY:Round 4 (last 16)\nLittler / Williams vs Cor Dekker
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler / Scott Willia
- ms vs Cor Dekker\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nLuke Littler vs Cor Dekker
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler vs Cor Dekker\
+ n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1600,14 +1599,14 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar
-DTSTAMP:20261227T230514Z
-LAST-MODIFIED:20261227T230514Z
-SEQUENCE:4
+DTSTAMP:20261227T232226Z
+LAST-MODIFIED:20261227T232226Z
+SEQUENCE:5
 DTSTART:20270101T124500Z
 DTEND:20270101T144500Z
-SUMMARY:Quarter-final\nPairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Scott Williams /
-  Cor Dekker vs Beau Greaves / Rob Cross\n\nStart time is an estimate.
+SUMMARY:Quarter-final\nLittler / Dekker vs Greaves / Cross
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Cor Dekker vs Be
+ au Greaves / Rob Cross\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
