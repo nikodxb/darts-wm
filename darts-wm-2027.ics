@@ -1320,14 +1320,13 @@ CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-27-E-1@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:8
+DTSTAMP:20261227T230514Z
+LAST-MODIFIED:20261227T230514Z
+SEQUENCE:9
 DTSTART:20261227T204500Z
 DTEND:20261227T221500Z
-SUMMARY:Round 3\nBeau Greaves vs Jack Drayton
-DESCRIPTION:Round 3 (best of 7 sets)\nBeau Greaves vs Jack Drayton\n\nStart
-  time is an estimate.
+SUMMARY:Round 3\nBeau Greaves 4:2 Jack Drayton
+DESCRIPTION:Round 3 (best of 7 sets)\nBeau Greaves 4:2 Jack Drayton
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1502,14 +1501,14 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261227T182411Z
-LAST-MODIFIED:20261227T182411Z
-SEQUENCE:7
+DTSTAMP:20261227T230514Z
+LAST-MODIFIED:20261227T230514Z
+SEQUENCE:8
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
-SUMMARY:Round 4 (last 16)\nGreaves / Drayton vs Rob Cross
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves / Jack Drayton
-  vs Rob Cross\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nBeau Greaves vs Rob Cross
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves vs Rob Cross\n
+ \nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1601,15 +1600,14 @@ CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar
-DTSTAMP:20261227T182411Z
-LAST-MODIFIED:20261227T182411Z
-SEQUENCE:3
+DTSTAMP:20261227T230514Z
+LAST-MODIFIED:20261227T230514Z
+SEQUENCE:4
 DTSTART:20270101T124500Z
 DTEND:20270101T144500Z
 SUMMARY:Quarter-final\nPairing TBC
 DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Scott Williams /
-  Cor Dekker vs Beau Greaves / Jack Drayton / Rob Cross\n\nStart time is an
-  estimate.
+  Cor Dekker vs Beau Greaves / Rob Cross\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
