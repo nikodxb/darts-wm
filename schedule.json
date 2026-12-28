@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:22+00:00",
+ "updated": "2026-12-28T23:15+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1441,8 +1441,8 @@
    "right": [
     "Niko Springer"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-28",
@@ -1450,13 +1450,13 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Archie Self"
-   ],
-   "right": [
     "Andrew Gilding"
    ],
-   "score": null,
-   "time": "15:15"
+   "right": [
+    "Archie Self"
+   ],
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-28",
@@ -1464,13 +1464,13 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Justin Hood"
-   ],
-   "right": [
     "Gary Anderson"
    ],
-   "score": null,
-   "time": "16:45"
+   "right": [
+    "Justin Hood"
+   ],
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-28",
@@ -1483,8 +1483,8 @@
    "right": [
     "Niels Zonneveld"
    ],
-   "score": null,
-   "time": "20:15"
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-28",
@@ -1497,8 +1497,8 @@
    "right": [
     "Ritchie Edhouse"
    ],
-   "score": null,
-   "time": "21:45"
+   "score": "4:0",
+   "time": null
   },
   {
    "date": "2026-12-28",
@@ -1506,13 +1506,13 @@
    "order": 2,
    "round": "R3",
    "left": [
-    "Gian van Veen"
-   ],
-   "right": [
     "Daryl Gurney"
    ],
-   "score": null,
-   "time": "23:15"
+   "right": [
+    "Gian van Veen"
+   ],
+   "score": "4:3",
+   "time": null
   },
   {
    "date": "2026-12-29",
@@ -1576,10 +1576,10 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Luke Littler"
+    "Beau Greaves"
    ],
    "right": [
-    "Cor Dekker"
+    "Rob Cross"
    ],
    "score": null,
    "time": "21:45"
@@ -1590,10 +1590,10 @@
    "order": 2,
    "round": "R4",
    "left": [
-    "Beau Greaves"
+    "Luke Littler"
    ],
    "right": [
-    "Rob Cross"
+    "Cor Dekker"
    ],
    "score": null,
    "time": "23:15"
@@ -1604,8 +1604,7 @@
    "order": 0,
    "round": "R4",
    "left": [
-    "Luke Humphries",
-    "Ritchie Edhouse"
+    "Luke Humphries"
    ],
    "right": [
     "Jermaine Wattimena"
@@ -1619,7 +1618,6 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Archie Self",
     "Andrew Gilding"
    ],
    "right": [
@@ -1634,11 +1632,9 @@
    "order": 2,
    "round": "R4",
    "left": [
-    "Gian van Veen",
     "Daryl Gurney"
    ],
    "right": [
-    "Justin Hood",
     "Gary Anderson"
    ],
    "score": null,
@@ -1650,8 +1646,7 @@
    "order": 0,
    "round": "R4",
    "left": [
-    "Ross Smith",
-    "Niels Zonneveld"
+    "Ross Smith"
    ],
    "right": [
     "Stephen Bunting",
@@ -1666,8 +1661,7 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Alan Soutar",
-    "Niko Springer"
+    "Alan Soutar"
    ],
    "right": [
     "Cam Crabtree",
@@ -1715,11 +1709,9 @@
    "round": "QF",
    "left": [
     "Luke Humphries",
-    "Ritchie Edhouse",
     "Jermaine Wattimena"
    ],
    "right": [
-    "Archie Self",
     "Andrew Gilding",
     "Martin Schindler"
    ],
@@ -1732,14 +1724,11 @@
    "order": 0,
    "round": "QF",
    "left": [
-    "Gian van Veen",
     "Daryl Gurney",
-    "Justin Hood",
     "Gary Anderson"
    ],
    "right": [
     "Ross Smith",
-    "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld"
    ],
@@ -1753,7 +1742,6 @@
    "round": "QF",
    "left": [
     "Alan Soutar",
-    "Niko Springer",
     "Cam Crabtree",
     "Man Lok Leung"
    ],
@@ -1779,9 +1767,7 @@
    ],
    "right": [
     "Luke Humphries",
-    "Ritchie Edhouse",
     "Jermaine Wattimena",
-    "Archie Self",
     "Andrew Gilding",
     "Martin Schindler"
    ],
@@ -1794,18 +1780,14 @@
    "order": 1,
    "round": "SF",
    "left": [
-    "Gian van Veen",
     "Daryl Gurney",
-    "Justin Hood",
     "Gary Anderson",
     "Ross Smith",
-    "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld"
    ],
    "right": [
     "Alan Soutar",
-    "Niko Springer",
     "Cam Crabtree",
     "Man Lok Leung",
     "Michael van Gerwen",
@@ -1827,23 +1809,17 @@
     "Beau Greaves",
     "Rob Cross",
     "Luke Humphries",
-    "Ritchie Edhouse",
     "Jermaine Wattimena",
-    "Archie Self",
     "Andrew Gilding",
     "Martin Schindler"
    ],
    "right": [
-    "Gian van Veen",
     "Daryl Gurney",
-    "Justin Hood",
     "Gary Anderson",
     "Ross Smith",
-    "Niels Zonneveld",
     "Stephen Bunting",
     "Raymond van Barneveld",
     "Alan Soutar",
-    "Niko Springer",
     "Cam Crabtree",
     "Man Lok Leung",
     "Michael van Gerwen",

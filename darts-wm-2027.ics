@@ -1346,84 +1346,78 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-0@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:4
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:5
 DTSTART:20261228T124500Z
 DTEND:20261228T141500Z
-SUMMARY:Round 3\n🇩🇪 Alan Soutar vs NIKO SPRINGER
-DESCRIPTION:Round 3 (best of 7 sets)\nAlan Soutar vs Niko Springer\n\nStart
-  time is an estimate.
+SUMMARY:Round 3\n🇩🇪 Alan Soutar 4:1 NIKO SPRINGER
+DESCRIPTION:Round 3 (best of 7 sets)\nAlan Soutar 4:1 Niko Springer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-1@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:7
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:8
 DTSTART:20261228T141500Z
 DTEND:20261228T154500Z
-SUMMARY:Round 3\nArchie Self vs Andrew Gilding
-DESCRIPTION:Round 3 (best of 7 sets)\nArchie Self vs Andrew Gilding\n\nStar
- t time is an estimate.
+SUMMARY:Round 3\nAndrew Gilding 4:2 Archie Self
+DESCRIPTION:Round 3 (best of 7 sets)\nAndrew Gilding 4:2 Archie Self
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-A-2@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:6
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:7
 DTSTART:20261228T154500Z
 DTEND:20261228T171500Z
-SUMMARY:Round 3\nJustin Hood vs Gary Anderson
-DESCRIPTION:Round 3 (best of 7 sets)\nJustin Hood vs Gary Anderson\n\nStart
-  time is an estimate.
+SUMMARY:Round 3\nGary Anderson 4:1 Justin Hood
+DESCRIPTION:Round 3 (best of 7 sets)\nGary Anderson 4:1 Justin Hood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-0@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:5
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:6
 DTSTART:20261228T191500Z
 DTEND:20261228T204500Z
-SUMMARY:Round 3\nRoss Smith vs Niels Zonneveld
-DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith vs Niels Zonneveld\n\nStar
- t time is an estimate.
+SUMMARY:Round 3\nRoss Smith 4:1 Niels Zonneveld
+DESCRIPTION:Round 3 (best of 7 sets)\nRoss Smith 4:1 Niels Zonneveld
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-1@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:5
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:6
 DTSTART:20261228T204500Z
 DTEND:20261228T221500Z
-SUMMARY:Round 3\nLuke Humphries vs Ritchie Edhouse
-DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries vs Ritchie Edhouse\n\n
- Start time is an estimate.
+SUMMARY:Round 3\nLuke Humphries 4:0 Ritchie Edhouse
+DESCRIPTION:Round 3 (best of 7 sets)\nLuke Humphries 4:0 Ritchie Edhouse
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-28-E-2@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:6
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:7
 DTSTART:20261228T221500Z
 DTEND:20261228T225900Z
-SUMMARY:Round 3\nGian van Veen vs Daryl Gurney
-DESCRIPTION:Round 3 (best of 7 sets)\nGian van Veen vs Daryl Gurney\n\nStar
- t time is an estimate.
+SUMMARY:Round 3\nDaryl Gurney 4:3 Gian van Veen
+DESCRIPTION:Round 3 (best of 7 sets)\nDaryl Gurney 4:3 Gian van Veen
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 3
@@ -1486,25 +1480,11 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-1@darts-wm-calendar
-DTSTAMP:20261227T232226Z
-LAST-MODIFIED:20261227T232226Z
-SEQUENCE:7
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:8
 DTSTART:20261229T204500Z
 DTEND:20261229T221500Z
-SUMMARY:Round 4 (last 16)\nLuke Littler vs Cor Dekker
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler vs Cor Dekker\
- n\nStart time is an estimate.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16)
-END:VEVENT
-BEGIN:VEVENT
-UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261227T230514Z
-LAST-MODIFIED:20261227T230514Z
-SEQUENCE:8
-DTSTART:20261229T221500Z
-DTEND:20261229T225900Z
 SUMMARY:Round 4 (last 16)\nBeau Greaves vs Rob Cross
 DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves vs Rob Cross\n
  \nStart time is an estimate.
@@ -1513,75 +1493,88 @@ TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
+UID:wdc27-2026-12-29-E-2@darts-wm-calendar
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:9
+DTSTART:20261229T221500Z
+DTEND:20261229T225900Z
+SUMMARY:Round 4 (last 16)\nLuke Littler vs Cor Dekker
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler vs Cor Dekker\
+ n\nStart time is an estimate.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Round 4 (last 16)
+END:VEVENT
+BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
-DTSTAMP:20261227T182411Z
-LAST-MODIFIED:20261227T182411Z
-SEQUENCE:6
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:7
 DTSTART:20261230T124500Z
 DTEND:20261230T141500Z
-SUMMARY:Round 4 (last 16)\nHumphries / Edhouse vs Jermaine Wattimena
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Humphries / Ritchie Ed
- house vs Jermaine Wattimena\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nLuke Humphries vs Jermaine Wattimena
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Humphries vs Jermaine 
+ Wattimena\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261227T211024Z
-LAST-MODIFIED:20261227T211024Z
-SEQUENCE:5
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:6
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪 Self / Gilding vs MARTIN SCHINDLER
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nArchie Self / Andrew Gildin
- g vs Martin Schindler\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪 Andrew Gilding vs MARTIN SCHINDLER
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAndrew Gilding vs Martin Sc
+ hindler\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261222T235458Z
-LAST-MODIFIED:20261222T235458Z
-SEQUENCE:5
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:6
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
-SUMMARY:Round 4 (last 16)\nvan Veen / Gurney vs Hood / Anderson
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGian van Veen / Daryl Gurne
- y vs Justin Hood / Gary Anderson\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nDaryl Gurney vs Gary Anderson
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nDaryl Gurney vs Gary Anders
+ on\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-0@darts-wm-calendar
-DTSTAMP:20261222T235458Z
-LAST-MODIFIED:20261222T235458Z
-SEQUENCE:5
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:6
 DTSTART:20261230T191500Z
 DTEND:20261230T204500Z
-SUMMARY:Round 4 (last 16)\nRo.Smith / Zonneveld vs Bunting / van Barneveld
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith / Niels Zonnevel
- d vs Stephen Bunting / Raymond van Barneveld\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nRoss Smith vs Bunting / van Barneveld
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRoss Smith vs Stephen Bunti
+ ng / Raymond van Barneveld\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-1@darts-wm-calendar
-DTSTAMP:20261223T214138Z
-LAST-MODIFIED:20261223T214138Z
-SEQUENCE:4
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:5
 DTSTART:20261230T204500Z
 DTEND:20261230T221500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪? Soutar / SPRINGER vs Crabtree / Lok Le
- ung
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar / Niko Springer
-  vs Cam Crabtree / Man Lok Leung\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nAlan Soutar vs Crabtree / Lok Leung
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar vs Cam Crabtree
+  / Man Lok Leung\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Round 4 (last 16),Germany
+CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-E-2@darts-wm-calendar
@@ -1613,62 +1606,63 @@ CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-1@darts-wm-calendar
-DTSTAMP:20261227T211024Z
-LAST-MODIFIED:20261227T211024Z
-SEQUENCE:4
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:5
 DTSTART:20270101T144500Z
 DTEND:20270101T164500Z
-SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Ritchie Edhous
- e / Jermaine Wattimena vs Archie Self / Andrew Gilding / Martin Schindler\
- n\nStart time is an estimate.
+SUMMARY:Quarter-final\n🇩🇪? Humphries / Wattimena vs Gilding / SCHINDL
+ ER
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Jermaine Watti
+ mena vs Andrew Gilding / Martin Schindler\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-0@darts-wm-calendar
-DTSTAMP:20261222T235458Z
-LAST-MODIFIED:20261222T235458Z
-SEQUENCE:2
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:3
 DTSTART:20270101T191500Z
 DTEND:20270101T211500Z
 SUMMARY:Quarter-final\nPairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nGian van Veen / Daryl Gurney / 
- Justin Hood / Gary Anderson vs Ross Smith / Niels Zonneveld / Stephen Bunt
- ing / Raymond van Barneveld\n\nStart time is an estimate.
+DESCRIPTION:Quarter-final (best of 9 sets)\nDaryl Gurney / Gary Anderson vs
+  Ross Smith / Stephen Bunting / Raymond van Barneveld\n\nStart time is an 
+ estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-1@darts-wm-calendar
-DTSTAMP:20261223T234828Z
-LAST-MODIFIED:20261223T234828Z
-SEQUENCE:2
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:3
 DTSTART:20270101T211500Z
 DTEND:20270101T225900Z
 SUMMARY:Quarter-final\n🇩🇪? Pairing TBC
-DESCRIPTION:Quarter-final (best of 9 sets)\nAlan Soutar / Niko Springer / C
- am Crabtree / Man Lok Leung vs Michael van Gerwen / Ryan Joyce / Max Hopp 
- / Dave Chisnall\n\nStart time is an estimate.
+DESCRIPTION:Quarter-final (best of 9 sets)\nAlan Soutar / Cam Crabtree / Ma
+ n Lok Leung vs Michael van Gerwen / Ryan Joyce / Max Hopp / Dave Chisnall\
+ n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-0@darts-wm-calendar
-DTSTAMP:20261216T093607Z
-LAST-MODIFIED:20261216T093607Z
-SEQUENCE:1
+DTSTAMP:20261228T231549Z
+LAST-MODIFIED:20261228T231549Z
+SEQUENCE:2
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
-SUMMARY:Semi-final\nPairing TBC
-DESCRIPTION:Semi-final (best of 11 sets)\nPairing not decided yet\n\nStart 
- time is an estimate.
+SUMMARY:Semi-final\n🇩🇪? Pairing TBC
+DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Cor Dekker / Beau 
+ Greaves / Rob Cross vs Luke Humphries / Jermaine Wattimena / Andrew Gildin
+ g / Martin Schindler\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Semi-final
+CATEGORIES:Semi-final,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-1@darts-wm-calendar
