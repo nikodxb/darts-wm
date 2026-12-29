@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:15+00:00",
+ "updated": "2026-12-29T20:40+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1525,8 +1525,8 @@
    "right": [
     "Man Lok Leung"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-29",
@@ -1534,13 +1534,13 @@
    "order": 1,
    "round": "R3",
    "left": [
-    "Max Hopp"
-   ],
-   "right": [
     "Dave Chisnall"
    ],
-   "score": null,
-   "time": "15:15"
+   "right": [
+    "Max Hopp"
+   ],
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-29",
@@ -1553,8 +1553,8 @@
    "right": [
     "Raymond van Barneveld"
    ],
-   "score": null,
-   "time": "16:45"
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-29",
@@ -1562,13 +1562,13 @@
    "order": 0,
    "round": "R3",
    "left": [
-    "Michael van Gerwen"
-   ],
-   "right": [
     "Ryan Joyce"
    ],
-   "score": null,
-   "time": "20:15"
+   "right": [
+    "Michael van Gerwen"
+   ],
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-29",
@@ -1604,10 +1604,10 @@
    "order": 0,
    "round": "R4",
    "left": [
-    "Luke Humphries"
+    "Alan Soutar"
    ],
    "right": [
-    "Jermaine Wattimena"
+    "Cam Crabtree"
    ],
    "score": null,
    "time": "13:45"
@@ -1649,8 +1649,7 @@
     "Ross Smith"
    ],
    "right": [
-    "Stephen Bunting",
-    "Raymond van Barneveld"
+    "Stephen Bunting"
    ],
    "score": null,
    "time": "20:15"
@@ -1661,11 +1660,10 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Alan Soutar"
+    "Luke Humphries"
    ],
    "right": [
-    "Cam Crabtree",
-    "Man Lok Leung"
+    "Jermaine Wattimena"
    ],
    "score": null,
    "time": "21:45"
@@ -1676,11 +1674,9 @@
    "order": 2,
    "round": "R4",
    "left": [
-    "Michael van Gerwen",
     "Ryan Joyce"
    ],
    "right": [
-    "Max Hopp",
     "Dave Chisnall"
    ],
    "score": null,
@@ -1729,8 +1725,7 @@
    ],
    "right": [
     "Ross Smith",
-    "Stephen Bunting",
-    "Raymond van Barneveld"
+    "Stephen Bunting"
    ],
    "score": null,
    "time": "20:15"
@@ -1742,13 +1737,10 @@
    "round": "QF",
    "left": [
     "Alan Soutar",
-    "Cam Crabtree",
-    "Man Lok Leung"
+    "Cam Crabtree"
    ],
    "right": [
-    "Michael van Gerwen",
     "Ryan Joyce",
-    "Max Hopp",
     "Dave Chisnall"
    ],
    "score": null,
@@ -1783,16 +1775,12 @@
     "Daryl Gurney",
     "Gary Anderson",
     "Ross Smith",
-    "Stephen Bunting",
-    "Raymond van Barneveld"
+    "Stephen Bunting"
    ],
    "right": [
     "Alan Soutar",
     "Cam Crabtree",
-    "Man Lok Leung",
-    "Michael van Gerwen",
     "Ryan Joyce",
-    "Max Hopp",
     "Dave Chisnall"
    ],
    "score": null,
@@ -1818,13 +1806,9 @@
     "Gary Anderson",
     "Ross Smith",
     "Stephen Bunting",
-    "Raymond van Barneveld",
     "Alan Soutar",
     "Cam Crabtree",
-    "Man Lok Leung",
-    "Michael van Gerwen",
     "Ryan Joyce",
-    "Max Hopp",
     "Dave Chisnall"
    ],
    "score": null,
