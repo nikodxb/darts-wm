@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:40+00:00",
+ "updated": "2026-12-29T22:30+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1576,13 +1576,13 @@
    "order": 1,
    "round": "R4",
    "left": [
-    "Beau Greaves"
-   ],
-   "right": [
     "Rob Cross"
    ],
-   "score": null,
-   "time": "21:45"
+   "right": [
+    "Beau Greaves"
+   ],
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-29",
@@ -1692,7 +1692,6 @@
     "Cor Dekker"
    ],
    "right": [
-    "Beau Greaves",
     "Rob Cross"
    ],
    "score": null,
@@ -1754,7 +1753,6 @@
    "left": [
     "Luke Littler",
     "Cor Dekker",
-    "Beau Greaves",
     "Rob Cross"
    ],
    "right": [
@@ -1794,7 +1792,6 @@
    "left": [
     "Luke Littler",
     "Cor Dekker",
-    "Beau Greaves",
     "Rob Cross",
     "Luke Humphries",
     "Jermaine Wattimena",

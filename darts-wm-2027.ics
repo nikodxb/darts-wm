@@ -1477,14 +1477,13 @@ CATEGORIES:Round 3
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-1@darts-wm-calendar
-DTSTAMP:20261228T231549Z
-LAST-MODIFIED:20261228T231549Z
-SEQUENCE:8
+DTSTAMP:20261229T223032Z
+LAST-MODIFIED:20261229T223032Z
+SEQUENCE:9
 DTSTART:20261229T204500Z
 DTEND:20261229T221500Z
-SUMMARY:Round 4 (last 16)\nBeau Greaves vs Rob Cross
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nBeau Greaves vs Rob Cross\n
- \nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nRob Cross 4:2 Beau Greaves
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nRob Cross 4:2 Beau Greaves
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1589,14 +1588,14 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar
-DTSTAMP:20261227T232226Z
-LAST-MODIFIED:20261227T232226Z
-SEQUENCE:5
+DTSTAMP:20261229T223032Z
+LAST-MODIFIED:20261229T223032Z
+SEQUENCE:6
 DTSTART:20270101T124500Z
 DTEND:20270101T144500Z
-SUMMARY:Quarter-final\nLittler / Dekker vs Greaves / Cross
-DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Cor Dekker vs Be
- au Greaves / Rob Cross\n\nStart time is an estimate.
+SUMMARY:Quarter-final\nLittler / Dekker vs Rob Cross
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Cor Dekker vs Ro
+ b Cross\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
@@ -1646,15 +1645,15 @@ CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-0@darts-wm-calendar
-DTSTAMP:20261228T231549Z
-LAST-MODIFIED:20261228T231549Z
-SEQUENCE:2
+DTSTAMP:20261229T223032Z
+LAST-MODIFIED:20261229T223032Z
+SEQUENCE:3
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:Semi-final\n🇩🇪? Pairing TBC
-DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Cor Dekker / Beau 
- Greaves / Rob Cross vs Luke Humphries / Jermaine Wattimena / Andrew Gildin
- g / Martin Schindler\n\nStart time is an estimate.
+DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Cor Dekker / Rob C
+ ross vs Luke Humphries / Jermaine Wattimena / Andrew Gilding / Martin Schi
+ ndler\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final,Germany
