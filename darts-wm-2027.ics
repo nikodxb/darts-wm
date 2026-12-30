@@ -1490,14 +1490,13 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-29-E-2@darts-wm-calendar
-DTSTAMP:20261228T231549Z
-LAST-MODIFIED:20261228T231549Z
-SEQUENCE:9
+DTSTAMP:20261230T005416Z
+LAST-MODIFIED:20261230T005416Z
+SEQUENCE:10
 DTSTART:20261229T221500Z
 DTEND:20261229T225900Z
-SUMMARY:Round 4 (last 16)\nLuke Littler vs Cor Dekker
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler vs Cor Dekker\
- n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nLuke Littler 4:1 Cor Dekker
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nLuke Littler 4:1 Cor Dekker
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1588,14 +1587,14 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-0@darts-wm-calendar
-DTSTAMP:20261229T223032Z
-LAST-MODIFIED:20261229T223032Z
-SEQUENCE:6
+DTSTAMP:20261230T005416Z
+LAST-MODIFIED:20261230T005416Z
+SEQUENCE:7
 DTSTART:20270101T124500Z
 DTEND:20270101T144500Z
-SUMMARY:Quarter-final\nLittler / Dekker vs Rob Cross
-DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler / Cor Dekker vs Ro
- b Cross\n\nStart time is an estimate.
+SUMMARY:Quarter-final\nLuke Littler vs Rob Cross
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler vs Rob Cross\n\nSt
+ art time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
@@ -1645,15 +1644,15 @@ CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-0@darts-wm-calendar
-DTSTAMP:20261229T223032Z
-LAST-MODIFIED:20261229T223032Z
-SEQUENCE:3
+DTSTAMP:20261230T005416Z
+LAST-MODIFIED:20261230T005416Z
+SEQUENCE:4
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:Semi-final\n🇩🇪? Pairing TBC
-DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Cor Dekker / Rob C
- ross vs Luke Humphries / Jermaine Wattimena / Andrew Gilding / Martin Schi
- ndler\n\nStart time is an estimate.
+DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Rob Cross vs Luke 
+ Humphries / Jermaine Wattimena / Andrew Gilding / Martin Schindler\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final,Germany

@@ -302,15 +302,15 @@ CATEGORIES:Quarter-final,Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-0@darts-wm-calendar
-DTSTAMP:20261229T223032Z
-LAST-MODIFIED:20261229T223032Z
-SEQUENCE:1
+DTSTAMP:20261230T005416Z
+LAST-MODIFIED:20261230T005416Z
+SEQUENCE:2
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:Semi-final\n🇩🇪? Pairing TBC
-DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Cor Dekker / Rob C
- ross vs Luke Humphries / Jermaine Wattimena / Andrew Gilding / Martin Schi
- ndler\n\nStart time is an estimate.
+DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Rob Cross vs Luke 
+ Humphries / Jermaine Wattimena / Andrew Gilding / Martin Schindler\n\nStar
+ t time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final,Germany

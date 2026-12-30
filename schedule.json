@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:30+00:00",
+ "updated": "2026-12-30T00:54+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1595,8 +1595,8 @@
    "right": [
     "Cor Dekker"
    ],
-   "score": null,
-   "time": "23:15"
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-30",
@@ -1688,8 +1688,7 @@
    "order": 0,
    "round": "QF",
    "left": [
-    "Luke Littler",
-    "Cor Dekker"
+    "Luke Littler"
    ],
    "right": [
     "Rob Cross"
@@ -1752,7 +1751,6 @@
    "round": "SF",
    "left": [
     "Luke Littler",
-    "Cor Dekker",
     "Rob Cross"
    ],
    "right": [
@@ -1791,7 +1789,6 @@
    "round": "F",
    "left": [
     "Luke Littler",
-    "Cor Dekker",
     "Rob Cross",
     "Luke Humphries",
     "Jermaine Wattimena",
