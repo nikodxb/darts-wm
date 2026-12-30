@@ -1503,42 +1503,42 @@ CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-0@darts-wm-calendar
-DTSTAMP:20261229T204037Z
-LAST-MODIFIED:20261229T204037Z
-SEQUENCE:8
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:9
 DTSTART:20261230T124500Z
 DTEND:20261230T141500Z
-SUMMARY:Round 4 (last 16)\nAlan Soutar vs Cam Crabtree
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar vs Cam Crabtree
- \n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nAlan Soutar 4:3 Cam Crabtree
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAlan Soutar 4:3 Cam Crabtre
+ e
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-1@darts-wm-calendar
-DTSTAMP:20261228T231549Z
-LAST-MODIFIED:20261228T231549Z
-SEQUENCE:6
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:7
 DTSTART:20261230T141500Z
 DTEND:20261230T154500Z
-SUMMARY:Round 4 (last 16)\n🇩🇪 Andrew Gilding vs MARTIN SCHINDLER
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAndrew Gilding vs Martin Sc
- hindler\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\n🇩🇪 Andrew Gilding 4:3 MARTIN SCHINDLER
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nAndrew Gilding 4:3 Martin S
+ chindler
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16),Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2026-12-30-A-2@darts-wm-calendar
-DTSTAMP:20261228T231549Z
-LAST-MODIFIED:20261228T231549Z
-SEQUENCE:6
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:7
 DTSTART:20261230T154500Z
 DTEND:20261230T171500Z
-SUMMARY:Round 4 (last 16)\nDaryl Gurney vs Gary Anderson
-DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nDaryl Gurney vs Gary Anders
- on\n\nStart time is an estimate.
+SUMMARY:Round 4 (last 16)\nGary Anderson 4:0 Daryl Gurney
+DESCRIPTION:Round 4 (last 16) (best of 7 sets)\nGary Anderson 4:0 Daryl Gur
+ ney
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Round 4 (last 16)
@@ -1601,73 +1601,72 @@ CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-A-1@darts-wm-calendar
-DTSTAMP:20261228T231549Z
-LAST-MODIFIED:20261228T231549Z
-SEQUENCE:5
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:6
 DTSTART:20270101T144500Z
 DTEND:20270101T164500Z
-SUMMARY:Quarter-final\n🇩🇪? Humphries / Wattimena vs Gilding / SCHINDL
- ER
+SUMMARY:Quarter-final\nHumphries / Wattimena vs Andrew Gilding
 DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Humphries / Jermaine Watti
- mena vs Andrew Gilding / Martin Schindler\n\nStart time is an estimate.
+ mena vs Andrew Gilding\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Quarter-final,Germany
+CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-0@darts-wm-calendar
-DTSTAMP:20261229T204037Z
-LAST-MODIFIED:20261229T204037Z
-SEQUENCE:4
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:5
 DTSTART:20270101T191500Z
 DTEND:20270101T211500Z
-SUMMARY:Quarter-final\nGurney / Anderson vs Ro.Smith / Bunting
-DESCRIPTION:Quarter-final (best of 9 sets)\nDaryl Gurney / Gary Anderson vs
-  Ross Smith / Stephen Bunting\n\nStart time is an estimate.
+SUMMARY:Quarter-final\nGary Anderson vs Ro.Smith / Bunting
+DESCRIPTION:Quarter-final (best of 9 sets)\nGary Anderson vs Ross Smith / S
+ tephen Bunting\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-1@darts-wm-calendar
-DTSTAMP:20261229T204037Z
-LAST-MODIFIED:20261229T204037Z
-SEQUENCE:4
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:5
 DTSTART:20270101T211500Z
 DTEND:20270101T225900Z
-SUMMARY:Quarter-final\nSoutar / Crabtree vs Joyce / Chisnall
-DESCRIPTION:Quarter-final (best of 9 sets)\nAlan Soutar / Cam Crabtree vs R
- yan Joyce / Dave Chisnall\n\nStart time is an estimate.
+SUMMARY:Quarter-final\nAlan Soutar vs Joyce / Chisnall
+DESCRIPTION:Quarter-final (best of 9 sets)\nAlan Soutar vs Ryan Joyce / Dav
+ e Chisnall\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-0@darts-wm-calendar
-DTSTAMP:20261230T005416Z
-LAST-MODIFIED:20261230T005416Z
-SEQUENCE:4
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:5
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
-SUMMARY:Semi-final\n🇩🇪? Pairing TBC
+SUMMARY:Semi-final\nPairing TBC
 DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Rob Cross vs Luke 
- Humphries / Jermaine Wattimena / Andrew Gilding / Martin Schindler\n\nStar
- t time is an estimate.
+ Humphries / Jermaine Wattimena / Andrew Gilding\n\nStart time is an estima
+ te.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-CATEGORIES:Semi-final,Germany
+CATEGORIES:Semi-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-1@darts-wm-calendar
-DTSTAMP:20261229T204037Z
-LAST-MODIFIED:20261229T204037Z
-SEQUENCE:2
+DTSTAMP:20261230T200720Z
+LAST-MODIFIED:20261230T200720Z
+SEQUENCE:3
 DTSTART:20270102T214500Z
 DTEND:20270102T225900Z
 SUMMARY:Semi-final\nPairing TBC
-DESCRIPTION:Semi-final (best of 11 sets)\nDaryl Gurney / Gary Anderson / Ro
- ss Smith / Stephen Bunting vs Alan Soutar / Cam Crabtree / Ryan Joyce / Da
- ve Chisnall\n\nStart time is an estimate.
+DESCRIPTION:Semi-final (best of 11 sets)\nGary Anderson / Ross Smith / Step
+ hen Bunting vs Alan Soutar / Ryan Joyce / Dave Chisnall\n\nStart time is a
+ n estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final

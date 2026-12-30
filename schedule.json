@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:54+00:00",
+ "updated": "2026-12-30T20:07+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1609,8 +1609,8 @@
    "right": [
     "Cam Crabtree"
    ],
-   "score": null,
-   "time": "13:45"
+   "score": "4:3",
+   "time": null
   },
   {
    "date": "2026-12-30",
@@ -1623,8 +1623,8 @@
    "right": [
     "Martin Schindler"
    ],
-   "score": null,
-   "time": "15:15"
+   "score": "4:3",
+   "time": null
   },
   {
    "date": "2026-12-30",
@@ -1632,13 +1632,13 @@
    "order": 2,
    "round": "R4",
    "left": [
-    "Daryl Gurney"
-   ],
-   "right": [
     "Gary Anderson"
    ],
-   "score": null,
-   "time": "16:45"
+   "right": [
+    "Daryl Gurney"
+   ],
+   "score": "4:0",
+   "time": null
   },
   {
    "date": "2026-12-30",
@@ -1706,8 +1706,7 @@
     "Jermaine Wattimena"
    ],
    "right": [
-    "Andrew Gilding",
-    "Martin Schindler"
+    "Andrew Gilding"
    ],
    "score": null,
    "time": "15:45"
@@ -1718,7 +1717,6 @@
    "order": 0,
    "round": "QF",
    "left": [
-    "Daryl Gurney",
     "Gary Anderson"
    ],
    "right": [
@@ -1734,8 +1732,7 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Alan Soutar",
-    "Cam Crabtree"
+    "Alan Soutar"
    ],
    "right": [
     "Ryan Joyce",
@@ -1756,8 +1753,7 @@
    "right": [
     "Luke Humphries",
     "Jermaine Wattimena",
-    "Andrew Gilding",
-    "Martin Schindler"
+    "Andrew Gilding"
    ],
    "score": null,
    "time": "20:45"
@@ -1768,14 +1764,12 @@
    "order": 1,
    "round": "SF",
    "left": [
-    "Daryl Gurney",
     "Gary Anderson",
     "Ross Smith",
     "Stephen Bunting"
    ],
    "right": [
     "Alan Soutar",
-    "Cam Crabtree",
     "Ryan Joyce",
     "Dave Chisnall"
    ],
@@ -1792,16 +1786,13 @@
     "Rob Cross",
     "Luke Humphries",
     "Jermaine Wattimena",
-    "Andrew Gilding",
-    "Martin Schindler"
+    "Andrew Gilding"
    ],
    "right": [
-    "Daryl Gurney",
     "Gary Anderson",
     "Ross Smith",
     "Stephen Bunting",
     "Alan Soutar",
-    "Cam Crabtree",
     "Ryan Joyce",
     "Dave Chisnall"
    ],
