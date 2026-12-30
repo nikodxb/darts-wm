@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:07+00:00",
+ "updated": "2026-12-30T22:34+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1651,8 +1651,8 @@
    "right": [
     "Stephen Bunting"
    ],
-   "score": null,
-   "time": "20:15"
+   "score": "4:2",
+   "time": null
   },
   {
    "date": "2026-12-30",
@@ -1665,8 +1665,8 @@
    "right": [
     "Jermaine Wattimena"
    ],
-   "score": null,
-   "time": "21:45"
+   "score": "4:1",
+   "time": null
   },
   {
    "date": "2026-12-30",
@@ -1680,7 +1680,7 @@
     "Dave Chisnall"
    ],
    "score": null,
-   "time": "23:15"
+   "time": "23:00"
   },
   {
    "date": "2027-01-01",
@@ -1702,8 +1702,7 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Luke Humphries",
-    "Jermaine Wattimena"
+    "Luke Humphries"
    ],
    "right": [
     "Andrew Gilding"
@@ -1720,8 +1719,7 @@
     "Gary Anderson"
    ],
    "right": [
-    "Ross Smith",
-    "Stephen Bunting"
+    "Ross Smith"
    ],
    "score": null,
    "time": "20:15"
@@ -1752,7 +1750,6 @@
    ],
    "right": [
     "Luke Humphries",
-    "Jermaine Wattimena",
     "Andrew Gilding"
    ],
    "score": null,
@@ -1765,8 +1762,7 @@
    "round": "SF",
    "left": [
     "Gary Anderson",
-    "Ross Smith",
-    "Stephen Bunting"
+    "Ross Smith"
    ],
    "right": [
     "Alan Soutar",
@@ -1785,13 +1781,11 @@
     "Luke Littler",
     "Rob Cross",
     "Luke Humphries",
-    "Jermaine Wattimena",
     "Andrew Gilding"
    ],
    "right": [
     "Gary Anderson",
     "Ross Smith",
-    "Stephen Bunting",
     "Alan Soutar",
     "Ryan Joyce",
     "Dave Chisnall"
