@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:34+00:00",
+ "updated": "2026-12-31T00:33+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1679,8 +1679,8 @@
    "right": [
     "Dave Chisnall"
    ],
-   "score": null,
-   "time": "23:00"
+   "score": "4:3",
+   "time": null
   },
   {
    "date": "2027-01-01",
@@ -1688,10 +1688,10 @@
    "order": 0,
    "round": "QF",
    "left": [
-    "Luke Littler"
+    "Alan Soutar"
    ],
    "right": [
-    "Rob Cross"
+    "Ryan Joyce"
    ],
    "score": null,
    "time": "13:45"
@@ -1702,10 +1702,10 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Luke Humphries"
+    "Gary Anderson"
    ],
    "right": [
-    "Andrew Gilding"
+    "Ross Smith"
    ],
    "score": null,
    "time": "15:45"
@@ -1716,10 +1716,10 @@
    "order": 0,
    "round": "QF",
    "left": [
-    "Gary Anderson"
+    "Luke Humphries"
    ],
    "right": [
-    "Ross Smith"
+    "Andrew Gilding"
    ],
    "score": null,
    "time": "20:15"
@@ -1730,11 +1730,10 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Alan Soutar"
+    "Luke Littler"
    ],
    "right": [
-    "Ryan Joyce",
-    "Dave Chisnall"
+    "Rob Cross"
    ],
    "score": null,
    "time": "22:15"
@@ -1745,12 +1744,12 @@
    "order": 0,
    "round": "SF",
    "left": [
-    "Luke Littler",
-    "Rob Cross"
+    "Gary Anderson",
+    "Ross Smith"
    ],
    "right": [
-    "Luke Humphries",
-    "Andrew Gilding"
+    "Alan Soutar",
+    "Ryan Joyce"
    ],
    "score": null,
    "time": "20:45"
@@ -1761,13 +1760,12 @@
    "order": 1,
    "round": "SF",
    "left": [
-    "Gary Anderson",
-    "Ross Smith"
+    "Luke Littler",
+    "Rob Cross"
    ],
    "right": [
-    "Alan Soutar",
-    "Ryan Joyce",
-    "Dave Chisnall"
+    "Luke Humphries",
+    "Andrew Gilding"
    ],
    "score": null,
    "time": "22:45"
@@ -1787,8 +1785,7 @@
     "Gary Anderson",
     "Ross Smith",
     "Alan Soutar",
-    "Ryan Joyce",
-    "Dave Chisnall"
+    "Ryan Joyce"
    ],
    "score": null,
    "time": "21:15"
