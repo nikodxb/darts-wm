@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:33+00:00",
+ "updated": "2027-01-01T20:43+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1688,13 +1688,13 @@
    "order": 0,
    "round": "QF",
    "left": [
-    "Alan Soutar"
-   ],
-   "right": [
     "Ryan Joyce"
    ],
-   "score": null,
-   "time": "13:45"
+   "right": [
+    "Alan Soutar"
+   ],
+   "score": "5:1",
+   "time": null
   },
   {
    "date": "2027-01-01",
@@ -1702,13 +1702,13 @@
    "order": 1,
    "round": "QF",
    "left": [
-    "Gary Anderson"
-   ],
-   "right": [
     "Ross Smith"
    ],
-   "score": null,
-   "time": "15:45"
+   "right": [
+    "Gary Anderson"
+   ],
+   "score": "5:2",
+   "time": null
   },
   {
    "date": "2027-01-01",
@@ -1721,8 +1721,8 @@
    "right": [
     "Andrew Gilding"
    ],
-   "score": null,
-   "time": "20:15"
+   "score": "5:1",
+   "time": null
   },
   {
    "date": "2027-01-01",
@@ -1744,11 +1744,9 @@
    "order": 0,
    "round": "SF",
    "left": [
-    "Gary Anderson",
     "Ross Smith"
    ],
    "right": [
-    "Alan Soutar",
     "Ryan Joyce"
    ],
    "score": null,
@@ -1764,8 +1762,7 @@
     "Rob Cross"
    ],
    "right": [
-    "Luke Humphries",
-    "Andrew Gilding"
+    "Luke Humphries"
    ],
    "score": null,
    "time": "22:45"
@@ -1778,13 +1775,10 @@
    "left": [
     "Luke Littler",
     "Rob Cross",
-    "Luke Humphries",
-    "Andrew Gilding"
+    "Luke Humphries"
    ],
    "right": [
-    "Gary Anderson",
     "Ross Smith",
-    "Alan Soutar",
     "Ryan Joyce"
    ],
    "score": null,
