@@ -1627,14 +1627,13 @@ CATEGORIES:Quarter-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-01-E-1@darts-wm-calendar
-DTSTAMP:20261231T003342Z
-LAST-MODIFIED:20261231T003342Z
-SEQUENCE:6
+DTSTAMP:20270101T222922Z
+LAST-MODIFIED:20270101T222922Z
+SEQUENCE:7
 DTSTART:20270101T211500Z
 DTEND:20270101T225900Z
-SUMMARY:Quarter-final\nLuke Littler vs Rob Cross
-DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler vs Rob Cross\n\nSt
- art time is an estimate.
+SUMMARY:Quarter-final\nLuke Littler 5:3 Rob Cross
+DESCRIPTION:Quarter-final (best of 9 sets)\nLuke Littler 5:3 Rob Cross
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Quarter-final
@@ -1655,28 +1654,28 @@ CATEGORIES:Semi-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-02-E-1@darts-wm-calendar
-DTSTAMP:20270101T204324Z
-LAST-MODIFIED:20270101T204324Z
-SEQUENCE:6
+DTSTAMP:20270101T222922Z
+LAST-MODIFIED:20270101T222922Z
+SEQUENCE:7
 DTSTART:20270102T214500Z
 DTEND:20270102T225900Z
-SUMMARY:Semi-final\nLittler / Cross vs Luke Humphries
-DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler / Rob Cross vs Luke 
- Humphries\n\nStart time is an estimate.
+SUMMARY:Semi-final\nLuke Littler vs Luke Humphries
+DESCRIPTION:Semi-final (best of 11 sets)\nLuke Littler vs Luke Humphries\n\
+ nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Semi-final
 END:VEVENT
 BEGIN:VEVENT
 UID:wdc27-2027-01-03-E-0@darts-wm-calendar
-DTSTAMP:20270101T204324Z
-LAST-MODIFIED:20270101T204324Z
-SEQUENCE:3
+DTSTAMP:20270101T222922Z
+LAST-MODIFIED:20270101T222922Z
+SEQUENCE:4
 DTSTART:20270103T201500Z
 DTEND:20270103T224500Z
-SUMMARY:Final\nPairing TBC
-DESCRIPTION:Final (best of 13 sets)\nLuke Littler / Rob Cross / Luke Humphr
- ies vs Ross Smith / Ryan Joyce\n\nStart time is an estimate.
+SUMMARY:Final\nLittler / Humphries vs Ro.Smith / Joyce
+DESCRIPTION:Final (best of 13 sets)\nLuke Littler / Luke Humphries vs Ross 
+ Smith / Ryan Joyce\n\nStart time is an estimate.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Final

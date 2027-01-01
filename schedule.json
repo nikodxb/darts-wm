@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:43+00:00",
+ "updated": "2027-01-01T22:29+00:00",
  "source": "https://www.darts1.de/dart-wm/dart-wm-startzeiten.php",
  "entries": [
   {
@@ -1735,8 +1735,8 @@
    "right": [
     "Rob Cross"
    ],
-   "score": null,
-   "time": "22:15"
+   "score": "5:3",
+   "time": null
   },
   {
    "date": "2027-01-02",
@@ -1758,8 +1758,7 @@
    "order": 1,
    "round": "SF",
    "left": [
-    "Luke Littler",
-    "Rob Cross"
+    "Luke Littler"
    ],
    "right": [
     "Luke Humphries"
@@ -1774,7 +1773,6 @@
    "round": "F",
    "left": [
     "Luke Littler",
-    "Rob Cross",
     "Luke Humphries"
    ],
    "right": [
